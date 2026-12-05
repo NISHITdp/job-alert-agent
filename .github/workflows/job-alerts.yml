@@ -1,0 +1,65 @@
+# File 5: the schedule. GitHub reads this file and runs the agent on its own computers.
+#
+# Every 5 minutes it:
+#   1. downloads your repo (code + boards list + memory of seen jobs)
+#   2. installs Python and the 2 libraries
+#   3. runs fetch_jobs.py  (finds new jobs)
+#   4. runs send_email.py  (emails them to you, if there are any)
+#   5. saves the updated memory (data/seen.json.gz) back to the repo, so the next run knows what you've seen
+#
+# Your Gmail address and app password come from GitHub "Secrets" (Settings > Secrets and variables > Actions),
+# never from this file.
+
+name: Job alerts
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"        # every 5 minutes (GitHub sometimes runs it a few minutes late)
+  workflow_dispatch:              # adds a "Run workflow" button so you can start it by hand
+
+permissions:
+  contents: write                 # allows the run to save data/seen.json.gz back to the repo
+
+concurrency:
+  group: job-alerts               # never run two at the same time
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Get the code and data
+        uses: actions/checkout@v4
+
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install libraries
+        run: pip install -r requirements.txt
+
+      - name: Find new jobs
+        run: python fetch_jobs.py
+
+      - name: Email new jobs
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python send_email.py
+
+      # Only runs if the email step worked, so a failed email means the jobs are tried again next run
+      - name: Save memory of seen jobs
+        run: |
+          git config user.name "job-alert-bot"
+          git config user.email "job-alert-bot@users.noreply.github.com"
+          git add data/seen.json.gz
+          if git diff --cached --quiet; then
+            echo "Nothing new to save."
+          else
+            git commit -m "Update seen jobs"
+            git pull --rebase --autostash
+            git push
+          fi

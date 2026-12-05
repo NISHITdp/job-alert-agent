@@ -5,3 +5,4 @@ data/raw/
 .DS_Store
 data/board_checks.json.gz
 data/new_jobs.json
+data/email_preview.html
