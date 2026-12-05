@@ -13,6 +13,9 @@
 #   python send_email.py --preview   make data/email_preview.html to look at (sends nothing)
 #   python send_email.py --test      send a test email even if there are no new jobs
 #   python send_email.py             send the email if there are new jobs
+#
+# Quiet hours (11 PM to 5 AM Central): new jobs are saved in data/pending_jobs.json instead of emailed,
+# and the first run after 5 AM sends them all in one "overnight" email, each with its real posting time.
 
 # %% Cell 1: imports and settings
 import html
@@ -29,7 +32,9 @@ from zoneinfo import ZoneInfo
 PROJECT = Path(__file__).parent
 NEW_JOBS_FILE = PROJECT / "data" / "new_jobs.json"
 PREVIEW_FILE = PROJECT / "data" / "email_preview.html"
+PENDING_FILE = PROJECT / "data" / "pending_jobs.json"   # jobs found during quiet hours, waiting for morning
 LOCAL_TIME = ZoneInfo("America/Chicago")      # times in the email are shown in Central time
+QUIET_START, QUIET_END = 23, 5                # quiet hours: 11 PM to 5 AM, Central time
 
 
 def load_env() -> None:
@@ -40,6 +45,15 @@ def load_env() -> None:
             if "=" in line and not line.strip().startswith("#"):
                 key, value = line.split("=", 1)
                 os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
+
+
+def is_quiet_time() -> bool:
+    hour = datetime.now(LOCAL_TIME).hour
+    return hour >= QUIET_START or hour < QUIET_END
+
+
+def read_jobs(path: Path) -> list[dict]:
+    return json.loads(path.read_text()) if path.exists() else []
 
 
 # %% Cell 2: small helpers for the email text
@@ -78,7 +92,7 @@ def job_card(j: dict) -> str:
 
 
 # %% Cell 3: build the whole email
-def build_email(jobs: list[dict]) -> tuple[str, str, str]:
+def build_email(jobs: list[dict], overnight: bool = False) -> tuple[str, str, str]:
     """Returns (subject, html_body, plain_text_body)."""
     now_local = datetime.now(LOCAL_TIME).strftime("%-I:%M %p")
     main = [j for j in jobs if not j.get("sponsorship", "").startswith("🚫")]
@@ -86,6 +100,8 @@ def build_email(jobs: list[dict]) -> tuple[str, str, str]:
     top = (main or blocked)[0]
     more = f" +{len(jobs) - 1} more" if len(jobs) > 1 else ""
     subject = f"{len(jobs)} new job{'s' if len(jobs) > 1 else ''}: {top['title']} at {top['company']}{more} ({now_local})"
+    if overnight:
+        subject = "Overnight: " + subject
 
     body = ['<div style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;max-width:680px">',
             f'<p style="font-size:14px;color:#57606a">{len(jobs)} new job{"s" if len(jobs) > 1 else ""} '
@@ -125,22 +141,44 @@ def send(subject: str, html_body: str, text_body: str) -> None:
 # %% Cell 5: run
 def main() -> None:
     load_env()
-    jobs = json.loads(NEW_JOBS_FILE.read_text()) if NEW_JOBS_FILE.exists() else []
+    new_jobs = read_jobs(NEW_JOBS_FILE)
+    pending = read_jobs(PENDING_FILE)
+    testing = "--test" in sys.argv or "--preview" in sys.argv
+
+    # Quiet hours: save the new jobs for the morning email instead of sending now
+    if is_quiet_time() and not testing:
+        known = {j["key"] for j in pending}
+        added = [j for j in new_jobs if j.get("key") not in known]
+        pending += added
+        PENDING_FILE.write_text(json.dumps(pending, indent=1, ensure_ascii=False))
+        print(f"Quiet hours: saved {len(added)} new jobs for the morning ({len(pending)} waiting).")
+        return
+
+    # Outside quiet hours: send anything waiting from the night together with the new jobs
+    jobs, seen_keys = [], set()
+    for j in pending + new_jobs:
+        if j.get("key") not in seen_keys:
+            seen_keys.add(j.get("key"))
+            jobs.append(j)
+    jobs.sort(key=lambda j: j.get("posted_at") or "", reverse=True)          # newest first
+    jobs.sort(key=lambda j: j.get("sponsorship", "").startswith("🚫"))       # citizens-only at the bottom
 
     if "--test" in sys.argv and not jobs:          # a fake job, just to check the email arrives
         jobs = [{"title": "Test: Data Scientist", "company": "Job Alert Agent", "location": "Urbana, IL",
                  "url": "https://github.com/NISHITdp/job-alert-agent", "posted_at": datetime.now(timezone.utc).isoformat(),
                  "sponsorship": "✅ sponsors", "sponsorship_quote": "This is a test email. If you see it, sending works."}]
     if not jobs:
+        PENDING_FILE.write_text("[]")
         print("No new jobs, so no email.")
         return
 
-    subject, html_body, text_body = build_email(jobs)
+    subject, html_body, text_body = build_email(jobs, overnight=bool(pending))
     if "--preview" in sys.argv:
         PREVIEW_FILE.write_text(html_body)
         print(f"Preview saved to {PREVIEW_FILE} (open it in your browser). Subject would be:\n  {subject}")
         return
     send(subject, html_body, text_body)
+    PENDING_FILE.write_text("[]")                      # the night's jobs are delivered: clear the waiting list
     print(f"Email sent: {subject}")
 
 
