@@ -159,7 +159,7 @@ def fetch_board(board: dict) -> list[dict]:
     ats, slug = board["ats"], board["slug"]
     if ats in career_sites.READERS:                       # big companies' own career sites (career_sites.py)
         return career_sites.READERS[ats](board)
-    company = board["name_on_board"] or board["company"]
+    company = board.get("name_on_board") or board["company"]
     jobs = []
     if ats == "greenhouse":
         data = get_json(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs")

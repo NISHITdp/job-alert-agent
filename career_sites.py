@@ -7,6 +7,8 @@
 #   so the same filters, sponsorship tags and email apply.
 #
 #   Which companies are read lives in data/career_sites.csv (company, ats, slug, uiuc_hires).
+#   That file can also hold Greenhouse / Lever / Ashby / SmartRecruiters boards added by hand
+#   (fetch_jobs.py already knows how to read those), e.g. companies the automatic finder missed.
 #   Workday sites only work if the company hasn't turned on Workday's security check; those are skipped.
 #
 # Add a Workday company (copy any job link from its Workday site):
@@ -20,6 +22,7 @@ import html
 import json
 import re
 import sys
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -202,8 +205,35 @@ def read_workday(site: dict) -> list[dict]:
     return list(out.values())
 
 
+def read_successfactors_rss(site: dict) -> list[dict]:
+    """SAP SuccessFactors career sites publish an RSS feed of new jobs (HCLTech and others). slug = host.
+    Titles end with a country code like '(US)' or '(IN)'."""
+    host = site["slug"]
+    out = {}
+    for q in SEARCHES:
+        r = requests.get(f"https://{host}/services/rss/job/", headers=HEADERS, timeout=30,
+                         params={"locale": "en_US", "keywords": q})
+        r.raise_for_status()
+        for item in ET.fromstring(r.content).iter("item"):
+            title, link = item.findtext("title", ""), item.findtext("link", "")
+            m = re.search(r"\(([A-Z]{2})\)\s*$", title)
+            jid = re.search(r"/(\d+)/", link)
+            posted = item.findtext("pubDate", "")
+            try:
+                posted = utc(datetime.strptime(posted, "%a, %d %b %Y %H:%M:%S %Z").replace(tzinfo=timezone.utc))
+            except ValueError:
+                posted = ""
+            key = jid.group(1) if jid else link
+            out[key] = job(f"sf:{host}:{key}", site["company"], re.sub(r"\s*\([A-Z]{2}\)\s*$", "", title),
+                           m.group(1) if m else "", link.split("?")[0], posted,
+                           us=(m.group(1) == "US") if m else None, text=plain(item.findtext("description", "")))
+    return list(out.values())
+
+
 READERS = {"amazon": read_amazon, "google": read_google, "apple": read_apple, "tiktok": read_tiktok,
-           "oracle": read_oracle, "jibe": read_jibe, "workday": read_workday}
+           "oracle": read_oracle, "jibe": read_jibe, "workday": read_workday,
+           "successfactors": read_successfactors_rss}
+BOARD_TYPES = {"greenhouse", "lever", "ashby", "smartrecruiters"}     # read by fetch_jobs.py itself
 
 
 # %% Cell 3: job descriptions for sites whose list doesn't include them (only fetched for new jobs)
@@ -225,7 +255,7 @@ def load_sites() -> list[dict]:
     if not SITES_FILE.exists():
         return []
     with SITES_FILE.open() as f:
-        return [r for r in csv.DictReader(f) if r.get("ats") in READERS]
+        return [r for r in csv.DictReader(f) if r.get("ats") in READERS or r.get("ats") in BOARD_TYPES]
 
 
 def add_workday(url: str, company: str) -> None:
@@ -250,6 +280,8 @@ if __name__ == "__main__":
     elif len(sys.argv) >= 3 and sys.argv[1] == "test":
         for s in load_sites():
             if s["ats"] == sys.argv[2] or s["company"].lower() == sys.argv[2].lower():
+                if s["ats"] not in READERS:
+                    continue
                 jobs = READERS[s["ats"]](s)
                 print(f"{s['company']}: {len(jobs)} jobs. Newest:")
                 for j in sorted(jobs, key=lambda j: j["posted_at"], reverse=True)[:5]:
