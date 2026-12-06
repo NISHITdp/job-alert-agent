@@ -1,0 +1,258 @@
+# Readers for big companies' own career sites (not Greenhouse / Lever / Ashby / SmartRecruiters).
+#
+# What it does, in plain words:
+#   Big companies like Amazon, Google, Apple and JPMorgan run their own career sites. Each site loads its
+#   job list from a data feed behind the page. This file has one small reader per kind of site. Each reader
+#   searches the site for your kind of roles and returns the jobs in the same shape fetch_jobs.py uses,
+#   so the same filters, sponsorship tags and email apply.
+#
+#   Which companies are read lives in data/career_sites.csv (company, ats, slug, uiuc_hires).
+#   Workday sites only work if the company hasn't turned on Workday's security check; those are skipped.
+#
+# Add a Workday company (copy any job link from its Workday site):
+#   python career_sites.py add "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/..." "Salesforce"
+# Test one reader:
+#   python career_sites.py test amazon
+
+# %% Cell 1: imports and settings
+import csv
+import html
+import json
+import re
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import requests
+
+SITES_FILE = Path(__file__).parent / "data" / "career_sites.csv"
+SEARCHES = ["data", "machine learning", "AI", "analytics"]     # what we type into each site's search box
+HEADERS = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+                         "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+           "Accept": "application/json, text/plain, */*"}
+
+
+def plain(raw: str) -> str:
+    raw = html.unescape(html.unescape(raw or ""))
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", raw)).strip()
+
+
+def utc(dt: datetime) -> str:
+    return dt.astimezone(timezone.utc).isoformat(timespec="seconds")
+
+
+def date_only(text: str, fmt: str) -> str:
+    """'December  4, 2026' -> ISO time at noon UTC (these sites only give the day, not the hour)."""
+    try:
+        return utc(datetime.strptime(re.sub(r"\s+", " ", text.strip()), fmt).replace(hour=12, tzinfo=timezone.utc))
+    except (ValueError, AttributeError):
+        return ""
+
+
+def job(key, company, title, location, url, posted_at, us=None, text="", detail=""):
+    """One job in the shape fetch_jobs.py expects. Sites that only give the day get day_only=True,
+    so the email says "posted Dec 6" instead of a made-up hour."""
+    return {"key": key, "company": company, "title": title, "location": location, "url": url,
+            "posted_at": posted_at, "us": us, "text": text, "detail": detail,
+            "day_only": posted_at.endswith("T12:00:00+00:00")}
+
+
+# %% Cell 2: one reader per kind of career site
+def read_amazon(site: dict) -> list[dict]:
+    out = {}
+    for q in SEARCHES:
+        r = requests.get("https://www.amazon.jobs/en/search.json", headers=HEADERS, timeout=30, params={
+            "base_query": q, "result_limit": 100, "sort": "recent", "normalized_country_code[]": "USA"})
+        r.raise_for_status()
+        for j in r.json().get("jobs", []):
+            text = " ".join([j.get("description", ""), j.get("basic_qualifications", ""),
+                             j.get("preferred_qualifications", "")])
+            out[j["id"]] = job(f"amz:{j['id']}", site["company"], j.get("title", ""),
+                               j.get("normalized_location") or j.get("location", ""),
+                               "https://www.amazon.jobs" + j.get("job_path", ""),
+                               date_only(j.get("posted_date", ""), "%B %d, %Y"),
+                               us=j.get("country_code") == "USA", text=plain(text))
+    return list(out.values())
+
+
+def read_google(site: dict) -> list[dict]:
+    out = {}
+    for q in ["data", "machine learning"]:
+        for page in (1, 2):
+            r = requests.get("https://www.google.com/about/careers/applications/jobs/results", headers=HEADERS,
+                             timeout=30, params={"q": q, "location": "United States", "sort_by": "date", "page": page})
+            r.raise_for_status()
+            # The page carries its job list as data inside a script block called ds:1
+            m = re.search(r"AF_initDataCallback\(\{key: 'ds:1'.*?data:(\[.*?\]), sideChannel", r.text, flags=re.S)
+            if not m:
+                raise ValueError("Google page layout changed")
+            for j in json.loads(m.group(1))[0] or []:
+                places = j[9] or []
+                text = " ".join(plain((x or [None, ""])[1]) for x in (j[3], j[4], j[10], j[19]) if isinstance(x, list))
+                out[j[0]] = job(f"goog:{j[0]}", "Google", j[1], " / ".join(p[0] for p in places),
+                                f"https://www.google.com/about/careers/applications/jobs/results/{j[0]}",
+                                utc(datetime.fromtimestamp(j[12][0], tz=timezone.utc)) if j[12] else "",
+                                us=any(len(p) > 5 and p[5] == "US" for p in places), text=text)
+    return list(out.values())
+
+
+def read_apple(site: dict) -> list[dict]:
+    out = {}
+    for page in (1, 2, 3):                               # newest US jobs first, 20 per page
+        r = requests.get("https://jobs.apple.com/en-us/search", headers=HEADERS, timeout=30,
+                         params={"sort": "newest", "location": "united-states-USA", "page": page})
+        r.raise_for_status()
+        m = re.search(r'__staticRouterHydrationData\s*=\s*JSON\.parse\("(.*?)"\);', r.text, flags=re.S)
+        if not m:
+            raise ValueError("Apple page layout changed")
+        data = json.loads(json.loads(f'"{m.group(1)}"'))
+        for j in data["loaderData"]["search"]["searchResults"]:
+            locs = " / ".join(filter(None, (", ".join(filter(None, [x.get("city"), x.get("stateProvince")]))
+                                            or x.get("name", "") for x in j.get("locations") or [])))
+            out[j["id"]] = job(f"aapl:{j['id']}", "Apple", j.get("postingTitle", ""), locs or "United States",
+                               f"https://jobs.apple.com/en-us/details/{j['positionId']}/{j['transformedPostingTitle']}",
+                               utc(datetime.fromisoformat(j["postDateInGMT"].replace("Z", "+00:00")))
+                               if j.get("postDateInGMT") else "", us=True, text=plain(j.get("jobSummary", "")))
+    return list(out.values())
+
+
+def read_tiktok(site: dict) -> list[dict]:
+    out = {}
+    for q in SEARCHES:
+        r = requests.post("https://api.lifeattiktok.com/api/v1/public/supplier/search/job/posts", timeout=30,
+                          headers={**HEADERS, "Content-Type": "application/json", "website-path": "tiktok"},
+                          json={"keyword": q, "limit": 100, "offset": 0})
+        r.raise_for_status()
+        for j in r.json()["data"]["job_post_list"]:
+            city = (j.get("city_info") or {}).get("en_name", "")
+            out[j["id"]] = job(f"tt:{j['id']}", "TikTok / ByteDance", j.get("title", ""), city,
+                               f"https://lifeattiktok.com/search/{j['id']}", "",   # this site gives no date
+                               text=plain(f"{j.get('description', '')} {j.get('requirement', '')}"))
+    return list(out.values())
+
+
+def read_oracle(site: dict) -> list[dict]:
+    """Oracle Cloud career sites (JPMorgan, Oracle and many others). slug = 'host|site number'."""
+    host, number = site["slug"].split("|")
+    out = {}
+    for q in SEARCHES[:3]:
+        r = requests.get(f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions", headers=HEADERS,
+                         timeout=30, params={"onlyData": "true", "expand": "requisitionList",
+                                             "finder": f'findReqs;siteNumber={number},keyword="{q}",'
+                                                       f'sortBy=POSTING_DATES_DESC,limit=50'})
+        r.raise_for_status()
+        for j in (r.json().get("items") or [{}])[0].get("requisitionList", []):
+            jid = j["Id"]
+            out[jid] = job(f"or:{host}:{jid}", site["company"], j.get("Title", ""), j.get("PrimaryLocation", ""),
+                           f"https://{host}/hcmUI/CandidateExperience/en/sites/{number}/job/{jid}",
+                           date_only(j.get("PostedDate", ""), "%Y-%m-%d"),
+                           us=(j.get("PrimaryLocationCountry") == "US") if j.get("PrimaryLocationCountry") else None,
+                           detail=f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails"
+                                  f'?onlyData=true&expand=all&finder=ById;Id="{jid}",siteNumber={number}')
+    return list(out.values())
+
+
+def read_jibe(site: dict) -> list[dict]:
+    """Career sites built on Jibe/iCIMS search (AMD and others). slug = host."""
+    host = site["slug"]
+    out = {}
+    for q in SEARCHES:
+        r = requests.get(f"https://{host}/api/jobs", headers=HEADERS, timeout=30,
+                         params={"keywords": q, "sortBy": "posted_date", "descending": "true", "limit": 100})
+        r.raise_for_status()
+        for item in r.json().get("jobs", []):
+            j = item["data"]
+            out[j["req_id"]] = job(f"jb:{host}:{j['req_id']}", site["company"], j.get("title", ""),
+                                   j.get("full_location") or j.get("location_name", ""),
+                                   f"https://{host}/jobs/{j['slug']}", utc(datetime.fromisoformat(
+                                       j["posted_date"].replace("+0000", "+00:00"))) if j.get("posted_date") else "",
+                                   us=(j.get("country_code") == "US") if j.get("country_code") else None,
+                                   text=plain(j.get("description", "")))
+    return list(out.values())
+
+
+def workday_posted(text: str) -> str:
+    """Workday says 'Posted Today' / 'Posted Yesterday' / 'Posted 3 Days Ago' / 'Posted 30+ Days Ago'."""
+    now = datetime.now(timezone.utc)
+    t = (text or "").lower()
+    if "today" in t:
+        return utc(now)
+    if "yesterday" in t:
+        return utc(now - timedelta(days=1))
+    m = re.search(r"(\d+)\+? days", t)
+    return utc(now - timedelta(days=int(m.group(1)))) if m else ""
+
+
+def read_workday(site: dict) -> list[dict]:
+    """Workday career sites. slug = 'host|tenant|site'. Skips sites with Workday's security check."""
+    host, tenant, name = site["slug"].split("|")
+    base = f"https://{host}/wday/cxs/{tenant}/{name}"
+    out = {}
+    for q in SEARCHES:
+        r = requests.post(f"{base}/jobs", timeout=30, headers={**HEADERS, "Content-Type": "application/json"},
+                          json={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": q})
+        if "Security Check" in r.text:
+            raise PermissionError("this Workday site has a security check, so it's skipped")
+        r.raise_for_status()
+        for j in r.json().get("jobPostings", []):
+            path = j.get("externalPath", "")
+            out[path] = job(f"wd:{tenant}:{path.rsplit('_', 1)[-1]}", site["company"], j.get("title", ""),
+                            j.get("locationsText", ""), f"https://{host}/en-US/{name}{path}",
+                            workday_posted(j.get("postedOn", "")), detail=f"{base}{path}")
+    return list(out.values())
+
+
+READERS = {"amazon": read_amazon, "google": read_google, "apple": read_apple, "tiktok": read_tiktok,
+           "oracle": read_oracle, "jibe": read_jibe, "workday": read_workday}
+
+
+# %% Cell 3: job descriptions for sites whose list doesn't include them (only fetched for new jobs)
+def detail_text(j: dict) -> str:
+    r = requests.get(j["detail"], headers=HEADERS, timeout=30)
+    r.raise_for_status()
+    data = r.json()
+    if j["key"].startswith("or:"):
+        d = (data.get("items") or [{}])[0]
+        return plain(" ".join(str(d.get(k) or "") for k in
+                              ("ExternalDescriptionStr", "ExternalQualificationsStr", "ExternalResponsibilitiesStr")))
+    if j["key"].startswith("wd:"):
+        return plain((data.get("jobPostingInfo") or {}).get("jobDescription", ""))
+    return ""
+
+
+# %% Cell 4: the list of sites, and adding a Workday site from a job link
+def load_sites() -> list[dict]:
+    if not SITES_FILE.exists():
+        return []
+    with SITES_FILE.open() as f:
+        return [r for r in csv.DictReader(f) if r.get("ats") in READERS]
+
+
+def add_workday(url: str, company: str) -> None:
+    m = re.match(r"https?://(([\w-]+)\.wd\d+\.myworkdayjobs\.com)/(?:[a-z]{2}-[A-Z]{2}/)?([\w-]+)", url)
+    if not m:
+        raise SystemExit("That doesn't look like a Workday link (…myworkdayjobs.com/…).")
+    host, tenant, name = m.groups()
+    site = {"company": company, "ats": "workday", "slug": f"{host}|{tenant}|{name}", "uiuc_hires": 0}
+    jobs = read_workday(site)                                    # test it before saving
+    rows = load_sites()
+    if any(r["slug"] == site["slug"] for r in rows):
+        print("Already on the list.")
+        return
+    with SITES_FILE.open("a", newline="") as f:
+        csv.DictWriter(f, fieldnames=["company", "ats", "slug", "uiuc_hires"]).writerow(site)
+    print(f"Added {company}: {len(jobs)} jobs found for your searches. Push to GitHub to start watching it.")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) >= 4 and sys.argv[1] == "add":
+        add_workday(sys.argv[2], sys.argv[3])
+    elif len(sys.argv) >= 3 and sys.argv[1] == "test":
+        for s in load_sites():
+            if s["ats"] == sys.argv[2] or s["company"].lower() == sys.argv[2].lower():
+                jobs = READERS[s["ats"]](s)
+                print(f"{s['company']}: {len(jobs)} jobs. Newest:")
+                for j in sorted(jobs, key=lambda j: j["posted_at"], reverse=True)[:5]:
+                    print(f"  {j['posted_at'][:16]}  {j['title'][:60]}  |  {j['location'][:40]}")
+    else:
+        print('Usage: python career_sites.py add "<workday job link>" "<Company>"  |  python career_sites.py test <ats or company>')

@@ -30,6 +30,8 @@ from pathlib import Path
 
 import requests
 
+import career_sites
+
 DATA_DIR = Path(__file__).parent / "data"
 BOARDS_FILE = DATA_DIR / "boards.csv"
 SEEN_FILE = DATA_DIR / "seen.json.gz"         # every job we've already looked at: {job_key: first_seen_time}
@@ -155,6 +157,8 @@ def iso(value) -> str:
 # Each job: key, company, title, location, url, posted_at, us (True/False/None), text (may be empty)
 def fetch_board(board: dict) -> list[dict]:
     ats, slug = board["ats"], board["slug"]
+    if ats in career_sites.READERS:                       # big companies' own career sites (career_sites.py)
+        return career_sites.READERS[ats](board)
     company = board["name_on_board"] or board["company"]
     jobs = []
     if ats == "greenhouse":
@@ -214,8 +218,8 @@ def in_us(job: dict) -> bool:
     if job["us"] is not None:                                # the board told us the country
         return job["us"]
     loc = job["location"] or ""
-    if not loc.strip():
-        return True                                          # no location given: keep it, you decide
+    if not loc.strip() or re.search(r"\b\d+ locations\b", loc, re.I):
+        return True                                          # no location / "3 Locations": keep it, you decide
     if US_WORDS.search(loc):
         return True                                          # mentions a US place (even if others too)
     if NON_US.search(loc):
@@ -228,6 +232,9 @@ def fill_description(job: dict) -> None:
     if job["text"] or not job.get("detail"):
         return
     try:
+        if job["key"].startswith(("or:", "wd:")):              # Oracle / Workday career sites
+            job["text"] = career_sites.detail_text(job)
+            return
         data = get_json(job["detail"])
         if job["key"].startswith("gh:"):
             job["text"] = plain(data.get("content", ""))
@@ -282,6 +289,7 @@ def run() -> list[dict]:
     started = time.time()
     with BOARDS_FILE.open() as f:
         boards = list(csv.DictReader(f))
+    boards += career_sites.load_sites()                      # Amazon, Google, Apple, JPMorgan, Workday...
     seen = load_seen()
     first_run = not seen
     now = datetime.now(timezone.utc)
@@ -303,12 +311,18 @@ def run() -> list[dict]:
 
     # 3. Which ones are new?
     fresh_cutoff = (now - timedelta(hours=FIRST_RUN_HOURS if first_run else FRESH_DAYS * 24)).isoformat()
+    first_look_cutoff = (now - timedelta(hours=FIRST_RUN_HOURS)).isoformat()
+    known_boards = {k.rsplit(":", 1)[0] for k in seen}       # boards we've read before ("gh:stripe", "amz"...)
     new, keys_now = [], {j["key"] for j in all_jobs}
     for j in matching:
         if j["key"] in seen:
             continue
         seen[j["key"]] = now.isoformat(timespec="seconds")
-        if j["posted_at"] and j["posted_at"] < fresh_cutoff:
+        board_is_new = j["key"].rsplit(":", 1)[0] not in known_boards
+        if board_is_new and not j["posted_at"]:
+            continue                                         # brand-new board with no dates: just learn it
+        cutoff = first_look_cutoff if board_is_new else fresh_cutoff
+        if j["posted_at"] and j["posted_at"] < cutoff:
             continue                                         # old job we just hadn't seen before: skip quietly
         new.append(j)
 

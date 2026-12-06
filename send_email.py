@@ -57,10 +57,12 @@ def read_jobs(path: Path) -> list[dict]:
 
 
 # %% Cell 2: small helpers for the email text
-def ago(posted_at: str) -> str:
+def ago(posted_at: str, day_only: bool = False) -> str:
     """'2026-12-05T18:30:00+00:00' -> '12 min ago' / '3 h ago' / '' if unknown."""
     if not posted_at:
         return "posted time unknown"
+    if day_only:                                              # the site only says which day
+        return "posted " + datetime.fromisoformat(posted_at).astimezone(LOCAL_TIME).strftime("%b %-d")
     minutes = (datetime.now(timezone.utc) - datetime.fromisoformat(posted_at)).total_seconds() / 60
     if minutes < 60:
         return f"posted {max(minutes, 0):.0f} min ago"
@@ -90,7 +92,7 @@ def job_card(j: dict) -> str:
         f'<a href="{e(j["url"])}" style="font-size:16px;font-weight:600;color:#0969da;text-decoration:none">'
         f'{e(j["title"])}</a><br>'
         f'<span style="font-size:14px"><b>{e(j["company"])}</b> · {e(j["location"] or "location not listed")}</span><br>'
-        f'<span style="font-size:13px;color:#57606a">{ago(j.get("posted_at", ""))}</span>'
+        f'<span style="font-size:13px;color:#57606a">{ago(j.get("posted_at", ""), j.get("day_only", False))}</span>'
         f'{tag}{uiuc}</div>'
     )
 
@@ -121,7 +123,7 @@ def build_email(jobs: list[dict], overnight: bool = False) -> tuple[str, str, st
 
     text = [f"{len(jobs)} new jobs found at {now_local} (Central)\n"]
     for j in main + blocked:
-        text.append(f"{j['title']} | {j['company']} | {j['location']} | {ago(j.get('posted_at', ''))}"
+        text.append(f"{j['title']} | {j['company']} | {j['location']} | {ago(j.get('posted_at', ''), j.get('day_only', False))}"
                     f"{' | ' + j['sponsorship'] if j.get('sponsorship') else ''}\n{j['url']}\n")
     return subject, "".join(body), "\n".join(text)
 
