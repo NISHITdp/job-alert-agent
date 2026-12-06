@@ -5,7 +5,9 @@
 #   2. Keeps only filings for data, analytics and AI job titles.
 #   3. Groups them by company, so you get one row per company that has sponsored those roles.
 #   4. Adds Y Combinator startups based in the US (most use Greenhouse, Lever or Ashby).
-#   5. Saves everything to data/companies.csv.
+#   5. Adds companies that hired UIUC international students on CPT/OPT (lists from the UIUC Career Center,
+#      saved in data/uiuc/), and marks every company with how many UIUC students it hired.
+#   6. Saves everything to data/companies.csv.
 #
 # Run it from the project folder:
 #   python build_companies.py
@@ -28,6 +30,15 @@ OUT_FILE = DATA_DIR / "companies.csv"   # the result (small, saved to git)
 
 DOL_PAGE = "https://www.dol.gov/agencies/eta/foreign-labor/performance"
 YC_URL = "https://raw.githubusercontent.com/yc-oss/api/main/companies/all.json"
+UIUC_DIR = DATA_DIR / "uiuc"                # CPT/OPT hiring lists from the UIUC Career Center (Excel files)
+
+# Majors close to yours. A company that hired a UIUC student in one of these is worth watching.
+UIUC_MAJORS = {"Computer Science", "Information Science/Studies", "Management Sciences and Quantitative Methods",
+               "Statistics", "Business Analytics", "Computer Engineering", "Computer and Information Sciences",
+               "Mathematics and Computer Science", "Data Science", "Operations Research", "Financial Analytics",
+               "Econometrics and Quantitative Economics", "Mathematics", "Financial Mathematics",
+               "Engineering/Industrial Management", "Industrial Engineering", "Electrical and Electronics Engineering",
+               "Systems Engineering", "Bioinformatics"}
 QUARTERS_TO_KEEP = 8                    # 8 quarters = 2 years
 HEADERS = {"Accept": "*/*"}               # plain headers: the DOL site blocks unusual browser names
 
@@ -169,6 +180,7 @@ def combine(quarter_files: list[Path]) -> list[dict]:
             "is_university": "yes" if UNIVERSITY_WORDS.search(name) else "no",
             "website": "",
             "yc_hiring": "",
+            "uiuc_hires": 0,
         })
     return companies
 
@@ -191,14 +203,67 @@ def add_yc(companies: list[dict]) -> int:
         row = {"company": yc["name"], "key": key, "source": "yc", "h1b_data_ai_filings": 0,
                "top_titles": yc.get("one_liner") or "", "hq": (yc.get("all_locations") or "").split(";")[0],
                "last_filed": "", "h1b_dependent": "", "is_university": "no",
-               "website": yc.get("website") or "", "yc_hiring": "yes" if yc.get("isHiring") else "no"}
+               "website": yc.get("website") or "", "yc_hiring": "yes" if yc.get("isHiring") else "no", "uiuc_hires": 0}
         companies.append(row)
         by_key[key] = row
         added += 1
     return added
 
 
-# %% Cell 6: run everything
+# %% Cell 6: add companies that hired UIUC students on CPT / OPT
+def same_company_key(a: str, b: str) -> bool:
+    """'amazon' matches 'amazon services' and 'amazon development center' (one name starts the other)."""
+    short = min(a, b, key=len)
+    return a == b or (len(short) >= 4 and (a.startswith(b + " ") or b.startswith(a + " ")))
+
+
+def add_uiuc(companies: list[dict]) -> tuple[int, int]:
+    """Counts UIUC hires (in majors like yours) per company, marks companies already on the list,
+    and adds the ones that aren't. Returns (companies marked, companies added)."""
+    hires, names = Counter(), defaultdict(Counter)
+    for path in sorted(UIUC_DIR.glob("*.xlsx")):
+        wb = openpyxl.load_workbook(path, read_only=True)
+        for sheet in wb.worksheets:
+            rows = sheet.iter_rows(values_only=True)
+            next(rows, None)                                     # skip the header row
+            for row in rows:
+                if not row or not row[1] or str(row[0] or "").strip() not in UIUC_MAJORS:
+                    continue
+                key = company_key(str(row[1]))
+                if key:
+                    hires[key] += 1
+                    city, state = (row[2] or ""), (row[3] or "")
+                    names[key][(str(row[1]).strip(), f"{str(city).title()}, {state}")] += 1
+        wb.close()
+
+    by_key = {c["key"]: c for c in companies}
+    by_first = defaultdict(list)                                 # quick lookup by first word
+    for c in companies:
+        if c["key"]:                                             # some names have no letters at all
+            by_first[c["key"].split()[0]].append(c)
+    marked = added = 0
+    for key, count in hires.items():
+        match = by_key.get(key)
+        if not match:                                            # "amazon services" -> "amazon" (biggest one)
+            options = [c for c in by_first[key.split()[0]] if same_company_key(key, c["key"])]
+            match = max(options, key=lambda c: int(c["h1b_data_ai_filings"] or 0)) if options else None
+        if match:
+            match["uiuc_hires"] = int(match.get("uiuc_hires") or 0) + count
+            marked += 1
+            continue
+        (name, place), _ = names[key].most_common(1)[0]
+        row = {"company": name, "key": key, "source": "uiuc", "h1b_data_ai_filings": 0, "top_titles": "",
+               "hq": place, "last_filed": "", "h1b_dependent": "",
+               "is_university": "yes" if UNIVERSITY_WORDS.search(name) else "no",
+               "website": "", "yc_hiring": "", "uiuc_hires": count}
+        companies.append(row)
+        by_key[key] = row
+        by_first[key.split()[0]].append(row)
+        added += 1
+    return marked, added
+
+
+# %% Cell 7: run everything
 def main() -> None:
     RAW_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -215,6 +280,10 @@ def main() -> None:
 
     print("Step 4: adding Y Combinator startups")
     print(f"  added {add_yc(companies):,} US YC startups")
+
+    print("Step 5: adding companies that hired UIUC students on CPT/OPT")
+    marked, added = add_uiuc(companies)
+    print(f"  {marked:,} were already on the list (now marked), {added:,} new companies added")
 
     with OUT_FILE.open("w", newline="") as f:
         out = csv.DictWriter(f, fieldnames=list(companies[0]))

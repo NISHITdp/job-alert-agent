@@ -81,13 +81,17 @@ def job_card(j: dict) -> str:
         quote = f'<br><span style="color:#57606a">"{e(j["sponsorship_quote"][:300])}"</span>' \
             if j.get("sponsorship_quote") else ""
         tag = f'<div style="margin-top:4px;font-size:13px"><b style="color:{color}">{e(j["sponsorship"])}</b>{quote}</div>'
+    uiuc = ""
+    if int(j.get("uiuc_hires") or 0):
+        uiuc = (f'<div style="margin-top:4px;font-size:13px;color:#e84a27"><b>🎓 Hired {j["uiuc_hires"]} UIUC '
+                f'student{"s" if int(j["uiuc_hires"]) > 1 else ""} on CPT/OPT</b></div>')
     return (
         '<div style="padding:12px 0;border-bottom:1px solid #d0d7de">'
         f'<a href="{e(j["url"])}" style="font-size:16px;font-weight:600;color:#0969da;text-decoration:none">'
         f'{e(j["title"])}</a><br>'
         f'<span style="font-size:14px"><b>{e(j["company"])}</b> · {e(j["location"] or "location not listed")}</span><br>'
         f'<span style="font-size:13px;color:#57606a">{ago(j.get("posted_at", ""))}</span>'
-        f'{tag}</div>'
+        f'{tag}{uiuc}</div>'
     )
 
 
@@ -112,7 +116,8 @@ def build_email(jobs: list[dict], overnight: bool = False) -> tuple[str, str, st
                     ' (listed so you know they exist; you probably can\'t apply)</p>')
         body += [job_card(j) for j in blocked]
     body.append('<p style="margin-top:24px;font-size:12px;color:#8c959f">Sent by your job-alert-agent. '
-                '⚠️ = the post says no sponsorship. ✅ = the post says it sponsors. No tag = it doesn\'t say.</p></div>')
+                '⚠️ = the post says no sponsorship. ✅ = the post says it sponsors. No tag = it doesn\'t say. '
+                '🎓 = this company hired UIUC international students on CPT/OPT.</p></div>')
 
     text = [f"{len(jobs)} new jobs found at {now_local} (Central)\n"]
     for j in main + blocked:

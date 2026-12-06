@@ -292,7 +292,8 @@ def run() -> list[dict]:
         futures = {pool.submit(fetch_board, b): b for b in boards}
         for fut in as_completed(futures):
             try:
-                all_jobs.extend(fut.result())
+                uiuc = int(futures[fut].get("uiuc_hires") or 0)       # UIUC CPT/OPT hires at this company
+                all_jobs.extend({**j, "uiuc_hires": uiuc} for j in fut.result())
             except Exception as e:  # noqa: BLE001
                 b = futures[fut]
                 failed.append(f"{b['ats']}:{b['slug']} ({str(e)[:60]})")

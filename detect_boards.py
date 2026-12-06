@@ -262,7 +262,8 @@ def match_boards(companies: list[dict], checks: dict) -> list[dict]:
             if best:
                 slug, result, strong = best
                 found.append({"company": c["company"], "key": c["key"], "source": c["source"],
-                              "h1b_data_ai_filings": c["h1b_data_ai_filings"], "ats": ats, "slug": slug,
+                              "h1b_data_ai_filings": c["h1b_data_ai_filings"],
+                              "uiuc_hires": c.get("uiuc_hires") or 0, "ats": ats, "slug": slug,
                               "open_jobs": result.get("jobs", 0), "name_on_board": result.get("name", ""),
                               "guess": "strong" if strong else "weak",
                               "checked": datetime.now().strftime("%Y-%m-%d")})
