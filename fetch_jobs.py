@@ -1,7 +1,8 @@
 # File 3: the job fetcher (the part that runs every few minutes).
 #
 # What it does, in plain words:
-#   1. Reads every company job board found by detect_boards.py (Greenhouse, Lever, Ashby, SmartRecruiters).
+#   1. Reads every company job board found by detect_boards.py (Greenhouse, Lever, Ashby, SmartRecruiters),
+#      plus boards added by hand (including Workable) and big companies' own career sites (career_sites.py).
 #   2. Keeps only your kind of role (data science, data engineering, analytics engineering, ML / AI, BI,
 #      decision science, forward deployed). Senior is fine; Staff, Principal, Lead, Manager and up are dropped.
 #   3. Keeps only jobs in the US (or remote in the US).
@@ -212,6 +213,22 @@ def fetch_board(board: dict) -> list[dict]:
                          "url": j.get("jobUrl", ""), "posted_at": iso(j.get("publishedAt")),
                          "us": any(c in ("United States", "USA", "US") for c in countries) if countries else None,
                          "text": j.get("descriptionPlain") or plain(j.get("descriptionHtml", ""))})
+    elif ats == "workable":
+        data = get_json(f"https://apply.workable.com/api/v1/widget/accounts/{slug}?details=true")
+        for j in data.get("jobs", []):
+            places = j.get("locations") or [{"city": j.get("city"), "region": j.get("state"),
+                                             "country": j.get("country"), "countryCode": ""}]
+            codes = {(x.get("countryCode") or "").upper() for x in places} | {
+                "US" for x in places if x.get("country") == "United States"}
+            codes.discard("")
+            locs = " / ".join(", ".join(filter(None, [x.get("city"), x.get("region"), x.get("country")]))
+                              for x in places if not x.get("hidden"))
+            day = j.get("published_on") or j.get("created_at")     # Workable only gives the day
+            jobs.append({"key": f"wk:{slug}:{j['shortcode']}", "company": data.get("name") or company,
+                         "title": j.get("title", ""), "location": locs + (" (Remote)" if j.get("telecommuting") else ""),
+                         "url": j.get("shortlink") or j.get("url", ""),
+                         "posted_at": f"{day}T12:00:00+00:00" if day else "", "day_only": bool(day),
+                         "us": ("US" in codes) if codes else None, "text": plain(j.get("description", ""))})
     elif ats == "smartrecruiters":
         offset, total = 0, 1
         while offset < total and offset < 5000:

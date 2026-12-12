@@ -11,8 +11,10 @@
 #   (fetch_jobs.py already knows how to read those), e.g. companies the automatic finder missed.
 #   Workday sites only work if the company hasn't turned on Workday's security check; those are skipped.
 #
-# Add a Workday company (copy any job link from its Workday site):
+# Add a company from any of its job links (Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Workable).
+# It is tested once before it is saved:
 #   python career_sites.py add "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/..." "Salesforce"
+#   python career_sites.py add "https://apply.workable.com/pwrtechnology/" "Power Technology"
 # Test one reader, or all of them:
 #   python career_sites.py test amazon
 #   python career_sites.py test all
@@ -237,7 +239,7 @@ def read_successfactors_rss(site: dict) -> list[dict]:
 READERS = {"amazon": read_amazon, "google": read_google, "apple": read_apple, "tiktok": read_tiktok,
            "oracle": read_oracle, "jibe": read_jibe, "workday": read_workday,
            "successfactors": read_successfactors_rss}
-BOARD_TYPES = {"greenhouse", "lever", "ashby", "smartrecruiters"}     # read by fetch_jobs.py itself
+BOARD_TYPES = {"greenhouse", "lever", "ashby", "smartrecruiters", "workable"}     # read by fetch_jobs.py itself
 
 
 # %% Cell 3: job descriptions for sites whose list doesn't include them (only fetched for new jobs)
@@ -262,25 +264,55 @@ def load_sites() -> list[dict]:
         return [r for r in csv.DictReader(f) if r.get("ats") in READERS or r.get("ats") in BOARD_TYPES]
 
 
-def add_workday(url: str, company: str) -> None:
+# Links we know how to read: job system -> pattern that finds the board's short name in a link
+LINK_PATTERNS = {
+    "greenhouse": r"(?:job-boards|boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board\?for=)?([\w-]+)",
+    "lever": r"jobs\.lever\.co/([\w.-]+)",
+    "ashby": r"jobs\.ashbyhq\.com/([\w.%-]+)",
+    "smartrecruiters": r"(?:jobs|careers)\.smartrecruiters\.com/([\w-]+)",
+    "workable": r"apply\.workable\.com/(?!j/|api/)([\w-]+)",
+}
+
+
+def site_from_link(url: str, company: str) -> dict | None:
+    """Any job link (or career page link) -> the row to save in career_sites.csv, or None if unknown."""
     m = re.match(r"https?://(([\w-]+)\.wd\d+\.myworkdayjobs\.com)/(?:[a-z]{2}-[A-Z]{2}/)?([\w-]+)", url)
-    if not m:
-        raise SystemExit("That doesn't look like a Workday link (…myworkdayjobs.com/…).")
-    host, tenant, name = m.groups()
-    site = {"company": company, "ats": "workday", "slug": f"{host}|{tenant}|{name}", "uiuc_hires": 0}
-    jobs = read_workday(site)                                    # test it before saving
-    rows = load_sites()
-    if any(r["slug"] == site["slug"] for r in rows):
-        print("Already on the list.")
+    if m:
+        host, tenant, name = m.groups()
+        return {"company": company, "ats": "workday", "slug": f"{host}|{tenant}|{name}", "uiuc_hires": 0}
+    for ats, pattern in LINK_PATTERNS.items():
+        m = re.search(pattern, url)
+        if m:
+            slug = m.group(1) if ats == "smartrecruiters" else m.group(1).lower()
+            return {"company": company, "ats": ats, "slug": slug, "uiuc_hires": 0}
+    return None
+
+
+def add_site(url: str, company: str) -> None:
+    """Add a company from any job link: Workday, Greenhouse, Lever, Ashby, SmartRecruiters or Workable.
+    The site is read once as a test before it is saved."""
+    import fetch_jobs                                            # reads Greenhouse / Lever / Ashby / ... boards
+    site = site_from_link(url, company)
+    if not site:
+        raise SystemExit("I don't know this kind of link yet. Known: Workday, Greenhouse, Lever, Ashby, "
+                         "SmartRecruiters, Workable.")
+    known = {(r["ats"], r["slug"].lower()) for r in load_sites()}
+    with (SITES_FILE.parent / "boards.csv").open() as f:
+        known |= {(r["ats"], r["slug"].lower()) for r in csv.DictReader(f)}
+    if (site["ats"], site["slug"].lower()) in known:
+        print(f"Already watched: {site['ats']} {site['slug']}")
         return
+    jobs = fetch_jobs.fetch_board(site)                          # test it before saving (raises if it fails)
+    yours = [j for j in jobs if fetch_jobs.right_role(j["title"]) and fetch_jobs.in_us(j)]
     with SITES_FILE.open("a", newline="") as f:
         csv.DictWriter(f, fieldnames=["company", "ats", "slug", "uiuc_hires"]).writerow(site)
-    print(f"Added {company}: {len(jobs)} jobs found for your searches. Push to GitHub to start watching it.")
+    print(f"Added {company} ({site['ats']}: {site['slug']}): {len(jobs)} open jobs, {len(yours)} are your roles "
+          f"in the US. Push to GitHub to start watching it.")
 
 
 if __name__ == "__main__":
     if len(sys.argv) >= 4 and sys.argv[1] == "add":
-        add_workday(sys.argv[2], sys.argv[3])
+        add_site(sys.argv[2], sys.argv[3])
     elif len(sys.argv) >= 3 and sys.argv[1] == "test":
         import fetch_jobs                                        # for the same title and US filters
         want = sys.argv[2].lower()
@@ -299,4 +331,4 @@ if __name__ == "__main__":
             for j in sorted(yours, key=lambda j: j["posted_at"], reverse=True)[:3]:
                 print(f"  {j['posted_at'][:10]}  {j['title'][:60]}  |  {j['location'][:35]}")
     else:
-        print('Usage: python career_sites.py add "<workday job link>" "<Company>"  |  python career_sites.py test <all, ats or company>')
+        print('Usage: python career_sites.py add "<any job link>" "<Company>"  |  python career_sites.py test <all, ats or company>')
