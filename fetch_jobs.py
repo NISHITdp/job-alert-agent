@@ -44,7 +44,7 @@ FORGET_AFTER_DAYS = 60                        # forget closed jobs after this, s
 HEADERS = {"Accept": "application/json"}
 
 # Your roles. Matched against the job TITLE only.
-FILTER_VERSION = 2   # bump this whenever ROLE_WORDS changes: the next run quietly learns the newly matching jobs
+FILTER_VERSION = 3   # bump this whenever titles or searches change: the next run quietly learns the newly matching jobs
 
 # Strong data words: a title with one of these is always your field ("Marketing Data Scientist" is fine)
 DATA_ROLE = re.compile(

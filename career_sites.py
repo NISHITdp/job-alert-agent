@@ -13,8 +13,9 @@
 #
 # Add a Workday company (copy any job link from its Workday site):
 #   python career_sites.py add "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/..." "Salesforce"
-# Test one reader:
+# Test one reader, or all of them:
 #   python career_sites.py test amazon
+#   python career_sites.py test all
 
 # %% Cell 1: imports and settings
 import csv
@@ -29,7 +30,10 @@ from pathlib import Path
 import requests
 
 SITES_FILE = Path(__file__).parent / "data" / "career_sites.csv"
-SEARCHES = ["data", "machine learning", "AI", "analytics"]     # what we type into each site's search box
+# What we type into each site's search box. The title filter in fetch_jobs.py still decides what you get.
+SEARCHES = ["data", "machine learning", "AI", "analytics", "analyst", "software engineer",
+            "software development engineer", "software developer", "forward deployed"]
+SHORT_SEARCHES = ["data", "machine learning", "software engineer", "analyst"]    # sites that need a page per search
 HEADERS = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
                          "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
            "Accept": "application/json, text/plain, */*"}
@@ -80,7 +84,7 @@ def read_amazon(site: dict) -> list[dict]:
 
 def read_google(site: dict) -> list[dict]:
     out = {}
-    for q in ["data", "machine learning"]:
+    for q in SHORT_SEARCHES:
         for page in (1, 2):
             r = requests.get("https://www.google.com/about/careers/applications/jobs/results", headers=HEADERS,
                              timeout=30, params={"q": q, "location": "United States", "sort_by": "date", "page": page})
@@ -138,7 +142,7 @@ def read_oracle(site: dict) -> list[dict]:
     """Oracle Cloud career sites (JPMorgan, Oracle and many others). slug = 'host|site number'."""
     host, number = site["slug"].split("|")
     out = {}
-    for q in SEARCHES[:3]:
+    for q in SEARCHES:
         r = requests.get(f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions", headers=HEADERS,
                          timeout=30, params={"onlyData": "true", "expand": "requisitionList",
                                              "finder": f'findReqs;siteNumber={number},keyword="{q}",'
@@ -278,13 +282,21 @@ if __name__ == "__main__":
     if len(sys.argv) >= 4 and sys.argv[1] == "add":
         add_workday(sys.argv[2], sys.argv[3])
     elif len(sys.argv) >= 3 and sys.argv[1] == "test":
+        import fetch_jobs                                        # for the same title and US filters
+        want = sys.argv[2].lower()
         for s in load_sites():
-            if s["ats"] == sys.argv[2] or s["company"].lower() == sys.argv[2].lower():
-                if s["ats"] not in READERS:
-                    continue
+            if s["ats"] not in READERS or want not in ("all", s["ats"], s["company"].lower()):
+                continue
+            try:
                 jobs = READERS[s["ats"]](s)
-                print(f"{s['company']}: {len(jobs)} jobs. Newest:")
-                for j in sorted(jobs, key=lambda j: j["posted_at"], reverse=True)[:5]:
-                    print(f"  {j['posted_at'][:16]}  {j['title'][:60]}  |  {j['location'][:40]}")
+            except Exception as e:  # noqa: BLE001
+                print(f"{s['company']}: FAILED ({str(e)[:80]})")
+                continue
+            yours = [j for j in jobs if fetch_jobs.right_role(j["title"]) and fetch_jobs.in_us(j)]
+            groups = ", ".join(f"{g} {n}" for g, n in __import__("collections").Counter(
+                fetch_jobs.role_group(j["title"]) for j in yours).most_common())
+            print(f"{s['company']}: {len(jobs)} jobs found, {len(yours)} are your roles in the US ({groups})")
+            for j in sorted(yours, key=lambda j: j["posted_at"], reverse=True)[:3]:
+                print(f"  {j['posted_at'][:10]}  {j['title'][:60]}  |  {j['location'][:35]}")
     else:
-        print('Usage: python career_sites.py add "<workday job link>" "<Company>"  |  python career_sites.py test <ats or company>')
+        print('Usage: python career_sites.py add "<workday job link>" "<Company>"  |  python career_sites.py test <all, ats or company>')
