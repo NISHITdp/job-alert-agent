@@ -11,7 +11,7 @@
 #   (fetch_jobs.py already knows how to read those), e.g. companies the automatic finder missed.
 #   Workday sites only work if the company hasn't turned on Workday's security check; those are skipped.
 #
-# Add a company from any of its job links (Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Workable).
+# Add a company from any of its job links (Workday, Oracle, Greenhouse, Lever, Ashby, SmartRecruiters, Workable).
 # It is tested once before it is saved:
 #   python career_sites.py add "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/..." "Salesforce"
 #   python career_sites.py add "https://apply.workable.com/pwrtechnology/" "Power Technology"
@@ -31,7 +31,8 @@ from pathlib import Path
 
 import requests
 
-SITES_FILE = Path(__file__).parent / "data" / "career_sites.csv"
+SITES_FILE = Path(__file__).parent / "data" / "career_sites.csv"                # added by hand
+DISCOVERED_FILE = Path(__file__).parent / "data" / "discovered_boards.csv"     # added by discover.py
 # What we type into each site's search box. The title filter in fetch_jobs.py still decides what you get.
 SEARCHES = ["data", "machine learning", "AI", "analytics", "analyst", "software engineer",
             "software development engineer", "software developer", "forward deployed"]
@@ -258,15 +259,17 @@ def detail_text(j: dict) -> str:
 
 # %% Cell 4: the list of sites, and adding a Workday site from a job link
 def load_sites() -> list[dict]:
-    if not SITES_FILE.exists():
-        return []
-    with SITES_FILE.open() as f:
-        return [r for r in csv.DictReader(f) if r.get("ats") in READERS or r.get("ats") in BOARD_TYPES]
+    rows = []
+    for path in (SITES_FILE, DISCOVERED_FILE):
+        if path.exists():
+            with path.open() as f:
+                rows += [r for r in csv.DictReader(f) if r.get("ats") in READERS or r.get("ats") in BOARD_TYPES]
+    return rows
 
 
 # Links we know how to read: job system -> pattern that finds the board's short name in a link
 LINK_PATTERNS = {
-    "greenhouse": r"(?:job-boards|boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board\?for=)?([\w-]+)",
+    "greenhouse": r"(?:job-boards|boards)(?:\.eu)?\.greenhouse\.io/(?:embed/\w+\?(?:[^#]*&)?for=)?(?!embed\b)([\w-]+)",
     "lever": r"jobs\.lever\.co/([\w.-]+)",
     "ashby": r"jobs\.ashbyhq\.com/([\w.%-]+)",
     "smartrecruiters": r"(?:jobs|careers)\.smartrecruiters\.com/([\w-]+)",
@@ -280,6 +283,9 @@ def site_from_link(url: str, company: str) -> dict | None:
     if m:
         host, tenant, name = m.groups()
         return {"company": company, "ats": "workday", "slug": f"{host}|{tenant}|{name}", "uiuc_hires": 0}
+    m = re.match(r"https?://([\w.-]+\.oraclecloud\.com)/hcmUI/CandidateExperience/\w+/sites/([\w-]+)", url)
+    if m:                                                        # Oracle Cloud career sites (JPMorgan, Oracle...)
+        return {"company": company, "ats": "oracle", "slug": f"{m.group(1)}|{m.group(2)}", "uiuc_hires": 0}
     for ats, pattern in LINK_PATTERNS.items():
         m = re.search(pattern, url)
         if m:
@@ -289,16 +295,18 @@ def site_from_link(url: str, company: str) -> dict | None:
 
 
 def add_site(url: str, company: str) -> None:
-    """Add a company from any job link: Workday, Greenhouse, Lever, Ashby, SmartRecruiters or Workable.
+    """Add a company from any job link: Workday, Oracle, Greenhouse, Lever, Ashby, SmartRecruiters or Workable.
     The site is read once as a test before it is saved."""
     import fetch_jobs                                            # reads Greenhouse / Lever / Ashby / ... boards
     site = site_from_link(url, company)
     if not site:
-        raise SystemExit("I don't know this kind of link yet. Known: Workday, Greenhouse, Lever, Ashby, "
+        raise SystemExit("I don't know this kind of link yet. Known: Workday, Oracle, Greenhouse, Lever, Ashby, "
                          "SmartRecruiters, Workable.")
     known = {(r["ats"], r["slug"].lower()) for r in load_sites()}
-    with (SITES_FILE.parent / "boards.csv").open() as f:
-        known |= {(r["ats"], r["slug"].lower()) for r in csv.DictReader(f)}
+    for name in ("boards.csv", "removed_boards.csv"):
+        if (SITES_FILE.parent / name).exists():
+            with (SITES_FILE.parent / name).open() as f:
+                known |= {(r["ats"], r["slug"].lower()) for r in csv.DictReader(f)}
     if (site["ats"], site["slug"].lower()) in known:
         print(f"Already watched: {site['ats']} {site['slug']}")
         return
@@ -317,10 +325,10 @@ if __name__ == "__main__":
         import fetch_jobs                                        # for the same title and US filters
         want = sys.argv[2].lower()
         for s in load_sites():
-            if s["ats"] not in READERS or want not in ("all", s["ats"], s["company"].lower()):
+            if want not in ("all", s["ats"], s["company"].lower()):
                 continue
             try:
-                jobs = READERS[s["ats"]](s)
+                jobs = fetch_jobs.fetch_board(s)
             except Exception as e:  # noqa: BLE001
                 print(f"{s['company']}: FAILED ({str(e)[:80]})")
                 continue

@@ -201,7 +201,7 @@ COLUMNS = [  # (header, key, width)
     ("Check?", "flag", 26), ("Status", "status", 12), ("Company (our list)", "company", 30),
     ("Official name (from the job system)", "official", 30), ("Name check", "name_check", 24),
     ("Company website (Ashby only)", "website", 26),
-    ("Guess", "guess", 8), ("Found from", "source", 11), ("Job system", "ats", 15),
+    ("Guess", "guess", 8), ("Found from", "source", 16), ("Job system", "ats", 15),
     ("Board page (click)", "page", 45), ("Open jobs", "open_jobs", 9), ("US jobs", "us_jobs", 8),
     ("Your roles, US", "your_jobs", 10), ("Newest post", "newest", 11),
     ("Sample job (click: the company's real posting)", "sample_title", 50),
@@ -329,7 +329,7 @@ def main() -> None:
     started = time.time()
     with BOARDS_FILE.open() as f:
         boards = [{**b, "kind": "board"} for b in csv.DictReader(f)]
-    sites = [{**s, "kind": "career site", "source": "added by hand", "guess": "checked by hand",
+    sites = [{**s, "kind": "career site", "source": s.get("source") or "added by hand", "guess": "checked by hand",
               "name_on_board": s.get("company", "")} for s in career_sites.load_sites()]
     everything = sites + boards
     print(f"Testing {len(everything):,} boards and career sites...")

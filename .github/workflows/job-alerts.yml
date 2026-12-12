@@ -3,9 +3,10 @@
 # Every 5 minutes it:
 #   1. downloads your repo (code + boards list + memory of seen jobs)
 #   2. installs Python and the 2 libraries
-#   3. runs fetch_jobs.py  (finds new jobs)
-#   4. runs send_email.py  (emails them to you, if there are any)
-#   5. saves the updated memory (data/seen.json.gz) back to the repo, so the next run knows what you've seen
+#   3. runs discover.py    (about once an hour: adds companies found in real job links)
+#   4. runs fetch_jobs.py  (finds new jobs)
+#   5. runs send_email.py  (emails them to you, if there are any)
+#   6. saves the updated memory (seen jobs, discovered companies) back to the repo for the next run
 #
 # Your Gmail address and app password come from GitHub "Secrets" (Settings > Secrets and variables > Actions),
 # never from this file.
@@ -41,6 +42,15 @@ jobs:
       - name: Install libraries
         run: pip install -r requirements.txt
 
+      # Once an hour: new companies from the SimplifyJobs list and your Google Alerts. If it fails, the
+      # job search below still runs.
+      - name: Discover new companies
+        continue-on-error: true
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python discover.py
+
       - name: Find new jobs
         run: python fetch_jobs.py
 
@@ -51,12 +61,11 @@ jobs:
         run: python send_email.py
 
       # Only runs if the email step worked, so a failed email means the jobs are tried again next run
-      - name: Save memory of seen jobs
+      - name: Save memory of seen jobs and discovered companies
         run: |
           git config user.name "job-alert-bot"
           git config user.email "job-alert-bot@users.noreply.github.com"
-          git add data/seen.json.gz
-          git add data/seen.json.gz data/pending_jobs.json
+          git add data/seen.json.gz data/pending_jobs.json data/discovery.json data/discovered_boards.csv
           if git diff --cached --quiet; then
             echo "Nothing new to save."
           else
