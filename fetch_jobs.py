@@ -44,23 +44,44 @@ FORGET_AFTER_DAYS = 60                        # forget closed jobs after this, s
 HEADERS = {"Accept": "application/json"}
 
 # Your roles. Matched against the job TITLE only.
+FILTER_VERSION = 2   # bump this whenever ROLE_WORDS changes: the next run quietly learns the newly matching jobs
+
+# Strong data words: a title with one of these is always your field ("Marketing Data Scientist" is fine)
+DATA_ROLE = re.compile(
+    r"\bdata\b.{0,25}\b(scien\w*|analy\w*|engineer\w*|developer|modell?er|specialist|consultant)|"
+    r"\b(analytics|bi|etl|big ?data|data warehouse|data integration)\b.{0,20}\b(engineer|developer|analyst)|"
+    r"\banalyst\b.{0,20}\b(data|analytics|insights?|bi)\b|"
+    r"business intelligence|\b(business|product|insights?|reporting|marketing|analytics|quantitative|"
+    r"business systems|bi) analyst\b|machine learning|\bml\b|\bmlops\b|applied scien|decision scien|"
+    r"research (engineer|scientist)|\bnlp\b|computer vision|deep learning|\bllm\b|gen ?ai|generative ai|"
+    r"forward[- ]deployed", re.I)
+
+# Your roles: strong data words, AI next to a role word, software engineering, forward deployed
 ROLE_WORDS = re.compile(
-    r"data scien|data engineer|analytics engineer|machine learning|\bml\b|\bmlops\b|applied scien|decision scien|"
-    r"business intelligence|\bbi (engineer|developer)|forward[- ]deployed (\w+ )?(engineer|scientist|ai|data)|\bllm\b|genai|gen ai|generative ai|"
-    r"\bnlp\b|computer vision|deep learning|data platform engineer|data (and|&) ai|analytics consultant|"
-    r"research engineer|data modeler|data developer|"
-    # "AI" only counts next to a role word: "AI Engineer", "Applied AI Scientist", "Engineer, AI Platform"
-    r"\b(ai|artificial intelligence)\b.{0,30}\b(engineer|scientist|developer|consultant|specialist)|"
-    r"\b(engineer|scientist|developer)\b.{0,30}\b(ai|artificial intelligence)\b", re.I)
+    DATA_ROLE.pattern + r"|"
+    # "AI" only counts next to a role word: "AI Engineer", "AI Solutions Specialist", "Engineer, AI Platform"
+    r"\b(ai|artificial intelligence)\b.{0,30}\b(engineer|scientist|developer|consultant|specialist|analyst)|"
+    r"\b(engineer|scientist|developer|specialist|analyst)\b.{0,30}\b(ai|artificial intelligence)\b|"
+    r"software (development |dev )?engineer|software developer|\bswe\b|\bsde\b|"
+    r"(backend|back[- ]end|full[- ]?stack|python|platform|application) (software )?(engineer|developer)|"
+    r"solutions? developer",
+    re.I)
 TOO_SENIOR = re.compile(
     r"\b(staff|principal|director|dir|head|vp|svp|evp|vice president|manager|mgr|lead|distinguished|fellow|"
     r"architect|chief|president|partner)\b", re.I)
+# Never your role, even with data words in the title
+NEVER = re.compile(
+    r"\bintern(ship)?\b|\bco-?op\b|\bphd\b|postdoc|physician|nurse|technician|data cent(er|re)|"
+    r"hardware|firmware|mechanical|electrical|\basic\b|fpga|\brtl\b|silicon|digital design|"
+    r"data entry|apprentice", re.I)
+# Not your role, unless the title also has strong data words (then "Sales Data Analyst" stays)
 NOT_YOUR_ROLE = re.compile(
-    r"\bintern(ship)?\b|\bco-?op\b|\bphd\b|postdoc|sales|account executive|recruit|marketing|legal|counsel|"
-    r"hardware|firmware|mechanical|electrical|designer|product manager|program manager|project manager|"
-    r"customer success|technician|\bgtm\b|go-to-market|partnerships|security engineer|site reliability|"
-    r"ios\b|android|mobile|frontend|front-end|full[- ]?stack|design engineer|digital design|asic|fpga|\brtl\b|"
-    r"verification|silicon|creative|strategist|writer|content|copywriter|\bux\b|physician|nurse|clinical", re.I)
+    r"sales|account executive|recruit|marketing|legal|counsel|designer|design engineer|product manager|"
+    r"program manager|project manager|customer success|\bgtm\b|go-to-market|partnerships|"
+    r"security (engineer|analyst|operations)|cyber|site reliability|\bsre\b|devops|network|\bqa\b|"
+    r"quality assurance|test engineer|engineer in test|\bsdet\b|embedded|\bios\b|android|mobile|frontend|"
+    r"front-end|\bui (engineer|developer)|\bux\b|game (engineer|developer)|graphics|kernel|compiler|"
+    r"creative|strategist|writer|content|copywriter|clinical|support engineer|field engineer", re.I)
 
 # Location: is this job in the US?
 US_STATES = ("AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|"
@@ -211,7 +232,26 @@ def fetch_board(board: dict) -> list[dict]:
 
 # %% Cell 4: the filters
 def right_role(title: str) -> bool:
-    return bool(ROLE_WORDS.search(title)) and not TOO_SENIOR.search(title) and not NOT_YOUR_ROLE.search(title)
+    if not ROLE_WORDS.search(title) or TOO_SENIOR.search(title) or NEVER.search(title):
+        return False
+    return bool(DATA_ROLE.search(title)) or not NOT_YOUR_ROLE.search(title)
+
+
+def role_group(title: str) -> str:
+    """Which of your role families a title belongs to (shown in the email)."""
+    t = title.lower()
+    if re.search(r"forward[- ]deployed", t):
+        return "Forward Deployed"
+    if re.search(r"machine learning|\bml\b|mlops|deep learning|computer vision|\bnlp\b|\bllm\b|gen ?ai|generative|"
+                 r"\bai\b|artificial intelligence", t):
+        return "AI / ML"
+    if re.search(r"data scien|applied scien|decision scien|research scien", t):
+        return "Data Science"
+    if re.search(r"\bdata\b.{0,25}engineer|analytics engineer|etl|big data|data warehouse|data integration", t):
+        return "Data Engineering"
+    if re.search(r"analy|business intelligence|\bbi\b", t):
+        return "Analyst / BI"
+    return "Software Engineering"
 
 
 def in_us(job: dict) -> bool:
@@ -292,6 +332,10 @@ def run() -> list[dict]:
     boards += career_sites.load_sites()                      # Amazon, Google, Apple, JPMorgan, Workday...
     seen = load_seen()
     first_run = not seen
+    # New titles were added since the last run? Then this run quietly learns the newly matching jobs
+    # (like a brand-new board) instead of emailing hundreds of jobs that were already open.
+    marker = f"_filter_v{FILTER_VERSION}"
+    filter_changed = not first_run and marker not in seen
     now = datetime.now(timezone.utc)
 
     # 1. Read every board at the same time
@@ -312,7 +356,7 @@ def run() -> list[dict]:
     # 3. Which ones are new?
     fresh_cutoff = (now - timedelta(hours=FIRST_RUN_HOURS if first_run else FRESH_DAYS * 24)).isoformat()
     first_look_cutoff = (now - timedelta(hours=FIRST_RUN_HOURS)).isoformat()
-    known_boards = {k.rsplit(":", 1)[0] for k in seen}       # boards we've read before ("gh:stripe", "amz"...)
+    known_boards = set() if filter_changed else {k.rsplit(":", 1)[0] for k in seen if not k.startswith("_")}
     new, keys_now = [], {j["key"] for j in all_jobs}
     for j in matching:
         if j["key"] in seen:
@@ -342,11 +386,13 @@ def run() -> list[dict]:
         j["sponsorship"] = sponsorship_tag(j["text"])
         j["sponsorship_quote"] = sponsorship_quote(j["text"])
         j["found_at"] = now.isoformat(timespec="seconds")
+        j["role_group"] = role_group(j["title"])
 
     # Order for the email: newest first, and citizens-only / clearance jobs at the bottom
     new.sort(key=lambda j: j["posted_at"] or "", reverse=True)
     new.sort(key=lambda j: j["sponsorship"].startswith("🚫"))
 
+    seen[marker] = now.isoformat(timespec="seconds")         # refreshed every run, so it is never forgotten
     save_seen(seen, keys_now)
     NEW_JOBS_FILE.write_text(json.dumps(
         [{k: v for k, v in j.items() if k not in ("text", "detail")} for j in new], indent=1, ensure_ascii=False))
@@ -354,6 +400,7 @@ def run() -> list[dict]:
     print(f"Read {len(boards):,} boards in {time.time() - started:.0f}s ({len(failed)} failed), "
           f"{len(all_jobs):,} open jobs, {len(matching):,} match your roles in the US.")
     print(f"{'First run: learned what is already posted. ' if first_run else ''}"
+          f"{'New titles added: learned the jobs already open, kept only the last 24 hours. ' if filter_changed else ''}"
           f"{len(new)} new jobs saved to {NEW_JOBS_FILE.name}.")
     if failed:
         print("Failed boards (will retry next run): " + "; ".join(failed[:5]) + (" ..." if len(failed) > 5 else ""))
