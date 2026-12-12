@@ -1,11 +1,23 @@
 {
- "last_run": "2026-12-12T21:35:14+00:00",
+ "last_run": "2026-12-12T22:30:19+00:00",
  "tried": {
+  "ashby|aboon": {
+   "company": "Aboon",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:23+00:00"
+  },
   "ashby|agentdynamics": {
    "company": "AgentDynamics",
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T20:35:22+00:00"
+  },
+  "ashby|backbone": {
+   "company": "Backbone",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
   },
   "ashby|bagsfm": {
    "company": "Bags",
@@ -13,11 +25,23 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "ashby|bolna": {
+   "company": "Bolna AI",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-12T22:30:23+00:00"
+  },
   "ashby|bridger": {
    "company": "Bridger",
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "ashby|chainlink-labs": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "gone",
+   "tried_on": "2026-12-12T22:30:23+00:00"
   },
   "ashby|chalk": {
    "company": "Chalk",
@@ -37,6 +61,12 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "ashby|ethon": {
+   "company": "Ethon",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:23+00:00"
+  },
   "ashby|faros-ai": {
    "company": "Faros",
    "source": "SimplifyJobs list",
@@ -49,11 +79,29 @@
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
   },
+  "ashby|hatch": {
+   "company": "Hatch",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:23+00:00"
+  },
   "ashby|hyphenate": {
    "company": "Hyphenate",
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "ashby|icon": {
+   "company": "Icon",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
+  "ashby|interface": {
+   "company": "Interface",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:23+00:00"
   },
   "ashby|jampack-ai": {
    "company": "Jampack AI",
@@ -91,6 +139,12 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "ashby|netholabs": {
+   "company": "Netholabs",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
   "ashby|netic": {
    "company": "Netic",
    "source": "SimplifyJobs list",
@@ -103,11 +157,23 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "ashby|old-mission-capital": {
+   "company": "Old Mission",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
   "ashby|parasail": {
    "company": "Parasail",
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
+  },
+  "ashby|punctua": {
+   "company": "Punctua",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:23+00:00"
   },
   "ashby|pylon-labs": {
    "company": "Pylon",
@@ -145,6 +211,12 @@
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
   },
+  "ashby|sparta-commodities": {
+   "company": "Sparta",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:23+00:00"
+  },
   "ashby|stradahq": {
    "company": "Strada",
    "source": "SimplifyJobs list",
@@ -163,6 +235,12 @@
    "status": "no US jobs",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "ashby|xterra%20ai": {
+   "company": "Xterra AI",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
   "greenhouse|addepar1": {
    "company": "Addepar",
    "source": "SimplifyJobs list",
@@ -175,6 +253,12 @@
    "status": "added",
    "tried_on": "2026-12-12T20:35:22+00:00"
   },
+  "greenhouse|andurilindustries": {
+   "company": "Anduril Industries",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
   "greenhouse|asteraearlycareer2027": {
    "company": "Astera Labs Early Career - North America 2027",
    "source": "SimplifyJobs list",
@@ -186,6 +270,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
+  },
+  "greenhouse|blenheimchalcot": {
+   "company": "Blenheim Chalcot",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
   },
   "greenhouse|clear": {
    "company": "CLEAR - Corporate",
@@ -211,6 +301,12 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "greenhouse|duolingounirecruitment": {
+   "company": "Duolingo",
+   "source": "SimplifyJobs list",
+   "status": "recruiter",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
   "greenhouse|edmentum": {
    "company": "Edmentum",
    "source": "SimplifyJobs list",
@@ -223,11 +319,23 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "greenhouse|freeformfuturecorp": {
+   "company": "Freeform",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
   "greenhouse|furtherearlycareer": {
    "company": "Further Early Career Opportunities",
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "greenhouse|generalmatter": {
+   "company": "General Matter",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
   },
   "greenhouse|getbuilt": {
    "company": "Built Technologies",
@@ -259,11 +367,23 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "greenhouse|hyannisportresearch": {
+   "company": "HPR",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
   "greenhouse|idme": {
    "company": "IDMe",
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
+  },
+  "greenhouse|idmeuniversityrecruiting": {
+   "company": "IDMe University Recruiting",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
   },
   "greenhouse|imbueunlisted": {
    "company": "Imbue Unlisted",
@@ -276,6 +396,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "greenhouse|isam": {
+   "company": "iSAM ",
+   "source": "SimplifyJobs list",
+   "status": "no US jobs",
+   "tried_on": "2026-12-12T22:30:22+00:00"
   },
   "greenhouse|machindustries": {
    "company": "Mach Industries",
@@ -307,11 +433,41 @@
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
   },
+  "greenhouse|quadbridge": {
+   "company": "Quadbridge",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-12T22:30:23+00:00"
+  },
   "greenhouse|quantiq": {
    "company": "Quantiq",
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "greenhouse|quantumspacellc": {
+   "company": "Quantum Space",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
+  "greenhouse|rendezvousrobotics": {
+   "company": "Rendezvous Robotics",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
+  "greenhouse|rocketlab": {
+   "company": "Rocket Lab Corporation",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
+  "greenhouse|rothesaygraduates": {
+   "company": "Rothesay Graduates",
+   "source": "SimplifyJobs list",
+   "status": "no US jobs",
+   "tried_on": "2026-12-12T22:30:22+00:00"
   },
   "greenhouse|sirenopt": {
    "company": "SirenOpt",
@@ -343,6 +499,18 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "greenhouse|topsort": {
+   "company": "Topsort",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:23+00:00"
+  },
+  "greenhouse|transmarketgroup": {
+   "company": "TransMarket Group",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
   "greenhouse|trueanomalyinc": {
    "company": "True Anomaly",
    "source": "SimplifyJobs list",
@@ -355,6 +523,18 @@
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
   },
+  "greenhouse|ultimagenomics": {
+   "company": "Ultima Genomics",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
+  "greenhouse|voyagertechnologiesinc": {
+   "company": "Voyager Technologies, Inc.",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
   "greenhouse|wonderschool": {
    "company": "Wonderschool",
    "source": "SimplifyJobs list",
@@ -366,6 +546,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "lever|bis": {
+   "company": "BIS Safety Software",
+   "source": "SimplifyJobs list",
+   "status": "no US jobs",
+   "tried_on": "2026-12-12T22:30:22+00:00"
   },
   "lever|crosscountry-consulting": {
    "company": "CrossCountry Consulting",
@@ -433,6 +619,18 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "smartrecruiters|smarteragent": {
+   "company": "Smarter Agent",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
+  "smartrecruiters|soprasteria1": {
+   "company": "Sopra Steria",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
   "workable|arondite": {
    "company": "Arondite",
    "source": "SimplifyJobs list",
@@ -445,11 +643,23 @@
    "status": "recruiter",
    "tried_on": "2026-12-12T20:35:23+00:00"
   },
+  "workable|beon": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "recruiter",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
   "workable|datavisor-jobs": {
    "company": "DataVisor",
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "workable|enroute": {
+   "company": "Enroute",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-12T22:30:22+00:00"
   },
   "workable|eqltech": {
    "company": "EQL Tech",
@@ -463,11 +673,35 @@
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
   },
+  "workable|node": {
+   "company": "Node.Digital",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
+  "workable|persimmons-ai": {
+   "company": "Persimmons",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
+  "workable|prolucid-technologies": {
+   "company": "Prolucid Technologies ",
+   "source": "SimplifyJobs list",
+   "status": "no US jobs",
+   "tried_on": "2026-12-12T22:30:22+00:00"
+  },
   "workable|prosync": {
    "company": "Prosync",
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
+  },
+  "workable|raydar": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "recruiter",
+   "tried_on": "2026-12-12T22:30:22+00:00"
   },
   "workable|serko-ltd": {
    "company": "Serko Ltd",
@@ -480,6 +714,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "workable|weekday-1": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "recruiter",
+   "tried_on": "2026-12-12T22:30:22+00:00"
   }
  }
 }
