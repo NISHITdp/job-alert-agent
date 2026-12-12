@@ -45,11 +45,11 @@ FORGET_AFTER_DAYS = 60                        # forget closed jobs after this, s
 HEADERS = {"Accept": "application/json"}
 
 # Your roles. Matched against the job TITLE only.
-FILTER_VERSION = 3   # bump this whenever titles or searches change: the next run quietly learns the newly matching jobs
+FILTER_VERSION = 4   # bump this whenever titles or searches change: the next run quietly learns the newly matching jobs
 
 # Strong data words: a title with one of these is always your field ("Marketing Data Scientist" is fine)
 DATA_ROLE = re.compile(
-    r"\bdata\b.{0,25}\b(scien\w*|analy\w*|engineer\w*|developer|modell?er|specialist|consultant)|"
+    r"\bdata\b.{0,25}\b(scien\w*|analy\w*|engineer\w*|developer|modell?er|consultant)|"
     r"\b(analytics|bi|etl|big ?data|data warehouse|data integration)\b.{0,20}\b(engineer|developer|analyst)|"
     r"\banalyst\b.{0,20}\b(data|analytics|insights?|bi)\b|"
     r"business intelligence|\b(business|product|insights?|reporting|marketing|analytics|quantitative|"
@@ -64,15 +64,16 @@ ROLE_WORDS = re.compile(
     r"\b(ai|artificial intelligence)\b.{0,30}\b(engineer|scientist|developer|consultant|specialist|analyst)|"
     r"\b(engineer|scientist|developer|specialist|analyst)\b.{0,30}\b(ai|artificial intelligence)\b|"
     r"software (development |dev )?engineer|software developer|\bswe\b|\bsde\b|"
-    r"(backend|back[- ]end|full[- ]?stack|python|platform|application) (software )?(engineer|developer)|"
+    r"(backend|back[- ]end|full[- ]?stack|python|platform) (software )?(engineer|developer)|"
+    r"application (software )?developer|"
     r"solutions? developer",
     re.I)
 TOO_SENIOR = re.compile(
-    r"\b(staff|principal|director|dir|head|vp|svp|evp|vice president|manager|mgr|lead|distinguished|fellow|"
+    r"\b(staff|principal|prin|director|dir|head|vp|svp|evp|vice president|manager|mgr|lead|distinguished|fellow|"
     r"architect|chief|president|partner)\b", re.I)
 # Never your role, even with data words in the title
 NEVER = re.compile(
-    r"\bintern(ship)?\b|\bco-?op\b|\bphd\b|postdoc|physician|nurse|technician|data cent(er|re)|"
+    r"\bintern(ship)?s?\b|\bco-?op\b|\bphd\b|postdoc|physician|nurse|technician|data cent(er|re)|"
     r"hardware|firmware|mechanical|electrical|\basic\b|fpga|\brtl\b|silicon|digital design|"
     r"data entry|apprentice", re.I)
 # Not your role, unless the title also has strong data words (then "Sales Data Analyst" stays)
@@ -87,22 +88,36 @@ NOT_YOUR_ROLE = re.compile(
 # Location: is this job in the US?
 US_STATES = ("AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|"
              "NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC")
-US_WORDS = re.compile(
-    rf"united states|\bu\.?s\.?a?\b|\bamericas?\b|\b({US_STATES})\b|new york|san francisco|seattle|chicago|austin|"
+US_WORDS = re.compile(      # US places written out (any capitals)
+    r"united states|\bamericas?\b|new york|san francisco|seattle|chicago|austin|irvine|la jolla|san mateo|"
+    r"redwood city|oakland|berkeley|santa clara|cupertino|santa monica|el segundo|pasadena|culver city|"
+    r"brooklyn|manhattan|jersey city|hoboken|stamford|bethesda|arlington|reston|mclean|herndon|"
     r"boston|los angeles|denver|atlanta|dallas|houston|miami|bay area|palo alto|mountain view|menlo park|"
     r"sunnyvale|san jose|san diego|washington|pittsburgh|philadelphia|phoenix|minneapolis|detroit|nashville|"
     r"charlotte|raleigh|salt lake|portland|columbus|st\.? louis|kansas city|california|texas|florida|illinois|"
-    r"massachusetts|virginia|georgia|colorado|ohio|michigan|pennsylvania|new jersey|north carolina|arizona",
+    r"massachusetts|virginia|georgia|colorado|ohio|michigan|pennsylvania|new jersey|north carolina|arizona|"
+    r"alabama|alaska|arkansas|connecticut|delaware|hawaii|idaho|indiana|iowa|kansas|kentucky|louisiana|maine|"
+    r"maryland|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new mexico|north dakota|"
+    r"oklahoma|oregon|rhode island|south carolina|south dakota|tennessee|utah|vermont|wisconsin|wyoming",
     re.I)
-NON_US = re.compile(
-    r"canada|toronto|vancouver|montreal|ontario|london|united kingdom|\buk\b|england|ireland|dublin|germany|berlin|"
+# US codes: CAPITALS only, so "in" / "or" / "me" / "us" in normal text don't count as Indiana / Oregon / Maine / US
+US_COUNTRY = re.compile(r"\b(US|USA|U\.S\.A?\.?)\b|\bUS[/&]")
+US_CODES = re.compile(rf"\b({US_STATES})\b")
+NON_US = re.compile(     # foreign places, whole words only ("india" must not match "Indianapolis")
+    r"\b(?:canada|toronto|vancouver|montreal|ontario|london|united kingdom|\buk\b|england|ireland|dublin|germany|berlin|"
     r"munich|france|paris|india|bangalore|bengaluru|hyderabad|pune|chennai|mumbai|delhi|gurgaon|noida|singapore|"
     r"japan|tokyo|australia|sydney|melbourne|brazil|são paulo|sao paulo|mexico|poland|warsaw|krakow|netherlands|"
     r"amsterdam|spain|madrid|barcelona|portugal|lisbon|israel|tel aviv|switzerland|zurich|sweden|stockholm|"
     r"denmark|copenhagen|norway|finland|italy|milan|romania|bucharest|philippines|manila|vietnam|korea|seoul|"
     r"china|beijing|shanghai|taiwan|taipei|hong kong|argentina|buenos aires|colombia|bogota|chile|costa rica|"
     r"emea|apac|latam|europe|serbia|ukraine|czech|prague|austria|vienna|belgium|egypt|nigeria|kenya|"
-    r"south africa|uae|dubai|saudi|turkey|istanbul|malaysia|indonesia|thailand|new zealand|estonia|lithuania",
+    r"south africa|uae|dubai|saudi|turkey|istanbul|malaysia|indonesia|thailand|new zealand|estonia|lithuania|"
+    r"bulgaria|sofia|cape town|johannesburg|nairobi|lagos|cairo|riyadh|doha|qatar|kuala lumpur|jakarta|bangkok|"
+    r"hanoi|ho chi minh|peru|lima|uruguay|montevideo|guadalajara|monterrey|hungary|budapest|greece|athens|"
+    r"cyprus|malta|luxembourg|scotland|edinburgh|manchester|glasgow|belfast|wales|cardiff|bracknell|"
+    r"latvia|riga|slovakia|bratislava|croatia|zagreb|slovenia|pakistan|karachi|lahore|bangladesh|dhaka|"
+    r"sri lanka|colombo|nepal|ghana|accra|morocco|tunisia|jordan|amman|bahrain|kuwait|oman|ecuador|quito|"
+    r"guatemala|panama|dominican|puerto rico|jamaica|bengaluru|gurugram|kolkata|ahmedabad|kochi|coimbatore)\b",
     re.I)
 
 # Sponsorship language in the job description
@@ -275,13 +290,20 @@ def in_us(job: dict) -> bool:
     if job["us"] is not None:                                # the board told us the country
         return job["us"]
     loc = job["location"] or ""
-    if not loc.strip() or re.search(r"\b\d+ locations\b", loc, re.I):
+    if not loc.strip() or re.search(r"\b\d+ locations\b|^\W*(in[- ]office|hybrid|on[- ]?site|office)\W*$", loc, re.I):
         return True                                          # no location / "3 Locations": keep it, you decide
-    if US_WORDS.search(loc):
+    return looks_us(loc) is not False and (looks_us(loc) or bool(re.search(r"\bremote\b|anywhere", loc, re.I)))
+
+
+def looks_us(text: str) -> bool | None:
+    """True = names a US place, False = names only foreign places, None = doesn't say."""
+    if US_WORDS.search(text) or US_COUNTRY.search(text):
         return True                                          # mentions a US place (even if others too)
-    if NON_US.search(loc):
+    if NON_US.search(text):
         return False
-    return bool(re.search(r"\bremote\b|anywhere", loc, re.I))  # plain "Remote": keep
+    if US_CODES.search(text):
+        return True                                          # "Austin, TX", "Remote - US"
+    return None
 
 
 def fill_description(job: dict) -> None:

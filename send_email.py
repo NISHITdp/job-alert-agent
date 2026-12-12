@@ -129,7 +129,7 @@ def build_email(jobs: list[dict], overnight: bool = False) -> tuple[str, str, st
 
 
 # %% Cell 4: send it through Gmail
-def send(subject: str, html_body: str, text_body: str) -> None:
+def send(subject: str, html_body: str, text_body: str, sender_name: str = "Job Alert Agent") -> None:
     address = os.environ.get("GMAIL_ADDRESS")
     password = os.environ.get("GMAIL_APP_PASSWORD", "").replace(" ", "")   # Google shows it with spaces
     to = os.environ.get("EMAIL_TO") or address
@@ -137,7 +137,7 @@ def send(subject: str, html_body: str, text_body: str) -> None:
         raise SystemExit("Missing GMAIL_ADDRESS or GMAIL_APP_PASSWORD. Put them in the .env file (see the guide).")
 
     msg = MIMEMultipart("alternative")
-    msg["Subject"], msg["From"], msg["To"] = subject, f"Job Alert Agent <{address}>", to
+    msg["Subject"], msg["From"], msg["To"] = subject, f"{sender_name} <{address}>", to
     msg.attach(MIMEText(text_body, "plain", "utf-8"))
     msg.attach(MIMEText(html_body, "html", "utf-8"))
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as server:

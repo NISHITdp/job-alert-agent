@@ -6,7 +6,8 @@
 #   3. runs discover.py    (about once an hour: adds companies found in real job links)
 #   4. runs fetch_jobs.py  (finds new jobs)
 #   5. runs send_email.py  (emails them to you, if there are any)
-#   6. saves the updated memory (seen jobs, discovered companies) back to the repo for the next run
+#   6. runs claude_alerts.py (every ~15 min: Google Alerts, GitHub job lists, Tavily -> a separate email)
+#   7. saves the updated memory (seen jobs, discovered companies, sent alerts) back to the repo for the next run
 #
 # Your Gmail address and app password come from GitHub "Secrets" (Settings > Secrets and variables > Actions),
 # never from this file.
@@ -60,12 +61,23 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
         run: python send_email.py
 
+      # Every ~15 minutes: jobs and LinkedIn posts the agent can't read directly, in their own email.
+      # If it fails, everything else still runs and saves.
+      - name: Claude job alerts
+        continue-on-error: true
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+        run: python claude_alerts.py
+
       # Only runs if the email step worked, so a failed email means the jobs are tried again next run
-      - name: Save memory of seen jobs and discovered companies
+      - name: Save memory (seen jobs, discovered companies, sent alerts)
         run: |
           git config user.name "job-alert-bot"
           git config user.email "job-alert-bot@users.noreply.github.com"
-          git add data/seen.json.gz data/pending_jobs.json data/discovery.json data/discovered_boards.csv
+          git add data/seen.json.gz data/pending_jobs.json data/discovery.json data/discovered_boards.csv \
+                  data/claude_alerts.json data/claude_pending.json
           if git diff --cached --quiet; then
             echo "Nothing new to save."
           else
