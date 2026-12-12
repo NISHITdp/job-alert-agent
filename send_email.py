@@ -29,6 +29,8 @@ from email.mime.text import MIMEText
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import fetch_jobs                             # role family, level and size for jobs saved before these existed
+
 PROJECT = Path(__file__).parent
 NEW_JOBS_FILE = PROJECT / "data" / "new_jobs.json"
 PREVIEW_FILE = PROJECT / "data" / "email_preview.html"
@@ -92,39 +94,85 @@ def job_card(j: dict) -> str:
         f'<a href="{e(j["url"])}" style="font-size:16px;font-weight:600;color:#0969da;text-decoration:none">'
         f'{e(j["title"])}</a><br>'
         f'<span style="font-size:14px"><b>{e(j["company"])}</b> · {e(j["location"] or "location not listed")}</span><br>'
-        f'<span style="font-size:13px;color:#57606a">{ago(j.get("posted_at", ""), j.get("day_only", False))}</span>'
-        f'{tag}{uiuc}</div>'
+        f'<span style="font-size:13px;color:#57606a">{chips(j)} · {ago(j.get("posted_at", ""), j.get("day_only", False))}'
+        f'</span>{tag}{uiuc}</div>'
     )
 
 
+CHIP = ('<span style="display:inline-block;padding:1px 7px;margin-right:4px;border-radius:10px;'
+        'background:#eef2f6;color:#24292f;font-size:12px">{}</span>')
+
+
+def chips(j: dict) -> str:
+    """Small labels: role family and level, e.g. [Data Science] [Entry]."""
+    group = j.get("role_group") or fetch_jobs.role_group(j["title"])
+    level = j.get("level") or fetch_jobs.job_level(j["title"])
+    return CHIP.format(html.escape(group)) + CHIP.format(html.escape(level))
+
+
+def summary(jobs: list[dict]) -> str:
+    """'5 Data Science, 3 Analyst / BI · 2 entry level'"""
+    groups = {}
+    for j in jobs:
+        g = j.get("role_group") or fetch_jobs.role_group(j["title"])
+        groups[g] = groups.get(g, 0) + 1
+    entry = sum(1 for j in jobs if (j.get("level") or fetch_jobs.job_level(j["title"])) == "Entry")
+    text = ", ".join(f"{n} {g}" for g, n in sorted(groups.items(), key=lambda kv: -kv[1]))
+    return text + (f" · {entry} entry level" if entry else "")
+
+
 # %% Cell 3: build the whole email
+SECTIONS = [  # (title, which jobs) in the order they appear in the email
+    ("Startups and small companies", lambda j: j["_size"] == "Startup / small"),
+    ("Mid-size companies", lambda j: j["_size"] == "Mid-size"),
+    ("Big companies", lambda j: j["_size"] == "Big"),
+    ("Company size not known", lambda j: j["_size"] == ""),
+]
+
+
 def build_email(jobs: list[dict], overnight: bool = False) -> tuple[str, str, str]:
-    """Returns (subject, html_body, plain_text_body)."""
+    """Returns (subject, html_body, plain_text_body). Jobs are grouped: startups first, big companies after,
+    then jobs that say no sponsorship, then citizens-only / clearance jobs."""
     now_local = datetime.now(LOCAL_TIME).strftime("%-I:%M %p")
-    main = [j for j in jobs if not j.get("sponsorship", "").startswith("🚫")]
+    for j in jobs:
+        j["_size"] = j.get("size", "")
     blocked = [j for j in jobs if j.get("sponsorship", "").startswith("🚫")]
-    top = (main or blocked)[0]
+    no_sponsor = [j for j in jobs if j.get("sponsorship", "").startswith("⚠️")]
+    rest = [j for j in jobs if j not in blocked and j not in no_sponsor]
+    sections = [(title, [j for j in rest if test(j)]) for title, test in SECTIONS]
+    sections += [("Says no sponsorship (still shown, you decide)", no_sponsor),
+                 ("Citizens only / security clearance (listed so you know they exist)", blocked)]
+    sections = [(t, js) for t, js in sections if js]
+    ordered = [j for _, js in sections for j in js]
+
+    top = ordered[0]
     more = f" +{len(jobs) - 1} more" if len(jobs) > 1 else ""
     subject = f"{len(jobs)} new job{'s' if len(jobs) > 1 else ''}: {top['title']} at {top['company']}{more} ({now_local})"
     if overnight:
         subject = "Overnight: " + subject
 
-    body = ['<div style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;max-width:680px">',
+    body = ['<meta charset="utf-8"><div style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;'
+            'max-width:680px">',
             f'<p style="font-size:14px;color:#57606a">{len(jobs)} new job{"s" if len(jobs) > 1 else ""} '
-            f'found at {now_local} (Central). Newest first.</p>']
-    body += [job_card(j) for j in main]
-    if blocked:
-        body.append('<p style="margin-top:24px;font-size:14px;color:#6e7781"><b>Citizens only / security clearance</b>'
-                    ' (listed so you know they exist; you probably can\'t apply)</p>')
-        body += [job_card(j) for j in blocked]
+            f'found at {now_local} (Central): {html.escape(summary(jobs))}.</p>']
+    for title, js in sections:
+        body.append(f'<h3 style="margin:20px 0 0;font-size:15px;color:#24292f">{html.escape(title)} ({len(js)})</h3>')
+        body += [job_card(j) for j in js]
     body.append('<p style="margin-top:24px;font-size:12px;color:#8c959f">Sent by your job-alert-agent. '
+                'Size = how many jobs the company has open (startup / small under 50, mid-size 50 to 300). '
                 '⚠️ = the post says no sponsorship. ✅ = the post says it sponsors. No tag = it doesn\'t say. '
                 '🎓 = this company hired UIUC international students on CPT/OPT.</p></div>')
 
-    text = [f"{len(jobs)} new jobs found at {now_local} (Central)\n"]
-    for j in main + blocked:
-        text.append(f"{j['title']} | {j['company']} | {j['location']} | {ago(j.get('posted_at', ''), j.get('day_only', False))}"
-                    f"{' | ' + j['sponsorship'] if j.get('sponsorship') else ''}\n{j['url']}\n")
+    text = [f"{len(jobs)} new jobs found at {now_local} (Central): {summary(jobs)}\n"]
+    for title, js in sections:
+        text.append(f"== {title} ({len(js)}) ==")
+        for j in js:
+            level = j.get("level") or fetch_jobs.job_level(j["title"])
+            text.append(f"{j['title']} | {j['company']} | {j['location']} | {level} | "
+                        f"{ago(j.get('posted_at', ''), j.get('day_only', False))}"
+                        f"{' | ' + j['sponsorship'] if j.get('sponsorship') else ''}\n{j['url']}\n")
+    for j in jobs:
+        j.pop("_size", None)
     return subject, "".join(body), "\n".join(text)
 
 

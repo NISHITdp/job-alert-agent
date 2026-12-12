@@ -269,6 +269,26 @@ def right_role(title: str) -> bool:
     return bool(DATA_ROLE.search(title)) or not NOT_YOUR_ROLE.search(title)
 
 
+def job_level(title: str) -> str:
+    """Seniority from the title: Entry, Mid, Senior or Not stated."""
+    t = title.lower()
+    if re.search(r"\b(senior|sr\.?|iii|iv|3|4|l[4-9])\b", t):
+        return "Senior"
+    if re.search(r"\b(entry|junior|jr\.?|associate|new grad|graduate|early career|university|campus|"
+                 r"apprentice|i|1|l1|l2|level 1|20\d\d start)\b", t):
+        return "Entry"
+    if re.search(r"\b(ii|2|l3|mid|intermediate)\b", t):
+        return "Mid"
+    return "Not stated"
+
+
+def company_size(open_jobs: int, own_site: bool) -> str:
+    """Rough company size from how many jobs it has open right now (big companies run their own sites)."""
+    if own_site or open_jobs >= 300:
+        return "Big"
+    return "Mid-size" if open_jobs >= 50 else "Startup / small"
+
+
 def role_group(title: str) -> str:
     """Which of your role families a title belongs to (shown in the email)."""
     t = title.lower()
@@ -383,8 +403,12 @@ def run() -> list[dict]:
         futures = {pool.submit(fetch_board, b): b for b in boards}
         for fut in as_completed(futures):
             try:
-                uiuc = int(futures[fut].get("uiuc_hires") or 0)       # UIUC CPT/OPT hires at this company
-                all_jobs.extend({**j, "uiuc_hires": uiuc} for j in fut.result())
+                board = futures[fut]
+                jobs = fut.result()
+                extra = {"uiuc_hires": int(board.get("uiuc_hires") or 0),          # UIUC CPT/OPT hires here
+                         "size": company_size(len(jobs), board["ats"] in career_sites.READERS),
+                         "company_jobs": len(jobs)}                                 # open jobs at this company
+                all_jobs.extend({**j, **extra} for j in jobs)
             except Exception as e:  # noqa: BLE001
                 b = futures[fut]
                 failed.append(f"{b['ats']}:{b['slug']} ({str(e)[:60]})")
@@ -426,6 +450,7 @@ def run() -> list[dict]:
         j["sponsorship_quote"] = sponsorship_quote(j["text"])
         j["found_at"] = now.isoformat(timespec="seconds")
         j["role_group"] = role_group(j["title"])
+        j["level"] = job_level(j["title"])
 
     # Order for the email: newest first, and citizens-only / clearance jobs at the bottom
     new.sort(key=lambda j: j["posted_at"] or "", reverse=True)

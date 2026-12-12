@@ -38,7 +38,7 @@ import requests
 import career_sites
 import fetch_jobs
 from discover import RECRUITERS, watched
-from send_email import LOCAL_TIME, ago, is_quiet_time, load_env, send
+from send_email import LOCAL_TIME, ago, chips, is_quiet_time, load_env, send, summary
 
 DATA_DIR = Path(__file__).parent / "data"
 STATE_FILE = DATA_DIR / "claude_alerts.json"        # last run times + everything already sent
@@ -360,12 +360,15 @@ def card(item: dict) -> str:
             f'<a href="{e(item["url"])}" style="font-size:16px;font-weight:600;color:#0969da;text-decoration:none">'
             f'{e(item["title"])}</a><br>'
             f'<span style="font-size:14px"><b>{e(item["company"] or "company not shown")}</b> · {e(where)}</span><br>'
-            f'<span style="font-size:13px;color:#57606a">{when} · via {e(item["source"])}</span></div>')
+            f'<span style="font-size:13px;color:#57606a">{chips(item)} · {when} · via {e(item["source"])}</span></div>')
 
 
 def build_email(items: list[dict], overnight: bool) -> tuple[str, str, str]:
     jobs = [i for i in items if i["kind"] == "job"]
     posts = [i for i in items if i["kind"] == "post"]
+    groups = sorted({fetch_jobs.role_group(i["title"]) for i in jobs},
+                    key=lambda g: -sum(1 for i in jobs if fetch_jobs.role_group(i["title"]) == g))
+    jobs = [i for g in groups for i in jobs if fetch_jobs.role_group(i["title"]) == g]   # biggest family first
     now_local = datetime.now(LOCAL_TIME).strftime("%-I:%M %p")
     counts = ", ".join(filter(None, [f"{len(jobs)} job{'s' * (len(jobs) != 1)}" if jobs else "",
                                      f"{len(posts)} LinkedIn post{'s' * (len(posts) != 1)}" if posts else ""]))
@@ -376,10 +379,12 @@ def build_email(items: list[dict], overnight: bool) -> tuple[str, str, str]:
         subject = "Overnight " + subject
     body = ['<meta charset="utf-8"><div style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;max-width:680px">',
             f'<p style="font-size:14px;color:#57606a">Found at {now_local} (Central): things your main agent can\'t '
-            'see directly. US only, your roles, no recruiters, no repeats.</p>']
-    if jobs:
-        body.append('<h3 style="margin:16px 0 0">Jobs</h3>')
-        body += [card(i) for i in jobs]
+            'see directly. US only, your roles, no recruiters, no repeats.'
+            + (f'<br><b>{len(jobs)} jobs:</b> {html.escape(summary(jobs))}' if jobs else '') + '</p>']
+    for group in groups:
+        in_group = [i for i in jobs if fetch_jobs.role_group(i["title"]) == group]
+        body.append(f'<h3 style="margin:20px 0 0;font-size:15px">{html.escape(group)} ({len(in_group)})</h3>')
+        body += [card(i) for i in in_group]
     if posts:
         body.append('<h3 style="margin:24px 0 0">LinkedIn hiring posts (last 24 hours)</h3>')
         body += [card(i) for i in posts]
