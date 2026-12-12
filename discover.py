@@ -75,7 +75,7 @@ def save_state(state: dict) -> None:
 def watched() -> set:
     """Every board the agent already reads, plus ones we removed on purpose (dead, test boards)."""
     keys = set()
-    for name in ("boards.csv", "career_sites.csv", "discovered_boards.csv", "removed_boards.csv"):
+    for name in ("boards.csv", "career_sites.csv", "discovered_boards.csv", "crawl_boards.csv", "removed_boards.csv"):
         path = DATA_DIR / name
         if path.exists():
             with path.open() as f:

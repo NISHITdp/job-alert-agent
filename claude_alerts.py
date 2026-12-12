@@ -298,7 +298,7 @@ def from_tavily(state: dict) -> list[dict]:
 def watched_names() -> set:
     """Company names the main agent already watches (to skip list rows it will catch itself, faster)."""
     names = set()
-    for name in ("boards.csv", "career_sites.csv", "discovered_boards.csv"):
+    for name in ("boards.csv", "career_sites.csv", "discovered_boards.csv", "crawl_boards.csv"):
         path = DATA_DIR / name
         if path.exists():
             with path.open() as f:

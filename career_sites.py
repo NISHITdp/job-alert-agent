@@ -33,6 +33,7 @@ import requests
 
 SITES_FILE = Path(__file__).parent / "data" / "career_sites.csv"                # added by hand
 DISCOVERED_FILE = Path(__file__).parent / "data" / "discovered_boards.csv"     # added by discover.py
+CRAWL_FILE = Path(__file__).parent / "data" / "crawl_boards.csv"               # added by crawl_boards.py
 # What we type into each site's search box. The title filter in fetch_jobs.py still decides what you get.
 SEARCHES = ["data", "machine learning", "AI", "analytics", "analyst", "software engineer",
             "software development engineer", "software developer", "forward deployed"]
@@ -260,7 +261,7 @@ def detail_text(j: dict) -> str:
 # %% Cell 4: the list of sites, and adding a Workday site from a job link
 def load_sites() -> list[dict]:
     rows = []
-    for path in (SITES_FILE, DISCOVERED_FILE):
+    for path in (SITES_FILE, DISCOVERED_FILE, CRAWL_FILE):
         if path.exists():
             with path.open() as f:
                 rows += [r for r in csv.DictReader(f) if r.get("ats") in READERS or r.get("ats") in BOARD_TYPES]

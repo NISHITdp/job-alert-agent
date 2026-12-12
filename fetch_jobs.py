@@ -75,7 +75,9 @@ TOO_SENIOR = re.compile(
 NEVER = re.compile(
     r"\bintern(ship)?s?\b|\bco-?op\b|\bphd\b|postdoc|physician|nurse|technician|data cent(er|re)|"
     r"hardware|firmware|mechanical|electrical|\basic\b|fpga|\brtl\b|silicon|digital design|"
-    r"data entry|apprentice", re.I)
+    r"data entry|apprentice|freelance|ai trainer|trainer project|annotat|data label|\brater\b|crowd ?work|"
+    r"ai training|flexible hours|human-in-the-loop|decision-makers|generative ai associate|, ai data\b|"
+    r"\bspeakers\b", re.I)
 # Not your role, unless the title also has strong data words (then "Sales Data Analyst" stays)
 NOT_YOUR_ROLE = re.compile(
     r"sales|account executive|recruit|marketing|legal|counsel|designer|design engineer|product manager|"
