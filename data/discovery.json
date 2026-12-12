@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-12T22:30:19+00:00",
+ "last_run": "2026-12-12T23:26:09+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -25,6 +25,18 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "ashby|base-operations": {
+   "company": "Base Operations",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:18+00:00"
+  },
+  "ashby|blp-digital": {
+   "company": "BLP",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:18+00:00"
+  },
   "ashby|bolna": {
    "company": "Bolna AI",
    "source": "Google Alerts",
@@ -37,6 +49,12 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "ashby|certifyos": {
+   "company": "CertifyOS",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:11+00:00"
+  },
   "ashby|chainlink-labs": {
    "company": "",
    "source": "Google Alerts",
@@ -48,6 +66,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
+  },
+  "ashby|clera": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "recruiter",
+   "tried_on": "2026-12-12T23:26:11+00:00"
   },
   "ashby|composio": {
    "company": "Composio",
@@ -103,6 +127,18 @@
    "status": "added",
    "tried_on": "2026-12-12T22:30:23+00:00"
   },
+  "ashby|ironsite": {
+   "company": "Ironsite AI",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:12+00:00"
+  },
+  "ashby|ivo-inc": {
+   "company": "Ivo Inc.",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:12+00:00"
+  },
   "ashby|jampack-ai": {
    "company": "Jampack AI",
    "source": "SimplifyJobs list",
@@ -138,6 +174,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "ashby|mollie": {
+   "company": "Mollie",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-12T23:26:18+00:00"
   },
   "ashby|netholabs": {
    "company": "Netholabs",
@@ -187,6 +229,12 @@
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
   },
+  "ashby|rainfallhealth": {
+   "company": "Rainfall Health",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:12+00:00"
+  },
   "ashby|remarcable-inc": {
    "company": "Remarcable, Inc.",
    "source": "SimplifyJobs list",
@@ -217,6 +265,12 @@
    "status": "added",
    "tried_on": "2026-12-12T22:30:23+00:00"
   },
+  "ashby|spear-ai": {
+   "company": "Spear AI",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:18+00:00"
+  },
   "ashby|stradahq": {
    "company": "Strada",
    "source": "SimplifyJobs list",
@@ -229,6 +283,12 @@
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
   },
+  "ashby|true-talent-solutions-partners": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "recruiter",
+   "tried_on": "2026-12-12T23:26:11+00:00"
+  },
   "ashby|viggle": {
    "company": "Viggle AI",
    "source": "SimplifyJobs list",
@@ -240,6 +300,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T22:30:22+00:00"
+  },
+  "ashby|zable": {
+   "company": "Zable",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:11+00:00"
   },
   "greenhouse|addepar1": {
    "company": "Addepar",
@@ -258,6 +324,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T22:30:22+00:00"
+  },
+  "greenhouse|aquia": {
+   "company": "Aquia",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:13+00:00"
   },
   "greenhouse|asteraearlycareer2027": {
    "company": "Astera Labs Early Career - North America 2027",
@@ -312,6 +384,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
+  },
+  "greenhouse|fanaticsfbg": {
+   "company": "Fanatics Betting & Gaming",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:12+00:00"
   },
   "greenhouse|freedomconsulting": {
    "company": "Freedom Technology Solutions Group",
@@ -475,6 +553,12 @@
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
   },
+  "greenhouse|smithrx": {
+   "company": "SmithRx",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:12+00:00"
+  },
   "greenhouse|spacex": {
    "company": "SpaceX",
    "source": "SimplifyJobs list",
@@ -487,6 +571,12 @@
    "status": "added",
    "tried_on": "2026-12-12T20:35:22+00:00"
   },
+  "greenhouse|spauldingridge": {
+   "company": "Spaulding Ridge",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:13+00:00"
+  },
   "greenhouse|stubhubinc": {
    "company": "StubHub",
    "source": "SimplifyJobs list",
@@ -498,6 +588,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "greenhouse|systemstechnologyresearch": {
+   "company": "STR",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:13+00:00"
   },
   "greenhouse|topsort": {
    "company": "Topsort",
@@ -547,6 +643,12 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "lever|aeratechnology": {
+   "company": "Aera Technology",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:11+00:00"
+  },
   "lever|bis": {
    "company": "BIS Safety Software",
    "source": "SimplifyJobs list",
@@ -565,11 +667,47 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "lever|jobgether": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "recruiter",
+   "tried_on": "2026-12-12T23:26:11+00:00"
+  },
+  "lever|lumafield": {
+   "company": "Lumafield",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:11+00:00"
+  },
   "lever|mytos": {
    "company": "Mytos",
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "lever|oowlish": {
+   "company": "Oowlish Technology",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:11+00:00"
+  },
+  "lever|riptidetech": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "gone",
+   "tried_on": "2026-12-12T23:26:11+00:00"
+  },
+  "lever|vestiairecollective": {
+   "company": "Vestiaire Collective",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-12T23:26:11+00:00"
+  },
+  "lever|weekdayworks": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "recruiter",
+   "tried_on": "2026-12-12T23:26:12+00:00"
   },
   "oracle|edel.fa.us2.oraclecloud.com|cx_2001": {
    "company": "Fortinet",
@@ -601,6 +739,36 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "smartrecruiters|aboutyougmbh": {
+   "company": "ABOUT YOU SE & Co. KG",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:16+00:00"
+  },
+  "smartrecruiters|applaudostudios": {
+   "company": "Applaudo Studios",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:17+00:00"
+  },
+  "smartrecruiters|boschgroup": {
+   "company": "Bosch Group",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:13+00:00"
+  },
+  "smartrecruiters|grimco": {
+   "company": "Grimco",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:11+00:00"
+  },
+  "smartrecruiters|ifs1": {
+   "company": "IFS",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:13+00:00"
+  },
   "smartrecruiters|marlabsinc1": {
    "company": "Marlabs Inc",
    "source": "SimplifyJobs list",
@@ -613,11 +781,29 @@
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
   },
+  "smartrecruiters|nemetschekse2": {
+   "company": "Nemetschek SE2",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:11+00:00"
+  },
   "smartrecruiters|nextcenturycorporation": {
    "company": "Next Century Corporation",
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "smartrecruiters|oneclick-ui": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "recruiter",
+   "tried_on": "2026-12-12T23:26:11+00:00"
+  },
+  "smartrecruiters|sapitbusinesssysteme": {
+   "company": "SAP IT Business Systeme",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:13+00:00"
   },
   "smartrecruiters|smarteragent": {
    "company": "Smarter Agent",
@@ -630,6 +816,30 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T22:30:22+00:00"
+  },
+  "smartrecruiters|t-systemsiberia": {
+   "company": "T-Systems Iberia",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-12T23:26:11+00:00"
+  },
+  "smartrecruiters|talentocrat": {
+   "company": "Talentocrat",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-12T23:26:16+00:00"
+  },
+  "smartrecruiters|tieto2": {
+   "company": "Tieto",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-12T23:26:11+00:00"
+  },
+  "workable|ajaib": {
+   "company": "Ajaib",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-12T23:26:17+00:00"
   },
   "workable|arondite": {
    "company": "Arondite",
@@ -649,6 +859,12 @@
    "status": "recruiter",
    "tried_on": "2026-12-12T22:30:22+00:00"
   },
+  "workable|creditorwatch": {
+   "company": "CreditorWatch",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-12T23:26:18+00:00"
+  },
   "workable|datavisor-jobs": {
    "company": "DataVisor",
    "source": "SimplifyJobs list",
@@ -667,6 +883,12 @@
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
   },
+  "workable|european-dynamics": {
+   "company": "EUROPEAN DYNAMICS",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-12T23:26:17+00:00"
+  },
   "workable|multimediallc": {
    "company": "Multi Media LLC",
    "source": "SimplifyJobs list",
@@ -678,6 +900,18 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T22:30:22+00:00"
+  },
+  "workable|optasia": {
+   "company": "Optasia",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-12T23:26:17+00:00"
+  },
+  "workable|pavago": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "recruiter",
+   "tried_on": "2026-12-12T23:26:17+00:00"
   },
   "workable|persimmons-ai": {
    "company": "Persimmons",
@@ -702,6 +936,12 @@
    "source": "Google Alerts",
    "status": "recruiter",
    "tried_on": "2026-12-12T22:30:22+00:00"
+  },
+  "workable|reversinglabs": {
+   "company": "ReversingLabs",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-12T23:26:17+00:00"
   },
   "workable|serko-ltd": {
    "company": "Serko Ltd",
