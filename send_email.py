@@ -24,6 +24,7 @@ import os
 import smtplib
 import sys
 from datetime import datetime, timezone
+from email.mime.application import MIMEApplication
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from pathlib import Path
@@ -177,17 +178,27 @@ def build_email(jobs: list[dict], overnight: bool = False) -> tuple[str, str, st
 
 
 # %% Cell 4: send it through Gmail
-def send(subject: str, html_body: str, text_body: str, sender_name: str = "Job Alert Agent") -> None:
+def send(subject: str, html_body: str, text_body: str, sender_name: str = "Job Alert Agent",
+         attachments: list[Path] | None = None) -> None:
     address = os.environ.get("GMAIL_ADDRESS")
     password = os.environ.get("GMAIL_APP_PASSWORD", "").replace(" ", "")   # Google shows it with spaces
     to = os.environ.get("EMAIL_TO") or address
     if not address or not password:
         raise SystemExit("Missing GMAIL_ADDRESS or GMAIL_APP_PASSWORD. Put them in the .env file (see the guide).")
 
-    msg = MIMEMultipart("alternative")
+    body = MIMEMultipart("alternative")
+    body.attach(MIMEText(text_body, "plain", "utf-8"))
+    body.attach(MIMEText(html_body, "html", "utf-8"))
+    if attachments:                                       # e.g. the interview prep PDF
+        msg = MIMEMultipart("mixed")
+        msg.attach(body)
+        for path in attachments:
+            part = MIMEApplication(Path(path).read_bytes(), Name=Path(path).name)
+            part["Content-Disposition"] = f'attachment; filename="{Path(path).name}"'
+            msg.attach(part)
+    else:
+        msg = body
     msg["Subject"], msg["From"], msg["To"] = subject, f"{sender_name} <{address}>", to
-    msg.attach(MIMEText(text_body, "plain", "utf-8"))
-    msg.attach(MIMEText(html_body, "html", "utf-8"))
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as server:
         server.login(address, password)
         server.send_message(msg)

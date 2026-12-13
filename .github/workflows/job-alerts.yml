@@ -2,12 +2,13 @@
 #
 # Every 5 minutes it:
 #   1. downloads your repo (code + boards list + memory of seen jobs)
-#   2. installs Python and the 2 libraries
+#   2. installs Python and the libraries
 #   3. runs discover.py    (about once an hour: adds companies found in real job links)
 #   4. runs fetch_jobs.py  (finds new jobs)
 #   5. runs send_email.py  (emails them to you, if there are any)
 #   6. runs claude_alerts.py (every ~15 min: Google Alerts, GitHub job lists, Tavily -> a separate email)
 #   6b. runs networking.py (once a day at 8:30 PM Central: 10 alumni + 4 founders with connection notes)
+#   6c. runs prep.py       (interview prep PDF: Mon-Sat 8:30 PM, coding set Fri-Sun 7 PM, weekly review Sun 8:30 PM)
 #   7. saves the updated memory (seen jobs, discovered companies, sent alerts) back to the repo for the next run
 #
 # Your Gmail address and app password come from GitHub "Secrets" (Settings > Secrets and variables > Actions),
@@ -81,13 +82,22 @@ jobs:
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
         run: python networking.py
 
+      # Interview prep: daily PDF Mon-Sat 8:30 PM, coding set Fri/Sat/Sun 7 PM, weekly review Sunday 8:30 PM.
+      - name: Interview prep
+        continue-on-error: true
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python prep.py
+
       # Only runs if the email step worked, so a failed email means the jobs are tried again next run
       - name: Save memory (seen jobs, discovered companies, sent alerts)
         run: |
           git config user.name "job-alert-bot"
           git config user.email "job-alert-bot@users.noreply.github.com"
           git add data/seen.json.gz data/pending_jobs.json data/discovery.json data/discovered_boards.csv \
-                  data/claude_alerts.json data/claude_pending.json data/networking.json
+                  data/claude_alerts.json data/claude_pending.json data/networking.json \
+                  data/prep_state.json
           if git diff --cached --quiet; then
             echo "Nothing new to save."
           else
