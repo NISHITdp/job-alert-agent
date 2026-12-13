@@ -45,7 +45,7 @@ STATE_FILE = ROOT / "data" / "prep_state.json"
 
 DAILY_AT, CODING_AT = (20, 30), (19, 0)       # 8:30 PM and 7:00 PM Central
 CODING_DAYS = {4, 5, 6}                       # Friday, Saturday, Sunday (Monday = 0)
-PRACTICE_URL = ""                             # your coding practice page (filled in when it's published)
+PRACTICE_URL = "https://claude.ai/artifact/GofuMRkwN6uHHbZfB6DhfM"   # your coding practice page
 START_DATE = date(2026, 12, 14)               # first prep email: Monday, December 14
 
 # Carlito = a free font that looks and measures the same as Calibri (Calibri itself can't be shared in a public repo)
@@ -327,9 +327,10 @@ def run() -> None:
             "easy to medium. The PDF has the problems (no solutions).",
             (f'Solve them on your practice page: <a href="{PRACTICE_URL}">{PRACTICE_URL}</a>' if PRACTICE_URL else
              "Solve them on your practice page in Claude."),
+            "If today's set isn't on the page yet, use the page's \"Load a set file\" link with the .json file attached here.",
             "Solutions come in Sunday's weekly PDF."])
         send(f"💻 Coding set for {now.strftime('%a %b %-d')}: {sql} SQL + {len(data['problems']) - sql} Python",
-             body, text, sender_name="Interview Prep", attachments=[coding_pdf(today)])
+             body, text, sender_name="Interview Prep", attachments=[coding_pdf(today), coding_file(today)])
         sent[f"coding:{key}"] = now.isoformat(timespec="seconds")
         print("Coding set sent.")
 

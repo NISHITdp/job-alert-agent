@@ -1,0 +1,70 @@
+{
+ "sets": [
+  {
+   "date": "warmup",
+   "title": "Warm-up set (try the editor)",
+   "problems": [
+    {
+     "id": "warmup-sql-1",
+     "lang": "sql",
+     "level": "Easy",
+     "title": "Delivered revenue by region",
+     "prompt": "For **delivered** orders only, return each customer region and its total revenue.\n\nReturn columns `region`, `revenue` (rounded to 2 decimals), sorted by `revenue` from highest to lowest. Watch out: the orders table has an exact duplicate row, and one order belongs to a customer who isn't in the customers table. Count each order once and ignore orders with no matching customer.",
+     "tables": "customers(customer_id, name, region)\norders(order_id, customer_id, amount, order_date, status)",
+     "setup": "CREATE TABLE customers (customer_id INTEGER, name TEXT, region TEXT);\nINSERT INTO customers VALUES (1,'Asha','East'),(2,'Ben','West'),(3,'Chen','East'),(4,'Dana','South');\nCREATE TABLE orders (order_id INTEGER, customer_id INTEGER, amount REAL, order_date TEXT, status TEXT);\nINSERT INTO orders VALUES\n(101,1,120.50,'2026-11-02','delivered'),(102,1,80.00,'2026-11-15','delivered'),\n(103,2,45.25,'2026-11-03','cancelled'),(104,2,200.00,'2026-12-01','delivered'),\n(105,3,99.99,'2026-12-02','delivered'),(106,3,NULL,'2026-12-05','pending'),\n(107,5,60.00,'2026-12-06','delivered'),(108,1,150.00,'2026-12-09','delivered'),\n(108,1,150.00,'2026-12-09','delivered');",
+     "starter": "-- write your query here\nSELECT\n",
+     "hint": "Remove the duplicate first (SELECT DISTINCT in a subquery or CTE), then INNER JOIN to customers so orders without a customer drop out.",
+     "solution": "WITH clean AS (\n  SELECT DISTINCT order_id, customer_id, amount, status\n  FROM orders\n)\nSELECT c.region, ROUND(SUM(o.amount), 2) AS revenue\nFROM clean o\nJOIN customers c ON c.customer_id = o.customer_id\nWHERE o.status = 'delivered'\nGROUP BY c.region\nORDER BY revenue DESC;",
+     "explanation": "The CTE `clean` keeps one copy of each order, so the duplicated order 108 counts once. The plain JOIN keeps only orders whose customer exists, so order 107 (customer 5) drops out. The WHERE keeps delivered orders, then GROUP BY region sums the amounts, and ORDER BY puts the biggest region first.",
+     "expected": "region | revenue\nEast | 450.49\nWest | 200"
+    },
+    {
+     "id": "warmup-sql-2",
+     "lang": "sql",
+     "level": "Medium",
+     "title": "Each customer's latest order",
+     "prompt": "Return each customer's most recent order.\n\nReturn columns `name`, `order_id`, `order_date`, sorted by `name`. Customers with no orders should not appear. If the latest date has the same order twice (a duplicate row), show it once.",
+     "tables": "customers(customer_id, name, region)\norders(order_id, customer_id, amount, order_date, status)",
+     "setup": "CREATE TABLE customers (customer_id INTEGER, name TEXT, region TEXT);\nINSERT INTO customers VALUES (1,'Asha','East'),(2,'Ben','West'),(3,'Chen','East'),(4,'Dana','South');\nCREATE TABLE orders (order_id INTEGER, customer_id INTEGER, amount REAL, order_date TEXT, status TEXT);\nINSERT INTO orders VALUES\n(101,1,120.50,'2026-11-02','delivered'),(102,1,80.00,'2026-11-15','delivered'),\n(103,2,45.25,'2026-11-03','cancelled'),(104,2,200.00,'2026-12-01','delivered'),\n(105,3,99.99,'2026-12-02','delivered'),(106,3,NULL,'2026-12-05','pending'),\n(107,5,60.00,'2026-12-06','delivered'),(108,1,150.00,'2026-12-09','delivered'),\n(108,1,150.00,'2026-12-09','delivered');",
+     "starter": "-- write your query here\nSELECT\n",
+     "hint": "Use ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY order_date DESC) and keep row number 1.",
+     "solution": "WITH ranked AS (\n  SELECT o.*, ROW_NUMBER() OVER (\n    PARTITION BY o.customer_id ORDER BY o.order_date DESC, o.order_id DESC\n  ) AS rn\n  FROM orders o\n)\nSELECT c.name, r.order_id, r.order_date\nFROM ranked r\nJOIN customers c ON c.customer_id = r.customer_id\nWHERE r.rn = 1\nORDER BY c.name;",
+     "explanation": "ROW_NUMBER gives each customer's orders a number starting at 1 for the newest date. Because it numbers rows one by one, a duplicated row gets 1 and 2, so keeping rn = 1 shows it once. Joining to customers turns the id into a name and drops order 107, whose customer doesn't exist. Dana has no orders, so she never appears.",
+     "expected": "name | order_id | order_date\nAsha | 108 | 2026-12-09\nBen | 104 | 2026-12-01\nChen | 106 | 2026-12-05"
+    },
+    {
+     "id": "warmup-py-1",
+     "lang": "python",
+     "level": "Easy",
+     "title": "Average resolution time per agent",
+     "prompt": "`tickets.csv` has support tickets. Some rows are exact duplicates and some tickets are still open (no `closed` time).\n\nDrop exact duplicate rows, ignore open tickets, and print each agent's average resolution time in hours, rounded to 1 decimal, sorted by agent name. Print it as a pandas Series with `print(result.to_string())`.",
+     "files": {
+      "tickets.csv": "ticket_id,agent,priority,opened,closed\n1,maya,high,2026-12-01 09:00,2026-12-01 11:30\n2,maya,low,2026-12-01 10:00,2026-12-02 10:00\n3,omar,high,2026-12-01 12:00,2026-12-01 13:00\n4,omar,medium,2026-12-02 08:00,\n5,lee,high,2026-12-02 09:15,2026-12-02 15:15\n6,lee,low,2026-12-02 11:00,2026-12-03 09:00\n7,maya,high,2026-12-03 07:30,2026-12-03 08:00\n7,maya,high,2026-12-03 07:30,2026-12-03 08:00\n8,omar,low,2026-12-03 10:00,2026-12-03 16:00\n"
+     },
+     "setup": "import pandas as pd",
+     "starter": "import pandas as pd\n\ndf = pd.read_csv('tickets.csv')\n# your code here\n",
+     "hint": "drop_duplicates(), dropna(subset=['closed']), convert both columns with pd.to_datetime, subtract, then .dt.total_seconds() / 3600.",
+     "solution": "import pandas as pd\n\ndf = pd.read_csv('tickets.csv')\ndf = df.drop_duplicates()\ndf = df.dropna(subset=['closed'])\ndf['hours'] = (pd.to_datetime(df['closed']) - pd.to_datetime(df['opened'])).dt.total_seconds() / 3600\nresult = df.groupby('agent')['hours'].mean().round(1).sort_index()\nprint(result.to_string())",
+     "explanation": "drop_duplicates removes the repeated ticket 7. dropna on `closed` removes ticket 4, which is still open. Subtracting the two datetimes gives a time difference, and total_seconds()/3600 turns it into hours. groupby('agent') then mean gives each agent's average, round(1) rounds it, and sort_index sorts by agent name.",
+     "expected": "agent\nlee     14.0\nmaya     9.0\nomar     3.5"
+    },
+    {
+     "id": "warmup-py-2",
+     "lang": "python",
+     "level": "Medium",
+     "title": "High-priority share per day",
+     "prompt": "Using `tickets.csv` (drop exact duplicates first, keep open tickets), print for each day the ticket count and the share of tickets that were high priority, as a percent rounded to 1 decimal.\n\nPrint a DataFrame with columns `day`, `tickets`, `high_pct`, sorted by `day`, using `print(out.to_string(index=False))`.",
+     "files": {
+      "tickets.csv": "ticket_id,agent,priority,opened,closed\n1,maya,high,2026-12-01 09:00,2026-12-01 11:30\n2,maya,low,2026-12-01 10:00,2026-12-02 10:00\n3,omar,high,2026-12-01 12:00,2026-12-01 13:00\n4,omar,medium,2026-12-02 08:00,\n5,lee,high,2026-12-02 09:15,2026-12-02 15:15\n6,lee,low,2026-12-02 11:00,2026-12-03 09:00\n7,maya,high,2026-12-03 07:30,2026-12-03 08:00\n7,maya,high,2026-12-03 07:30,2026-12-03 08:00\n8,omar,low,2026-12-03 10:00,2026-12-03 16:00\n"
+     },
+     "setup": "import pandas as pd",
+     "starter": "import pandas as pd\n\ndf = pd.read_csv('tickets.csv')\n# your code here\n",
+     "hint": "Make a `day` column from opened (pd.to_datetime(...).dt.date as a string), then groupby day with agg: count of tickets and mean of (priority == 'high').",
+     "solution": "import pandas as pd\n\ndf = pd.read_csv('tickets.csv').drop_duplicates()\ndf['day'] = pd.to_datetime(df['opened']).dt.strftime('%Y-%m-%d')\ndf['is_high'] = (df['priority'] == 'high')\nout = df.groupby('day').agg(tickets=('ticket_id', 'count'), high_pct=('is_high', 'mean')).reset_index()\nout['high_pct'] = (out['high_pct'] * 100).round(1)\nprint(out.sort_values('day').to_string(index=False))",
+     "explanation": "After dropping the duplicate, each ticket gets a `day` string from its opened time. `is_high` is True/False, and the mean of True/False is the share that are True. Named aggregation builds both columns in one groupby. Multiplying by 100 and rounding gives the percent.",
+     "expected": "       day  tickets  high_pct\n2026-12-01        3      66.7\n2026-12-02        3      33.3\n2026-12-03        2      50.0"
+    }
+   ]
+  }
+ ]
+}

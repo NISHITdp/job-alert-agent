@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coding practice</title>
+<meta name="claude:search" content="A SQL and Python practice editor for interview prep. Pick a day's set of problems, write code, run it in the browser, compare with the expected output, reveal hints and solutions, and submit to save your answer. Looks like a clean timetable-style workbench with a problem list and a code editor, similar to LeetCode or CodeSignal.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--grey:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#d9d9d9,#2c2c2c);--soft:light-dark(#f4f4f4,#181818);--red:#e4002b;--ok:light-dark(#0a7a3d,#3ddc84)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+pre,.scroll{overflow-x:auto}code,pre,textarea{font-family:"JetBrains Mono",ui-monospace,monospace}
+button,select{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{border-top:6px solid var(--ink);padding:18px 20px 14px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;max-width:1400px;margin:0 auto}
+h1{font-size:40px;line-height:1.05;margin:0;font-weight:800;font-stretch:112%}
+.meta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+select,.btn{min-height:44px;border:2px solid var(--ink);background:var(--bg);border-radius:0;padding:0 14px;cursor:pointer}
+.btn{font-weight:700}.btn.main{background:var(--ink);color:var(--bg)}.btn:focus-visible,select:focus-visible,textarea:focus-visible,li button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.btn[disabled]{opacity:.5;cursor:wait}
+#score{font-weight:800;font-size:20px}
+#score b{color:var(--red)}
+.file{font-size:14px;color:var(--grey);cursor:pointer;text-decoration:underline}
+.file input{display:none}
+</style>
+<header>
+  <div><h1>Coding practice</h1><div style="color:var(--grey)">SQL + Python · runs in your browser · answers saved when you submit</div></div>
+  <div class="meta">
+    <select id="setSel" aria-label="Problem set"></select>
+    <span id="score"></span>
+    <label class="file">Load a set file<input id="fileIn" type="file" accept=".json,application/json"></label>
+  </div>
+</header>
+
+<style>
+main{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:0;max-width:1400px;margin:0 auto;border-top:1px solid var(--line)}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+nav ol{list-style:none;margin:0;padding:0}
+nav li button{display:grid;grid-template-columns:44px minmax(0,1fr) 22px;gap:6px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 14px;cursor:pointer;min-height:56px}
+nav li button[aria-current=true]{background:var(--soft);box-shadow:inset 4px 0 0 var(--red)}
+.num{font-size:26px;font-weight:800;font-stretch:112%;line-height:1}
+.pt{font-size:15px;line-height:1.3}.pt small{display:block;color:var(--grey);font-size:13px}
+.st{font-weight:800;text-align:right}.st.pass{color:var(--ok)}.st.try{color:var(--red)}
+@media(max-width:860px){nav ol{display:flex;overflow-x:auto}nav li{flex:none;width:220px}}
+</style>
+<main>
+<nav aria-label="Problems"><ol id="list"></ol></nav>
+
+<style>
+section{padding:18px 20px 40px;border-left:1px solid var(--line)}
+@media(max-width:860px){section{border-left:0}}
+h2{font-size:30px;line-height:1.1;margin:0 0 6px;font-weight:800;font-stretch:108%}
+.chips{display:flex;gap:8px;margin-bottom:12px;font-size:13px;font-weight:700}
+.chips span{border:1.5px solid var(--ink);padding:2px 8px}
+.chips .lv{border-color:var(--red);color:var(--red)}
+#prompt p{margin:0 0 10px;max-width:75ch}#prompt code{background:var(--soft);padding:1px 5px;font-size:14px}
+details.data{margin:6px 0 14px;border:1px solid var(--line)}
+details.data summary{cursor:pointer;padding:10px 12px;font-weight:700;min-height:44px}
+#dataBox{padding:0 12px 12px}
+#dataBox table{border-collapse:collapse;font-size:13px;margin:6px 0 14px}
+#dataBox td,#dataBox th{border:1px solid var(--line);padding:3px 8px;text-align:left;white-space:nowrap}
+#dataBox h4{margin:10px 0 2px;font-size:14px}
+textarea{width:100%;min-height:300px;resize:vertical;font-size:14.5px;line-height:1.5;padding:12px;background:var(--soft);color:var(--ink);border:2px solid var(--ink);border-radius:0;tab-size:4;white-space:pre;overflow:auto}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.keys{font-size:13px;color:var(--grey);margin-left:auto;align-self:center}
+#verdict{font-weight:800;font-size:18px;min-height:26px;margin:6px 0}
+#verdict.pass{color:var(--ok)}#verdict.fail{color:var(--red)}
+.panes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+@media(max-width:700px){.panes{grid-template-columns:minmax(0,1fr)}}
+.pane h3{font-size:14px;margin:0 0 4px;color:var(--grey);font-weight:700}
+.pane pre{margin:0;background:var(--soft);border-left:4px solid var(--ink);padding:10px 12px;min-height:60px;font-size:13.5px;white-space:pre}
+.reveal{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+.reveal h3{margin:8px 0 4px;font-size:16px}
+.reveal pre{background:var(--soft);padding:10px 12px;font-size:13.5px}
+.reveal p{max-width:75ch;margin:4px 0 10px}
+#saved{font-size:13px;color:var(--grey)}
+</style>
+<section aria-live="polite">
+  <div class="chips" id="chips"></div>
+  <h2 id="title">Loading…</h2>
+  <div id="prompt"></div>
+  <details class="data" id="dataDet"><summary>See the tables / files</summary><div id="dataBox">Open to load…</div></details>
+  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Your code"></textarea>
+  <div class="bar">
+    <button class="btn main" id="runB">Run</button>
+    <button class="btn" id="subB">Submit</button>
+    <button class="btn" id="hintB">Hint</button>
+    <button class="btn" id="expB">Expected output</button>
+    <button class="btn" id="solB">Solution</button>
+    <button class="btn" id="resetB">Reset code</button>
+    <span class="keys">Tab indents · Shift+Enter runs</span>
+  </div>
+  <div id="verdict"></div><div id="saved"></div>
+  <div class="panes">
+    <div class="pane"><h3>Your output</h3><pre id="out"></pre></div>
+    <div class="pane" id="expPane" hidden><h3>Expected output</h3><pre id="exp"></pre></div>
+  </div>
+  <div class="reveal" id="hintBox" hidden><h3>Hint</h3><p id="hint"></p></div>
+  <div class="reveal" id="solBox" hidden><h3>Solution</h3><pre id="sol"></pre><h3>Why it works</h3><p id="expl"></p></div>
+</section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-wasm.js"></script>
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let SETS = [], set = null, cur = 0, subs = {}, db = null, uid = null, sqlP = null, pyP = null;
+
+const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const today = () => {const d = new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const norm = s => String(s ?? '').replace(/\r/g,'').split('\n').map(l => l.trimEnd()).join('\n').replace(/\n+$/,'').trim();
+const md = s => esc(s).split(/\n\s*\n/).map(p => '<p>'+p.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\n/g,'<br>')+'</p>').join('');
+
+function fmt(v){
+  if (v === null || v === undefined) return 'NULL';
+  if (typeof v === 'number' && !Number.isInteger(v)) return v.toFixed(2).replace(/0+$/,'').replace(/\.$/,'');
+  return String(v);
+}
+
+/* ---------- engines ---------- */
+function sqlEngine(){
+  if (!sqlP) sqlP = initSqlJs({locateFile: f => 'https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/' + f});
+  return sqlP;
+}
+async function runSQL(p, code){
+  const SQL = await sqlEngine();
+  const d = new SQL.Database();
+  try{
+    d.exec(p.setup);
+    const res = d.exec(code);
+    if (!res.length) return {out:'(query ran, no rows returned)'};
+    const r = res[res.length-1];
+    return {out:[r.columns.join(' | '), ...r.values.map(row => row.map(fmt).join(' | '))].join('\n')};
+  } catch(e){ return {out:'Error: '+e.message, err:true}; }
+  finally{ d.close(); }
+}
+function pyEngine(){
+  if (!pyP) { $('out').textContent = 'Loading Python and pandas (first time takes 10 to 20 seconds)…'; pyP = loadPyodide().then(async py => { await py.loadPackage(['pandas']); return py; }); }
+  return pyP;
+}
+async function runPy(p, code){
+  const py = await pyEngine();
+  let out = '';
+  py.setStdout({batched: s => out += s + '\n'});
+  py.setStderr({batched: s => out += s + '\n'});
+  for (const [n, c] of Object.entries(p.files || {})) py.FS.writeFile(n, c);
+  try{
+    await py.loadPackagesFromImports(code);
+    await py.runPythonAsync((p.setup || '') + '\n' + code, {globals: py.toPy({})});
+    return {out: out.trimEnd() || '(ran, printed nothing: use print())'};
+  } catch(e){
+    const lines = String(e.message || e).trim().split('\n');
+    return {out: (out ? out + '\n' : '') + lines.slice(-4).join('\n'), err:true};
+  }
+}
+const run = (p, code) => p.lang === 'sql' ? runSQL(p, code) : runPy(p, code);
+
+/* ---------- saving ---------- */
+const key = p => 'draft:' + p.id;
+async function saveSub(p, code, passed, out){
+  const rec = {code, passed, output: out, at: Date.now(), set: set.date, title: p.title};
+  subs[p.id] = rec;
+  store.set('sub:' + p.id, JSON.stringify(rec));
+  if (db && uid){
+    try{ await db.doc('data/users/' + uid + '/subs/' + p.id).set(rec); $('saved').textContent = 'Saved to your account ' + new Date().toLocaleTimeString(); }
+    catch(e){ $('saved').textContent = 'Saved on this device only (account save failed).'; }
+  } else $('saved').textContent = 'Saved on this device.';
+}
+async function loadSubs(){
+  for (const s of SETS) for (const p of s.problems){ const v = store.get('sub:' + p.id); if (v) try{ subs[p.id] = JSON.parse(v) }catch(e){} }
+  try{
+    db = await claude.use('db'); const user = await claude.use('user');
+    if (db && user){ uid = await user.id(); const snap = await db.collection('data/users/' + uid + '/subs').get(); for (const d of snap.docs) subs[d.id] = d.data(); }
+  } catch(e){}
+  renderList(); show(cur, true);
+}
+
+/* ---------- UI ---------- */
+function renderSets(){
+  $('setSel').innerHTML = SETS.map((s,i) => '<option value="'+i+'">'+esc(s.title || s.date)+'</option>').join('');
+  const t = today();
+  let pick = SETS.findIndex(s => s.date === t);
+  if (pick < 0){ const past = SETS.map((s,i)=>[s.date,i]).filter(([d]) => /^\d{4}-/.test(d) && d <= t).sort().pop(); pick = past ? past[1] : 0; }
+  selectSet(pick);
+}
+function selectSet(i){ set = SETS[i]; $('setSel').value = i; cur = 0; renderList(); show(0); }
+function renderList(){
+  if (!set) return;
+  const ps = set.problems, passed = ps.filter(p => subs[p.id]?.passed).length;
+  $('score').innerHTML = '<b>' + passed + '</b> / ' + ps.length + ' passed';
+  $('list').innerHTML = ps.map((p,i) => {
+    const s = subs[p.id], st = s ? (s.passed ? '<span class="st pass" title="passed">✓</span>' : '<span class="st try" title="tried">•</span>') : '<span class="st"></span>';
+    return '<li><button data-i="'+i+'" aria-current="'+(i===cur)+'"><span class="num">'+(i+1)+'</span><span class="pt">'+esc(p.title)+'<small>'+esc(p.lang.toUpperCase())+' · '+esc(p.level)+'</small></span>'+st+'</button></li>';
+  }).join('');
+}
+function show(i, keep){
+  cur = i; const p = set.problems[i];
+  renderList();
+  $('chips').innerHTML = '<span>'+esc(p.lang.toUpperCase())+'</span><span class="lv">'+esc(p.level)+'</span>';
+  $('title').textContent = p.title;
+  $('prompt').innerHTML = md(p.prompt) + (p.tables ? '<pre style="background:var(--soft);padding:8px 12px;font-size:13.5px">'+esc(p.tables)+'</pre>' : '');
+  if (!keep || !$('code').dataset.p || $('code').dataset.p !== p.id){
+    $('code').value = store.get(key(p)) ?? subs[p.id]?.code ?? p.starter ?? '';
+    $('code').dataset.p = p.id;
+    $('code').style.tabSize = p.lang === 'sql' ? 2 : 4;
+    $('out').textContent = ''; $('verdict').textContent = ''; $('verdict').className = '';
+    ['expPane','hintBox','solBox'].forEach(b => $(b).hidden = true);
+    $('dataDet').open = false; $('dataBox').textContent = 'Open to load…';
+  }
+  const s = subs[p.id];
+  $('saved').textContent = s ? ('Last submitted ' + new Date(s.at).toLocaleString() + (s.passed ? ' · passed' : ' · not passed yet')) : '';
+}
+async function showData(){
+  const p = set.problems[cur];
+  if (p.lang === 'sql'){
+    $('dataBox').textContent = 'Loading…';
+    const SQL = await sqlEngine(); const d = new SQL.Database(); d.exec(p.setup);
+    const names = d.exec("SELECT name FROM sqlite_master WHERE type='table' ORDER BY name")[0]?.values.map(v => v[0]) || [];
+    $('dataBox').innerHTML = names.map(n => { const r = d.exec('SELECT * FROM "'+n.replace(/"/g,'')+'"')[0];
+      return '<h4>'+esc(n)+'</h4><div class="scroll"><table><tr>'+r.columns.map(c=>'<th>'+esc(c)+'</th>').join('')+'</tr>'+r.values.map(row=>'<tr>'+row.map(v=>'<td>'+esc(fmt(v))+'</td>').join('')+'</tr>').join('')+'</table></div>'; }).join('');
+    d.close();
+  } else {
+    $('dataBox').innerHTML = Object.entries(p.files || {}).map(([n,c]) => { const rows = c.trim().split('\n').map(l => l.split(','));
+      return '<h4>'+esc(n)+'</h4><div class="scroll"><table><tr>'+rows[0].map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr>'+rows.slice(1).map(r=>'<tr>'+r.map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</table></div>'; }).join('') || 'No files for this problem.';
+  }
+}
+function busy(b){ ['runB','subB'].forEach(id => $(id).disabled = b); }
+async function doRun(submit){
+  const p = set.problems[cur], code = $('code').value;
+  busy(true); $('verdict').textContent = 'Running…'; $('verdict').className = '';
+  const r = await run(p, code); busy(false);
+  $('out').textContent = r.out;
+  const passed = !r.err && norm(r.out) === norm(p.expected);
+  if (submit){
+    $('verdict').textContent = passed ? '✓ Passed: your output matches exactly.' : '✗ Not yet: compare your output with the expected output.';
+    $('verdict').className = passed ? 'pass' : 'fail';
+    if (!passed){ $('exp').textContent = p.expected; $('expPane').hidden = false; }
+    await saveSub(p, code, passed, r.out); renderList();
+  } else { $('verdict').textContent = r.err ? 'Error (see output)' : (passed ? 'Output matches. Hit Submit to save it.' : 'Ran. Submit when you think it\'s right.'); }
+}
+
+/* ---------- events ---------- */
+$('list').addEventListener('click', e => { const b = e.target.closest('button[data-i]'); if (b) show(+b.dataset.i); });
+$('setSel').addEventListener('change', e => selectSet(+e.target.value));
+$('runB').addEventListener('click', () => doRun(false));
+$('subB').addEventListener('click', () => doRun(true));
+$('hintB').addEventListener('click', () => { $('hint').textContent = set.problems[cur].hint || 'No hint for this one.'; $('hintBox').hidden = false; });
+$('expB').addEventListener('click', () => { $('exp').textContent = set.problems[cur].expected; $('expPane').hidden = !$('expPane').hidden; });
+$('solB').addEventListener('click', () => { const p = set.problems[cur]; $('sol').textContent = p.solution; $('expl').textContent = p.explanation || ''; $('solBox').hidden = false; });
+$('resetB').addEventListener('click', () => { const p = set.problems[cur]; $('code').value = p.starter || ''; store.set(key(p), $('code').value); });
+$('dataDet').addEventListener('toggle', () => { if ($('dataDet').open) showData().catch(e => $('dataBox').textContent = 'Could not load: ' + e.message); });
+$('code').addEventListener('input', () => { const p = set.problems[cur]; store.set(key(p), $('code').value); });
+$('code').addEventListener('keydown', e => {
+  const t = e.target, p = set.problems[cur], ind = p.lang === 'sql' ? '  ' : '    ';
+  if (e.key === 'Enter' && (e.shiftKey || e.metaKey || e.ctrlKey)){ e.preventDefault(); doRun(false); return; }
+  if (e.key === 'Tab'){
+    e.preventDefault();
+    const s = t.selectionStart, en = t.selectionEnd, v = t.value;
+    const ls = v.lastIndexOf('\n', s - 1) + 1;
+    if (s === en && !e.shiftKey){ t.setRangeText(ind, s, en, 'end'); }
+    else {
+      const block = v.slice(ls, en), lines = block.split('\n');
+      const nb = lines.map(l => e.shiftKey ? l.replace(new RegExp('^ {1,' + ind.length + '}'), '') : ind + l).join('\n');
+      t.setRangeText(nb, ls, en, 'select');
+    }
+    t.dispatchEvent(new Event('input')); return;
+  }
+  if (e.key === 'Enter'){
+    const s = t.selectionStart, v = t.value, ls = v.lastIndexOf('\n', s - 1) + 1, line = v.slice(ls, s);
+    let lead = line.match(/^\s*/)[0]; if (p.lang === 'python' && /:\s*$/.test(line)) lead += ind;
+    e.preventDefault(); t.setRangeText('\n' + lead, s, t.selectionEnd, 'end'); t.dispatchEvent(new Event('input'));
+  }
+});
+$('fileIn').addEventListener('change', async e => {
+  const f = e.target.files[0]; if (!f) return;
+  try{ const j = JSON.parse(await f.text()); const ps = j.problems || j; if (!Array.isArray(ps) || !ps.length) throw new Error('no problems');
+    SETS.push({date: f.name.replace(/\.json$/,''), title: 'Loaded: ' + f.name, problems: ps}); renderSetsKeep(); selectSet(SETS.length - 1);
+  } catch(err){ $('verdict').textContent = 'That file isn\'t a coding set: ' + err.message; $('verdict').className = 'fail'; }
+  e.target.value = '';
+});
+function renderSetsKeep(){ $('setSel').innerHTML = SETS.map((s,i) => '<option value="'+i+'">'+esc(s.title || s.date)+'</option>').join(''); }
+
+fetch('sets.json').then(r => r.json()).then(j => {
+  SETS = (j.sets || []).filter(s => s.problems && s.problems.length);
+  SETS.sort((a,b) => (a.date === 'warmup') - (b.date === 'warmup') || (a.date < b.date ? 1 : -1));
+  renderSets(); loadSubs();
+}).catch(e => { $('title').textContent = 'Could not load the problem sets.'; $('prompt').textContent = e.message; });
+}
+</script>
+</body>
+</html>

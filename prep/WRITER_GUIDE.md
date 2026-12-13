@@ -167,10 +167,16 @@ grep -nP "[\x{2013}\x{2014}]" prep/days/*.md prep/coding/*.json   # must print n
 ```
 Then reread every answer once as a tough interviewer. Fix anything vague, wrong, or not tied to a decision.
 
+## Put new coding sets on the practice page
+Nishit practices the coding sets on a Claude artifact page ("Coding practice", slug `7ffd4495-fd32-498c-b540-a21ce2be1940`). The page reads a file `sets.json` that holds every set. Whenever you wrote a coding set:
+1. Run `python prep/build_sets.py` (writes `prep/practice/sets.json`), and include that file in your commit.
+2. If you have the `mcp__claude-artifacts__` tools (search for them if they load on search): call `list_files` with the slug, then `get_artifact` for its live version, then `publish_files` with the slug, that `base_version`, `mode: "patch"`, and only `files: [{"as": "sets.json", "path": "<absolute path to prep/practice/sets.json>"}]`. Never send index.html or any other file.
+3. If those tools are missing or refuse, say so in your final summary. The coding email also attaches the set's .json, and the page has a "Load a set file" link, so Nishit can still practice.
+
 ## Update progress and push
 Update `prep/progress.json`: `topic_index` (1 to 10), `topic_questions_done` (0 to 16 within the current topic; when it reaches 16, move to the next topic and set it to 0), `round`, `resume_depth_done`, `behavioral_done`, `case_studies_done`, `system_designs_done`, `coding_sets_done`, and append dates to `days_written` / `coding_written`.
-Commit only `prep/days/`, `prep/coding/` and `prep/progress.json`:
+Commit only `prep/days/`, `prep/coding/`, `prep/practice/sets.json` and `prep/progress.json`:
 ```
-git add prep/days prep/coding prep/progress.json && git commit -m "Prep content for <dates>" && git pull --rebase && git push
+git add prep/days prep/coding prep/practice/sets.json prep/progress.json && git commit -m "Prep content for <dates>" && git pull --rebase && git push
 ```
 If the push is rejected, `git pull --rebase` again and retry. Never touch any other file. Never commit `.env` or anything in `data/`.
