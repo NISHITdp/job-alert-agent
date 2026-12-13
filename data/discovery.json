@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-13T12:00:27+00:00",
+ "last_run": "2026-12-13T13:00:22+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -349,6 +349,12 @@
    "status": "added",
    "tried_on": "2026-12-12T22:30:22+00:00"
   },
+  "greenhouse|builtinintegrationsandbox": {
+   "company": "BuiltIn Integration Sandbox",
+   "source": "Google Alerts",
+   "status": "recruiter",
+   "tried_on": "2026-12-13T13:00:25+00:00"
+  },
   "greenhouse|clear": {
    "company": "CLEAR - Corporate",
    "source": "SimplifyJobs list",
@@ -505,6 +511,12 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "greenhouse|privateequityinsights": {
+   "company": "Private Equity Insights",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-13T13:00:25+00:00"
+  },
   "greenhouse|purestorage": {
    "company": "Everpure",
    "source": "SimplifyJobs list",
@@ -552,6 +564,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
+  },
+  "greenhouse|skdse": {
+   "company": "STARK ",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-13T13:00:25+00:00"
   },
   "greenhouse|smithrx": {
    "company": "SmithRx",
@@ -636,6 +654,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "greenhouse|workatbackbase": {
+   "company": "Backbase",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-13T13:00:25+00:00"
   },
   "greenhouse|xpengmotors": {
    "company": "XPENG",
@@ -900,6 +924,12 @@
    "source": "Google Alerts",
    "status": "no US jobs",
    "tried_on": "2026-12-12T23:26:17+00:00"
+  },
+  "workable|invisionai": {
+   "company": "Invision AI",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-13T13:00:25+00:00"
   },
   "workable|multimediallc": {
    "company": "Multi Media LLC",
