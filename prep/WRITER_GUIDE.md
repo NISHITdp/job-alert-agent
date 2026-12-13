@@ -13,7 +13,7 @@ Read these before writing anything:
 MS Information Management, UIUC (May 2026, GPA 3.90). BE Computer Science, DJ Sanghvi (University of Mumbai). Full-time Data Scientist at UIUC's Soybean Innovation Lab. Before: Sherwin-Williams data science intern + co-op (2025), BIG Consulting lead consultant (2025 to 2026), L&T Financial Services data engineering (2022 to 2024). Targets entry to mid-level Data Scientist, Data Engineer, AI/ML Engineer and Data Analyst roles. **Not** software engineering roles. His weak spot is technical depth: justifying technical choices and tradeoffs under cross-questioning. Everything you write should train exactly that.
 
 ## What to write each run
-For each date D = today and tomorrow (America/Chicago), in date order:
+For each date D = today, tomorrow and the day after (America/Chicago), in date order, skipping any date before 2026-12-14:
 - **Mon, Tue, Thu, Fri:** if `prep/days/D.md` is missing, write a daily file (8 topic questions + 2 resume-depth + 2 behavioral).
 - **Wed:** if missing, write a case-study file (kind: case).
 - **Sat:** if missing, write a system-design file (kind: system).
