@@ -10,3 +10,5 @@ data/analysis/
 data/audit.xlsx
 ~$*
 data/claude_preview.html
+data/networking_preview.html
+data/networking_raw.json

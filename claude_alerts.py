@@ -46,7 +46,8 @@ PENDING_FILE = DATA_DIR / "claude_pending.json"     # found during quiet hours, 
 PREVIEW_FILE = DATA_DIR / "claude_preview.html"
 
 EVERY_MINUTES = 14                 # the workflow calls this every 5 minutes; it works every ~15
-TAVILY_EVERY_MINUTES = 175         # Tavily every ~3 hours: 8 runs x 3 searches = ~720 a month (free: 1,000)
+TAVILY_EVERY_MINUTES = 235         # Tavily every ~4 hours: 6 runs x 3 searches = ~560 a month (free: 1,000,
+                                   # networking.py uses the other ~400)
 TAVILY_PER_RUN = 3
 POST_MAX_HOURS = 24                # LinkedIn posts older than this are dropped
 LIST_MAX_DAYS = 1                  # GitHub list rows: posted today or yesterday
