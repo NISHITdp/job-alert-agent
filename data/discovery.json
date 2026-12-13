@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-13T00:25:14+00:00",
+ "last_run": "2026-12-13T01:20:15+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -967,6 +967,12 @@
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:17+00:00"
   },
+  "workday|allstate.wd5.myworkdayjobs.com|allstate|allstate_careers": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:21+00:00"
+  },
   "workday|amat.wd1.myworkdayjobs.com|amat|external": {
    "company": "Applied Materials",
    "source": "SimplifyJobs list",
@@ -978,6 +984,24 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:16+00:00"
+  },
+  "workday|bah.wd1.myworkdayjobs.com|bah|bah_jobs": {
+   "company": "Booz Allen",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:17+00:00"
+  },
+  "workday|bcbst.wd1.myworkdayjobs.com|bcbst|external": {
+   "company": "BCBST",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:17+00:00"
+  },
+  "workday|blackrock.wd1.myworkdayjobs.com|blackrock|blackrock_professional": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:20+00:00"
   },
   "workday|blueorigin.wd5.myworkdayjobs.com|blueorigin|blueorigin": {
    "company": "Blue Origin",
@@ -996,6 +1020,18 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:17+00:00"
+  },
+  "workday|bracco.wd103.myworkdayjobs.com|bracco|braccocareers": {
+   "company": "Bracco",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:17+00:00"
+  },
+  "workday|broadcom.wd1.myworkdayjobs.com|broadcom|external_career": {
+   "company": "Broadcom",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:17+00:00"
   },
   "workday|caci.wd1.myworkdayjobs.com|caci|external": {
    "company": "CACI",
@@ -1021,11 +1057,41 @@
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:17+00:00"
   },
+  "workday|ciena.wd5.myworkdayjobs.com|ciena|careers": {
+   "company": "Ciena",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:17+00:00"
+  },
+  "workday|coke.wd1.myworkdayjobs.com|coke|coca-cola-careers": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:21+00:00"
+  },
+  "workday|conagrabrands.wd1.myworkdayjobs.com|conagrabrands|careers_us": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:19+00:00"
+  },
   "workday|csiweb.wd1.myworkdayjobs.com|csiweb|csi_careers": {
    "company": "CSI",
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:16+00:00"
+  },
+  "workday|draftkings.wd1.myworkdayjobs.com|draftkings|draftkings": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:19+00:00"
+  },
+  "workday|draper.wd5.myworkdayjobs.com|draper|draper_careers": {
+   "company": "Draper",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:17+00:00"
   },
   "workday|dulyhealthandcare.wd1.myworkdayjobs.com|dulyhealthandcare|duly": {
    "company": "Duly Health and Care",
@@ -1039,6 +1105,18 @@
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:16+00:00"
   },
+  "workday|expedia.wd108.myworkdayjobs.com|expedia|search": {
+   "company": "Expedia",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-13T01:20:21+00:00"
+  },
+  "workday|geaerospace.wd5.myworkdayjobs.com|geaerospace|ge_externalsite": {
+   "company": "GE Aerospace",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:17+00:00"
+  },
   "workday|generalmotors.wd5.myworkdayjobs.com|generalmotors|careers_gm": {
    "company": "General Motors",
    "source": "SimplifyJobs list",
@@ -1050,6 +1128,24 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:16+00:00"
+  },
+  "workday|group1001wd.wd5.myworkdayjobs.com|group1001wd|careers": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:19+00:00"
+  },
+  "workday|highmarkhealth.wd1.myworkdayjobs.com|highmarkhealth|highmark": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:19+00:00"
+  },
+  "workday|hitachi.wd1.myworkdayjobs.com|hitachi|hitachi": {
+   "company": "Hitachi",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:17+00:00"
   },
   "workday|hntb.wd5.myworkdayjobs.com|hntb|hntb_careers": {
    "company": "HNTB",
@@ -1063,6 +1159,12 @@
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:16+00:00"
   },
+  "workday|hp.wd5.myworkdayjobs.com|hp|externalcareersite": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "recruiter",
+   "tried_on": "2026-12-13T01:20:19+00:00"
+  },
   "workday|hpe.wd5.myworkdayjobs.com|hpe|acjobsite": {
    "company": "Hewlett Packard Enterprise",
    "source": "SimplifyJobs list",
@@ -1074,6 +1176,30 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:17+00:00"
+  },
+  "workday|intel.wd1.myworkdayjobs.com|intel|external": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:21+00:00"
+  },
+  "workday|invesco.wd1.myworkdayjobs.com|invesco|ivz": {
+   "company": "Invesco",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:17+00:00"
+  },
+  "workday|invesco.wd1.myworkdayjobs.com|invesco|ivzearlycareers": {
+   "company": "Invesco",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:17+00:00"
+  },
+  "workday|jll.wd1.myworkdayjobs.com|jll|jllcareers": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:22+00:00"
   },
   "workday|kla.wd1.myworkdayjobs.com|kla|annarbor": {
    "company": "KLA",
@@ -1093,11 +1219,29 @@
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:17+00:00"
   },
+  "workday|lifefitness.wd1.myworkdayjobs.com|lifefitness|searchlfn": {
+   "company": "Life Fitness",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:17+00:00"
+  },
+  "workday|lilly.wd115.myworkdayjobs.com|lilly|lly": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:22+00:00"
+  },
   "workday|lplfinancial.wd1.myworkdayjobs.com|lplfinancial|university": {
    "company": "LPL Financial Holdings",
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:17+00:00"
+  },
+  "workday|marvell.wd1.myworkdayjobs.com|marvell|marvellcareers2": {
+   "company": "Marvell",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:17+00:00"
   },
   "workday|micron.wd1.myworkdayjobs.com|micron|external": {
    "company": "Micron Technology",
@@ -1117,6 +1261,12 @@
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:17+00:00"
   },
+  "workday|ncratleos.wd1.myworkdayjobs.com|ncratleos|ext_non_usalteos": {
+   "company": "NCR Atleos",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:17+00:00"
+  },
   "workday|nike.wd1.myworkdayjobs.com|nike|nke": {
    "company": "Nike",
    "source": "SimplifyJobs list",
@@ -1129,11 +1279,29 @@
    "status": "recruiter",
    "tried_on": "2026-12-13T00:25:16+00:00"
   },
+  "workday|ocbc.wd102.myworkdayjobs.com|ocbc|external": {
+   "company": "Ocbc",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-13T01:20:20+00:00"
+  },
   "workday|pae.wd1.myworkdayjobs.com|pae|amentum_careers": {
    "company": "Amentum",
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:17+00:00"
+  },
+  "workday|paypal.wd1.myworkdayjobs.com|paypal|jobs": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:20+00:00"
+  },
+  "workday|pluralsight.wd1.myworkdayjobs.com|pluralsight|careers": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:19+00:00"
   },
   "workday|relx.wd3.myworkdayjobs.com|relx|relx": {
    "company": "RELX",
@@ -1147,11 +1315,53 @@
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:16+00:00"
   },
+  "workday|revantage.wd1.myworkdayjobs.com|revantage|revantage": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:21+00:00"
+  },
+  "workday|rollsroyce.wd3.myworkdayjobs.com|rollsroyce|intern_graduate": {
+   "company": "Rolls-Royce",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:17+00:00"
+  },
   "workday|salesforce.wd12.myworkdayjobs.com|salesforce|futureforce_newgradroles": {
    "company": "Salesforce",
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-13T00:25:16+00:00"
+  },
+  "workday|sbdinc.wd1.myworkdayjobs.com|sbdinc|stanley_black_decker_career_site": {
+   "company": "Stanley Black & Decker",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:18+00:00"
+  },
+  "workday|sggovterp.wd102.myworkdayjobs.com|sggovterp|publicservicecareers": {
+   "company": "Sggovterp",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-13T01:20:22+00:00"
+  },
+  "workday|shipt.wd1.myworkdayjobs.com|shipt|shipt_external": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:20+00:00"
+  },
+  "workday|sierraspace.wd1.myworkdayjobs.com|sierraspace|sierra_space_external_career_site": {
+   "company": "Sierra Space",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:18+00:00"
+  },
+  "workday|silabs.wd1.myworkdayjobs.com|silabs|siliconlabscareers": {
+   "company": "Silicon Laboratories",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:18+00:00"
   },
   "workday|snc.wd1.myworkdayjobs.com|snc|snc_external_career_site": {
    "company": "Sierra Nevada Corporation",
@@ -1200,6 +1410,36 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-13T00:25:16+00:00"
+  },
+  "workday|ultra.wd3.myworkdayjobs.com|ultra|uiccareers": {
+   "company": "Ultra Intelligence and Communications",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:17+00:00"
+  },
+  "workday|ultra.wd3.myworkdayjobs.com|ultra|ultra-careers": {
+   "company": "Ultra",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:17+00:00"
+  },
+  "workday|uniphore.wd503.myworkdayjobs.com|uniphore|uniphore": {
+   "company": "Uniphore",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-13T01:20:20+00:00"
+  },
+  "workday|vermeer.wd5.myworkdayjobs.com|vermeer|externalcareersite": {
+   "company": "Vermeer",
+   "source": "SimplifyJobs list",
+   "status": "recruiter",
+   "tried_on": "2026-12-13T01:20:19+00:00"
+  },
+  "workday|visa.wd5.myworkdayjobs.com|visa|visa": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T01:20:20+00:00"
   }
  }
 }
