@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-13T01:20:15+00:00",
+ "last_run": "2026-12-13T02:15:18+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -961,6 +961,12 @@
    "status": "recruiter",
    "tried_on": "2026-12-12T22:30:22+00:00"
   },
+  "workday|accenture.wd103.myworkdayjobs.com|accenture|accenturecareers": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T02:15:21+00:00"
+  },
   "workday|adobe.wd5.myworkdayjobs.com|adobe|external_experienced": {
    "company": "Adobe",
    "source": "SimplifyJobs list",
@@ -1057,11 +1063,29 @@
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:17+00:00"
   },
+  "workday|cambiumlearning.wd1.myworkdayjobs.com|cambiumlearning|camb": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T02:15:21+00:00"
+  },
+  "workday|capitalone.wd12.myworkdayjobs.com|capitalone|capital_one": {
+   "company": "Capitalone",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-13T02:15:21+00:00"
+  },
   "workday|ciena.wd5.myworkdayjobs.com|ciena|careers": {
    "company": "Ciena",
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T01:20:17+00:00"
+  },
+  "workday|cloudera.wd5.myworkdayjobs.com|cloudera|external_career": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T02:15:21+00:00"
   },
   "workday|coke.wd1.myworkdayjobs.com|coke|coca-cola-careers": {
    "company": "",
@@ -1074,6 +1098,12 @@
    "source": "Google Alerts",
    "status": "blocked",
    "tried_on": "2026-12-13T01:20:19+00:00"
+  },
+  "workday|corrohealth.wd1.myworkdayjobs.com|corrohealth|corrohealthindia": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T02:15:21+00:00"
   },
   "workday|csiweb.wd1.myworkdayjobs.com|csiweb|csi_careers": {
    "company": "CSI",
@@ -1135,6 +1165,12 @@
    "status": "blocked",
    "tried_on": "2026-12-13T01:20:19+00:00"
   },
+  "workday|gsk.wd5.myworkdayjobs.com|gsk|gskcareers": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T02:15:21+00:00"
+  },
   "workday|highmarkhealth.wd1.myworkdayjobs.com|highmarkhealth|highmark": {
    "company": "",
    "source": "Google Alerts",
@@ -1177,6 +1213,12 @@
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:17+00:00"
   },
+  "workday|imh.wd108.myworkdayjobs.com|imh|intermountaincareers": {
+   "company": "Imh",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-13T02:15:21+00:00"
+  },
   "workday|intel.wd1.myworkdayjobs.com|intel|external": {
    "company": "",
    "source": "Google Alerts",
@@ -1194,6 +1236,12 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T01:20:17+00:00"
+  },
+  "workday|ironmountain.wd5.myworkdayjobs.com|ironmountain|iron-mountain-jobs": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T02:15:21+00:00"
   },
   "workday|jll.wd1.myworkdayjobs.com|jll|jllcareers": {
    "company": "",
@@ -1243,6 +1291,12 @@
    "status": "blocked",
    "tried_on": "2026-12-13T01:20:17+00:00"
   },
+  "workday|mastercard.wd1.myworkdayjobs.com|mastercard|corporatecareers": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T02:15:21+00:00"
+  },
   "workday|micron.wd1.myworkdayjobs.com|micron|external": {
    "company": "Micron Technology",
    "source": "SimplifyJobs list",
@@ -1260,6 +1314,12 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:17+00:00"
+  },
+  "workday|nasdaq.wd1.myworkdayjobs.com|nasdaq|global_external_site": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-13T02:15:21+00:00"
   },
   "workday|ncratleos.wd1.myworkdayjobs.com|ncratleos|ext_non_usalteos": {
    "company": "NCR Atleos",
