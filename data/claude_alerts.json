@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2026-12-13T13:32:29+00:00",
- "last_run": "2026-12-13T20:52:18+00:00",
- "last_tavily": "",
+ "last_run": "2026-12-13T21:11:09+00:00",
+ "last_tavily": "2026-12-13T21:11:14+00:00",
  "sent": {
   "job:advanced sterilization products|associate software engineer": "2026-12-12",
   "job:alpimmo immobilier sa|data analyst": "2026-12-13",
@@ -103,5 +103,5 @@
   "job:york space systems|flight software platform engineer": "2026-12-12",
   "job:zotec partners|software engineer 1": "2026-12-12"
  },
- "tavily_next": 0
+ "tavily_next": 3
 }
