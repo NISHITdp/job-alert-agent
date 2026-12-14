@@ -1,1 +1,35 @@
-[]
+[
+ {
+  "kind": "post",
+  "source": "Tavily search",
+  "title": "Alex Beskin's Post - LinkedIn",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/alex-beskin-6aaa692_chobani-data-analytics-team-is-hiring-activity-7538046179947954176-srjc",
+  "author": "Alex Beskin",
+  "posted_at": "2026-12-14T01:04:19+00:00",
+  "snippet": "Chobani Data & Analytics team is hiring! We have 3 open roles: - Data Scientist / Machine Learning https://lnkd.in/guU3EKXt - Lead Data Engineer",
+  "location": ""
+ },
+ {
+  "kind": "post",
+  "source": "Tavily search",
+  "title": "David Stepania posted this - LinkedIn",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/stepania_hiring-qa-engineers-full-stack-devs-and-activity-7537938911403319296-6eN_",
+  "author": "Stepania",
+  "posted_at": "2026-12-13T17:58:04+00:00",
+  "snippet": "Hiring QA engineers, full-stack devs and a data engineer. All of them needed someone yesterday (offshore positions) We just filled a few QA",
+  "location": ""
+ },
+ {
+  "kind": "post",
+  "source": "Tavily search",
+  "title": "Mohan Nayak - AI Engineer II - LinkedIn",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/mohan-nayak-49954392_ai-engineer-ii-activity-7537919058000654336-p3A_",
+  "author": "Mohan Nayak",
+  "posted_at": "2026-12-13T16:39:11+00:00",
+  "snippet": "AMERICAN EXPRESS IS HIRING – AI ENGINEER ! Company: American Express Role: AI Engineer II (Agentic Platform Engineering) Work mode: Hybrid",
+  "location": ""
+ }
+]
