@@ -1,5 +1,49 @@
 [
  {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Senior Data Engineer / Data Engineer, Performance Marketing",
+  "company": "Aritzia",
+  "location": "Seattle WA USA SO Seattle",
+  "url": "https://aritzia.wd3.myworkdayjobs.com/en-US/External/job/Seattle-WA-USA-SO---Seattle/Digital---Senior-Data-Engineer---Data-Engineer--Performance-Marketing_R0025857/apply/useMyLastApplication?q=washington&ref=levels.fyi&src=levels.fyi",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "... Data Engineer / Data Engineer, you will bridge data modeling and analytics to transform raw data into high-quality, reliable data assets to empower self"
+ },
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Associate Data Engineer, AI Studio",
+  "company": "Visa",
+  "location": "US Austin TX",
+  "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Austin-TX/Associate-Data-Engineer--AI-Studio_REF090692W/apply/useMyLastApplication?share_id=APPLICANT_SOURCE-6-7ff55aa7be1010011182ef030bb00000",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "... Data Engineer, with a strong development background, whose primary objective will be to extend our AI as a Service platform to the Public Cloud while"
+ },
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "AI Product Business Analyst - AI Enablement, AVP",
+  "company": "Statestreet",
+  "location": "Burlington Massachusetts",
+  "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Burlington-Massachusetts/AI-Platform-SME--AVP_R-792291-1/apply/autofillWithResume?ref=newopenjob.com",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "AI Platform Product Expert – P943894 Who we are looking for The Senior AI Platform Product Expert will play a key role in delivering AI-enabled capabilities"
+ },
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "AI Business Analyst - HR Technology",
+  "company": "Amat",
+  "location": "Santa ClaraCA",
+  "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/AI-Business-Analyst---HR-Technology_R2623413/apply/applyManually",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "Who We Are Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new"
+ },
+ {
   "kind": "post",
   "source": "Tavily search",
   "title": "Alex Beskin's Post - LinkedIn",
