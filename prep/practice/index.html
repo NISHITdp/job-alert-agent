@@ -108,7 +108,18 @@ textarea{width:100%;min-height:300px;resize:vertical;font-size:14.5px;line-heigh
 </main>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-asm.js"></script>
-<script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
+<script>
+{ /* The page can't host .zip/.whl files, so they ship as base64 text and are turned back into bytes when Python asks for them. */
+  const BIN = new Set(["numpy-1.26.4-cp312-cp312-pyodide_2024_0_wasm32.whl", "pandas-2.2.0-cp312-cp312-pyodide_2024_0_wasm32.whl", "python_dateutil-2.9.0.post0-py2.py3-none-any.whl", "python_stdlib.zip", "pytz-2024.1-py2.py3-none-any.whl", "six-1.16.0-py2.py3-none-any.whl"]), real = window.fetch.bind(window);
+  const b64 = t => { const s = atob(t), n = s.length, a = new Uint8Array(n); for (let i = 0; i < n; i++) a[i] = s.charCodeAt(i); return a; };
+  window.fetch = async (u, o) => {
+    const url = String(u && u.url ? u.url : u), name = url.split('?')[0].split('/').pop();
+    if (BIN.has(name)) { const t = await (await real('pyodide/' + name + '.b64.txt')).text(); return new Response(b64(t.trim()), {status: 200, headers: {'Content-Type': 'application/octet-stream'}}); }
+    return real(u, o);
+  };
+}
+</script>
+<script src="pyodide/pyodide.js"></script>
 <script>
 {
 const $ = id => document.getElementById(id);
@@ -144,17 +155,16 @@ async function runSQL(p, code){
   finally{ d.close(); }
 }
 function pyEngine(){
-  if (!pyP) { if (typeof loadPyodide !== 'function') return Promise.reject(new Error('The Python engine did not load. Check your internet and reload the page.')); $('out').textContent = 'Loading Python and pandas (first time takes 10 to 20 seconds)…'; pyP = loadPyodide().then(async py => { await py.loadPackage(['pandas']); return py; }).catch(e => { pyP = null; throw e; }); }
+  if (!pyP) { if (typeof loadPyodide !== 'function') return Promise.reject(new Error('The Python engine did not load. Check your internet and reload the page.')); $('out').textContent = 'Loading Python and pandas (first time takes 10 to 20 seconds)…'; pyP = loadPyodide({indexURL: new URL('pyodide/', location.href).href}).then(async py => { $('out').textContent = 'Loading pandas…'; await py.loadPackage(['pandas']); return py; }).catch(e => { pyP = null; throw e; }); }
   return pyP;
 }
 async function runPy(p, code){
-  const py = await pyEngine();
+  const py = await Promise.race([pyEngine(), new Promise((_, no) => setTimeout(() => no(new Error('Python took over 2 minutes to load. Reload the page and try again.')), 120000))]);
   let out = '';
   py.setStdout({batched: s => out += s + '\n'});
   py.setStderr({batched: s => out += s + '\n'});
   for (const [n, c] of Object.entries(p.files || {})) py.FS.writeFile(n, c);
   try{
-    await py.loadPackagesFromImports(code);
     await py.runPythonAsync((p.setup || '') + '\n' + code, {globals: py.toPy({})});
     return {out: out.trimEnd() || '(ran, printed nothing: use print())'};
   } catch(e){

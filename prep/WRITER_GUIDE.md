@@ -151,7 +151,7 @@ Scope: data, ML and AI systems only (see plan.md). Not generic web backends.
 ```
 Rules:
 - 5 SQL first, then 5 Python. SQL must run in **SQLite** (no `QUALIFY`, no `DATE_TRUNC`; use `strftime`). Use 8 to 25 rows of realistic data that include traps (NULLs, duplicates, ties, a missing join key).
-- Python problems run in a browser with pandas, numpy and scikit-learn available, files in the current folder. Print the answer with `print()` and make the output deterministic (sort, round, `random_state`). Keep CSVs small (10 to 40 rows).
+- Python problems run in a browser with ONLY pandas, numpy and the Python standard library (no scikit-learn, no other packages), files in the current folder. For modeling-style tasks, use pandas/numpy (e.g. a train/test split by date, a baseline prediction, computing accuracy, precision, recall or RMSE by hand). Print the answer with `print()` and make the output deterministic (sort, round, `random_state`). Keep CSVs small (10 to 40 rows).
 - Every prompt must state the exact output: columns, order, rounding, sort.
 - Never write `expected` by hand. Fill it by running the checker, then run it again to confirm:
   `python prep/check_coding.py prep/coding/D.json --fill && python prep/check_coding.py prep/coding/D.json`
