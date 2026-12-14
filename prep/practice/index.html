@@ -107,7 +107,7 @@ textarea{width:100%;min-height:300px;resize:vertical;font-size:14.5px;line-heigh
 </section>
 </main>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-wasm.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-asm.js"></script>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
 <script>
 {
@@ -128,7 +128,7 @@ function fmt(v){
 
 /* ---------- engines ---------- */
 function sqlEngine(){
-  if (!sqlP) sqlP = initSqlJs({locateFile: f => 'https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/' + f});
+  if (!sqlP){ if (typeof initSqlJs !== 'function') return Promise.reject(new Error('The SQL engine did not load. Check your internet and reload the page.')); sqlP = initSqlJs().catch(e => { sqlP = null; throw e; }); }
   return sqlP;
 }
 async function runSQL(p, code){
@@ -144,7 +144,7 @@ async function runSQL(p, code){
   finally{ d.close(); }
 }
 function pyEngine(){
-  if (!pyP) { $('out').textContent = 'Loading Python and pandas (first time takes 10 to 20 seconds)…'; pyP = loadPyodide().then(async py => { await py.loadPackage(['pandas']); return py; }); }
+  if (!pyP) { if (typeof loadPyodide !== 'function') return Promise.reject(new Error('The Python engine did not load. Check your internet and reload the page.')); $('out').textContent = 'Loading Python and pandas (first time takes 10 to 20 seconds)…'; pyP = loadPyodide().then(async py => { await py.loadPackage(['pandas']); return py; }).catch(e => { pyP = null; throw e; }); }
   return pyP;
 }
 async function runPy(p, code){
@@ -237,7 +237,10 @@ function busy(b){ ['runB','subB'].forEach(id => $(id).disabled = b); }
 async function doRun(submit){
   const p = set.problems[cur], code = $('code').value;
   busy(true); $('verdict').textContent = 'Running…'; $('verdict').className = '';
-  const r = await run(p, code); busy(false);
+  let r;
+  try { r = await run(p, code); }
+  catch(e){ r = {out: 'Could not run: ' + (e && e.message || e), err: true}; }
+  finally { busy(false); }
   $('out').textContent = r.out;
   const passed = !r.err && norm(r.out) === norm(p.expected);
   if (submit){
