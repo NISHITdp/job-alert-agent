@@ -34,5 +34,41 @@
   "found_at": "2026-12-14T07:10:25+00:00",
   "role_group": "Software Engineering",
   "level": "Not stated"
+ },
+ {
+  "key": "goog:82406396443665094",
+  "company": "Google",
+  "title": "Senior Software Engineer",
+  "location": "Sunnyvale, CA, USA / Kirkland, WA, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/82406396443665094",
+  "posted_at": "2026-12-14T07:37:49+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 127,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-14T07:40:18+00:00",
+  "role_group": "Software Engineering",
+  "level": "Senior"
+ },
+ {
+  "key": "goog:119824976160137926",
+  "company": "Google",
+  "title": "Software Engineer III, AI/ML, Core",
+  "location": "New York, NY, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/119824976160137926",
+  "posted_at": "2026-12-14T07:37:48+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 127,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-14T07:40:18+00:00",
+  "role_group": "AI / ML",
+  "level": "Senior"
  }
 ]
