@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2026-12-14T14:21:37+00:00",
- "last_run": "2026-12-14T17:06:24+00:00",
- "last_tavily": "2026-12-14T13:16:29+00:00",
+ "last_run": "2026-12-14T17:22:43+00:00",
+ "last_tavily": "2026-12-14T17:23:16+00:00",
  "sent": {
   "job:advanced sterilization products|associate software engineer": "2026-12-12",
   "job:alpimmo immobilier sa|data analyst": "2026-12-13",
@@ -23,6 +23,7 @@
   "job:baylor scott white health|analytics developer 1": "2026-12-12",
   "job:boeing|entry level software engineer developers": "2026-12-13",
   "job:boeing|software engineer": "2026-12-12",
+  "job:boeing|software engineer machine learning": "2026-12-14",
   "job:california correctional health care services|employer data analyst": "2026-12-12",
   "job:cantor fitzgerald|associate software developer": "2026-12-13",
   "job:cgi|business analyst entry level": "2026-12-12",
@@ -43,12 +44,14 @@
   "job:freedom technology solutions group llc|junior software engineer 744": "2026-12-12",
   "job:general atomics|software developer i": "2026-12-13",
   "job:generalmotors|senior data scientist": "2026-12-14",
+  "job:genpact|sr analyst bi reporting and data visualization 4b": "2026-12-14",
   "job:guidehouse|data scientist": "2026-12-12",
   "job:hbk hottinger br el kj r|redhawk software engineer": "2026-12-12",
   "job:ibm|entry level supply chain software developer": "2026-12-14",
   "job:infosys|java full stack developer": "2026-12-12",
   "job:ingram content group|business systems analyst": "2026-12-12",
   "job:iso new england inc|business analyst": "2026-12-12",
+  "job:jj|data analyst cx insights": "2026-12-14",
   "job:johns hopkins applied physics laboratory|quantum software engineer new grad": "2026-12-14",
   "job:ketch|backend engineer": "2026-12-12",
   "job:klyros growth solutions|associate business analyst": "2026-12-14",
@@ -105,6 +108,7 @@
   "job:treehouse foods|application developer business applications process automation": "2026-12-13",
   "job:trinzic|entry level software engineer flight software and computer vision": "2026-12-12",
   "job:true anomaly|flight software engineer i": "2026-12-12",
+  "job:tsys|senior marketing data analyst": "2026-12-14",
   "job:uicgs bowhead family of companies|junior power bi and power platform analyst": "2026-12-12",
   "job:university of chicago|software engineer": "2026-12-12",
   "job:ust|junior full stack developer": "2026-12-12",
@@ -126,5 +130,5 @@
   "post:7538046179947954176": "2026-12-14",
   "post:7538149838635421696": "2026-12-14"
  },
- "tavily_next": 3
+ "tavily_next": 6
 }
