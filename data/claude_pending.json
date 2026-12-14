@@ -11,6 +11,28 @@
   "location": ""
  },
  {
+  "kind": "job",
+  "source": "Jobright Data Analysis",
+  "title": "Research Data Analyst 1",
+  "company": "Stanford University",
+  "location": "Stanford, CA",
+  "url": "https://jobright.ai/jobs/info/69a0e5c45218a81676721ce6?utm_campaign=Data%20Analysis&utm_source=1103",
+  "posted_at": "2026-12-13T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
+  "source": "Jobright Business Analyst",
+  "title": "Associate Business Analyst",
+  "company": "Meridien Labs",
+  "location": "Austin, TX, United States",
+  "url": "https://jobright.ai/jobs/info/6b1f81cd22255db1d5b28826?utm_campaign=Business%20Analyst&utm_source=1103",
+  "posted_at": "2026-12-13T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
   "kind": "post",
   "source": "Tavily search",
   "title": "David Stepania posted this - LinkedIn",
