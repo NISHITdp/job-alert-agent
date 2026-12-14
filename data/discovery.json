@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-14T11:00:30+00:00",
+ "last_run": "2026-12-14T12:00:28+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -348,6 +348,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T22:30:22+00:00"
+  },
+  "greenhouse|bpcs": {
+   "company": "Blueprint Technologies",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-14T12:00:57+00:00"
   },
   "greenhouse|builtinintegrationsandbox": {
    "company": "BuiltIn Integration Sandbox",
@@ -990,6 +996,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T20:35:22+00:00"
+  },
+  "workable|talentpluto": {
+   "company": "talentpluto",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-14T12:00:57+00:00"
   },
   "workable|thorlabs": {
    "company": "Thorlabs",
