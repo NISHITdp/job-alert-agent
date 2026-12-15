@@ -326,5 +326,22 @@
   "found_at": "2026-12-15T10:40:20+00:00",
   "role_group": "AI / ML",
   "level": "Senior"
+ },
+ {
+  "key": "ab:hcompany:93edfd57-8341-4b0b-a618-7fcadfba407a",
+  "company": "H Company",
+  "title": "Founding Forward Deployed Engineer - US - NY",
+  "location": "Hybrid New York (Remote)",
+  "url": "https://jobs.ashbyhq.com/hcompany/93edfd57-8341-4b0b-a618-7fcadfba407a",
+  "posted_at": "2026-12-15T10:43:20+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Startup / small",
+  "company_jobs": 27,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-15T10:45:26+00:00",
+  "role_group": "Forward Deployed",
+  "level": "Not stated"
  }
 ]
