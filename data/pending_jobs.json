@@ -204,5 +204,23 @@
   "found_at": "2026-12-15T07:30:19+00:00",
   "role_group": "AI / ML",
   "level": "Not stated"
+ },
+ {
+  "key": "goog:95728972678996678",
+  "company": "Google",
+  "title": "Research Engineer, Frontier Safety Mitigations, DeepMind",
+  "location": "Mountain View, CA, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/95728972678996678",
+  "posted_at": "2026-12-15T08:38:04+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 113,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-15T08:40:18+00:00",
+  "role_group": "Software Engineering",
+  "level": "Not stated"
  }
 ]
