@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-15T06:00:26+00:00",
+ "last_run": "2026-12-15T07:00:22+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -805,6 +805,12 @@
    "status": "added",
    "tried_on": "2026-12-12T23:26:13+00:00"
   },
+  "smartrecruiters|liftedanupworkcompany": {
+   "company": "Lifted, an Upwork Company\u2122",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-15T07:02:16+00:00"
+  },
   "smartrecruiters|marlabsinc1": {
    "company": "Marlabs Inc",
    "source": "SimplifyJobs list",
@@ -835,6 +841,12 @@
    "status": "recruiter",
    "tried_on": "2026-12-12T23:26:11+00:00"
   },
+  "smartrecruiters|phonepelimited": {
+   "company": "PHONEPE LIMITED",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-15T07:02:16+00:00"
+  },
   "smartrecruiters|sapitbusinesssysteme": {
    "company": "SAP IT Business Systeme",
    "source": "Google Alerts",
@@ -859,6 +871,12 @@
    "status": "added",
    "tried_on": "2026-12-12T22:30:22+00:00"
   },
+  "smartrecruiters|sosi1": {
+   "company": "SOSi",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-15T07:02:16+00:00"
+  },
   "smartrecruiters|t-systemsiberia": {
    "company": "T-Systems Iberia",
    "source": "Google Alerts",
@@ -870,6 +888,12 @@
    "source": "Google Alerts",
    "status": "no US jobs",
    "tried_on": "2026-12-12T23:26:16+00:00"
+  },
+  "smartrecruiters|thenielsencompany": {
+   "company": "The Nielsen Company",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-15T07:02:16+00:00"
   },
   "smartrecruiters|tieto2": {
    "company": "Tieto",
