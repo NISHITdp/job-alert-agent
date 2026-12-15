@@ -222,5 +222,22 @@
   "found_at": "2026-12-15T08:40:18+00:00",
   "role_group": "Software Engineering",
   "level": "Not stated"
+ },
+ {
+  "key": "gh:itd:4552786009",
+  "company": "itD Tech",
+  "title": "Senior Data Engineer (6415)",
+  "location": "Menlo Park, CA",
+  "url": "https://job-boards.greenhouse.io/itd/jobs/4552786009",
+  "posted_at": "2026-12-15T09:16:56+00:00",
+  "us": null,
+  "uiuc_hires": 0,
+  "size": "Startup / small",
+  "company_jobs": 44,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-15T09:20:15+00:00",
+  "role_group": "Data Engineering",
+  "level": "Senior"
  }
 ]
