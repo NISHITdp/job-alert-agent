@@ -117,5 +117,23 @@
   "found_at": "2026-12-15T07:02:17+00:00",
   "role_group": "Software Engineering",
   "level": "Not stated"
+ },
+ {
+  "key": "goog:117189790385742534",
+  "company": "Google",
+  "title": "Senior Software Engineer, Full Stack, Google Search",
+  "location": "Mountain View, CA, USA / Boulder, CO, USA / Seattle, WA, USA / San Francisco, CA, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/117189790385742534",
+  "posted_at": "2026-12-15T07:07:03+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 116,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-15T07:10:22+00:00",
+  "role_group": "Software Engineering",
+  "level": "Senior"
  }
 ]
