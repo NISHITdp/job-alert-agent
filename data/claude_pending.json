@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "kind": "job",
+  "source": "Jobright Data Analysis",
+  "title": "Data Scientist",
+  "company": "PayPal",
+  "location": "Chicago, IL, United States",
+  "url": "https://jobright.ai/jobs/info/6b0f59e41878ab7c82035188?utm_campaign=Data%20Analysis&utm_source=1103",
+  "posted_at": "2026-12-14T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
+  "source": "Jobright Software Engineer",
+  "title": "Software Engineer - Switch Design",
+  "company": "Supermicro",
+  "location": "San Jose, CA, United States",
+  "url": "https://jobright.ai/jobs/info/6b20d14ca3e8a71b2c7e1bf1?utm_campaign=Software%20Engineering&utm_source=1103",
+  "posted_at": "2026-12-14T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ }
+]
