@@ -308,5 +308,23 @@
   "found_at": "2026-12-15T09:55:30+00:00",
   "role_group": "AI / ML",
   "level": "Entry"
+ },
+ {
+  "key": "goog:108832952258831046",
+  "company": "Google",
+  "title": "Senior Software Engineer, AI/ML GenAI",
+  "location": "Mountain View, CA, USA / Pittsburgh, PA, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/108832952258831046",
+  "posted_at": "2026-12-15T10:37:17+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 111,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-15T10:40:20+00:00",
+  "role_group": "AI / ML",
+  "level": "Senior"
  }
 ]
