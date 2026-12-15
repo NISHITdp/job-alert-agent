@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-14T14:21:37+00:00",
- "last_run": "2026-12-15T02:27:26+00:00",
+ "last_run": "2026-12-15T02:42:32+00:00",
  "last_tavily": "2026-12-15T01:27:24+00:00",
  "sent": {
   "job:adobe|software development engineer 2027 university graduate": "2026-12-14",
@@ -71,6 +71,7 @@
   "job:klyros growth solutions|associate business analyst": "2026-12-14",
   "job:kratos defense and security solutions|business analyst": "2026-12-12",
   "job:l e k consulting|data science associate": "2026-12-12",
+  "job:labcorp|associate data scientist": "2026-12-15",
   "job:lazarus ai|forward deployed software engineer": "2026-12-14",
   "job:leidos|ai ml engineer": "2026-12-12",
   "job:leonardo drs|software engineer i ii radar software": "2026-12-12",
@@ -113,6 +114,7 @@
   "job:rtx|software engineer i": "2026-12-12",
   "job:saab inc|associate software engineer": "2026-12-12",
   "job:saic|software engineer associate": "2026-12-12",
+  "job:santa clara family health plan|business systems analyst i ii iii": "2026-12-15",
   "job:siemens eda siemens digital industries software|software engineer computational geometry": "2026-12-14",
   "job:siemens|software engineer computational geometry": "2026-12-14",
   "job:skyryse|junior software engineer": "2026-12-12",
@@ -126,6 +128,7 @@
   "job:str|software engineer": "2026-12-12",
   "job:synergy|technical business analyst": "2026-12-12",
   "job:takeda|data engineer": "2026-12-13",
+  "job:tantalus systems|analytics engineer": "2026-12-15",
   "job:tech x|software developer": "2026-12-12",
   "job:the cadmus group|senior data engineer": "2026-12-12",
   "job:the city university of new york|business data and reporting analyst": "2026-12-12",
