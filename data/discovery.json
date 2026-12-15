@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-15T11:45:24+00:00",
+ "last_run": "2026-12-15T12:45:24+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -943,6 +943,12 @@
    "status": "recruiter",
    "tried_on": "2026-12-12T22:30:22+00:00"
   },
+  "workable|calio-consulting-group": {
+   "company": "CALIO Consulting Group",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-15T12:45:28+00:00"
+  },
   "workable|creditorwatch": {
    "company": "CreditorWatch",
    "source": "Google Alerts",
@@ -979,6 +985,12 @@
    "status": "no US jobs",
    "tried_on": "2026-12-13T13:00:25+00:00"
   },
+  "workable|justone-gr": {
+   "company": "JUST ONE | Recruitment & Executive Search agency",
+   "source": "Google Alerts",
+   "status": "recruiter",
+   "tried_on": "2026-12-15T12:45:28+00:00"
+  },
   "workable|multimediallc": {
    "company": "Multi Media LLC",
    "source": "SimplifyJobs list",
@@ -1009,6 +1021,12 @@
    "status": "added",
    "tried_on": "2026-12-12T22:30:22+00:00"
   },
+  "workable|proactive-technology-management": {
+   "company": "Proactive Technology Management",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-15T12:45:28+00:00"
+  },
   "workable|prolucid-technologies": {
    "company": "Prolucid Technologies ",
    "source": "SimplifyJobs list",
@@ -1038,6 +1056,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T20:35:22+00:00"
+  },
+  "workable|stradit": {
+   "company": "StradIT",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-15T12:45:28+00:00"
   },
   "workable|talentpluto": {
    "company": "talentpluto",
