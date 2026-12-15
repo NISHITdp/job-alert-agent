@@ -170,5 +170,39 @@
   "found_at": "2026-12-15T07:20:20+00:00",
   "role_group": "Software Engineering",
   "level": "Not stated"
+ },
+ {
+  "key": "gh:reddit:8486996",
+  "company": "Reddit",
+  "title": "Senior Machine Learning Platform Engineer",
+  "location": "Remote - United States",
+  "url": "https://job-boards.greenhouse.io/reddit/jobs/8486996",
+  "posted_at": "2026-12-15T07:29:35+00:00",
+  "us": null,
+  "uiuc_hires": 0,
+  "size": "Mid-size",
+  "company_jobs": 178,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-15T07:30:19+00:00",
+  "role_group": "AI / ML",
+  "level": "Senior"
+ },
+ {
+  "key": "gh:reddit:8486997",
+  "company": "Reddit",
+  "title": "Machine Learning Platform Engineer",
+  "location": "Remote - United States",
+  "url": "https://job-boards.greenhouse.io/reddit/jobs/8486997",
+  "posted_at": "2026-12-15T07:29:32+00:00",
+  "us": null,
+  "uiuc_hires": 0,
+  "size": "Mid-size",
+  "company_jobs": 178,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-15T07:30:19+00:00",
+  "role_group": "AI / ML",
+  "level": "Not stated"
  }
 ]
