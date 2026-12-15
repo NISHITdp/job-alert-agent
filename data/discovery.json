@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-15T19:45:18+00:00",
+ "last_run": "2026-12-15T20:45:19+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -1524,6 +1524,12 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:16+00:00"
+  },
+  "workday|nordsonhcm.wd501.myworkdayjobs.com|nordsonhcm|nordsoncareers": {
+   "company": "Nordson",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-15T20:45:31+00:00"
   },
   "workday|northeastern.wd1.myworkdayjobs.com|northeastern|careers": {
    "company": "",
