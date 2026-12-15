@@ -135,5 +135,22 @@
   "found_at": "2026-12-15T07:10:22+00:00",
   "role_group": "Software Engineering",
   "level": "Senior"
+ },
+ {
+  "key": "ab:hinge-health:029922c4-a481-45b2-81f9-9c4dd76d3f1d",
+  "company": "Hinge Health",
+  "title": "Senior Software Engineer - Full Stack",
+  "location": "San Francisco-HQ (Remote)",
+  "url": "https://jobs.ashbyhq.com/hinge-health/029922c4-a481-45b2-81f9-9c4dd76d3f1d",
+  "posted_at": "2026-12-15T07:11:47+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Mid-size",
+  "company_jobs": 74,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-15T07:15:19+00:00",
+  "role_group": "Software Engineering",
+  "level": "Senior"
  }
 ]
