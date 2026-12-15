@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-15T12:45:24+00:00",
+ "last_run": "2026-12-15T13:45:21+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -492,6 +492,12 @@
    "source": "SimplifyJobs list",
    "status": "no US jobs",
    "tried_on": "2026-12-12T22:30:22+00:00"
+  },
+  "greenhouse|k18inc": {
+   "company": "K18 Hair",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-15T13:45:51+00:00"
   },
   "greenhouse|machindustries": {
    "company": "Mach Industries",
