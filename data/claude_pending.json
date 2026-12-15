@@ -1,5 +1,16 @@
 [
  {
+  "kind": "job",
+  "source": "Google Alerts",
+  "title": "Senior/AI/ML Engineer",
+  "company": "Generalmotors",
+  "location": "remote united states",
+  "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/remote---united-states/senior-ai-ml-engineer_jr-202625776-1/apply/useMyLastApplication",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "... ML Engineer or AI/ML Engineer. The level for this role will be determined based on the selected candidate's qualifications, skills, and experience ..."
+ },
+ {
   "kind": "post",
   "source": "Google Alerts",
   "title": "If I were hiring a data scientist, I'd give them two customers and one",
@@ -28,6 +39,28 @@
   "company": "Supermicro",
   "location": "San Jose, CA, United States",
   "url": "https://jobright.ai/jobs/info/6b20d14ca3e8a71b2c7e1bf1?utm_campaign=Software%20Engineering&utm_source=1103",
+  "posted_at": "2026-12-14T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
+  "source": "Jobright Software Engineer",
+  "title": "Software Engineer",
+  "company": "Akamai Technologies",
+  "location": "Cambridge, MA, United States",
+  "url": "https://jobright.ai/jobs/info/6b20dd6922255db1d5b2cfca?utm_campaign=Software%20Engineering&utm_source=1103",
+  "posted_at": "2026-12-14T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
+  "source": "Jobright Software Engineer",
+  "title": "Full-Stack Software Engineer (Level I / Level II)",
+  "company": "Xnurta",
+  "location": "Campbell, CA, United States",
+  "url": "https://jobright.ai/jobs/info/6b0767cf2c2b1d2eebe14b74?utm_campaign=Software%20Engineering&utm_source=1103",
   "posted_at": "2026-12-14T18:00:00+00:00",
   "day_only": true,
   "snippet": ""
