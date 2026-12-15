@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-15T00:00:27+00:00",
+ "last_run": "2026-12-15T01:00:25+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -1548,6 +1548,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-13T00:25:16+00:00"
+  },
+  "workday|tysonfoods.wd5.myworkdayjobs.com|tysonfoods|tsn": {
+   "company": "Tyson Foods",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-15T01:00:28+00:00"
   },
   "workday|ultra.wd3.myworkdayjobs.com|ultra|uiccareers": {
    "company": "Ultra Intelligence and Communications",
