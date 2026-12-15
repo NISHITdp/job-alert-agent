@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-14T14:21:37+00:00",
- "last_run": "2026-12-15T01:27:23+00:00",
+ "last_run": "2026-12-15T01:42:39+00:00",
  "last_tavily": "2026-12-15T01:27:24+00:00",
  "sent": {
   "job:adobe|software development engineer 2027 university graduate": "2026-12-14",
@@ -99,6 +99,7 @@
   "job:paypal|software engineer": "2026-12-15",
   "job:peraton|junior software engineer java space missions": "2026-12-14",
   "job:philips|data ai scientist": "2026-12-14",
+  "job:procore technologies|software engineer": "2026-12-15",
   "job:protiviti|legal data analyst": "2026-12-12",
   "job:providence health services|associate business data analyst population health": "2026-12-14",
   "job:providence|associate business data analyst population health": "2026-12-15",
