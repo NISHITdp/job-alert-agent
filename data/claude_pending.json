@@ -1,5 +1,16 @@
 [
  {
+  "kind": "post",
+  "source": "Google Alerts",
+  "title": "If I were hiring a data scientist, I'd give them two customers and one",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/guillaume-belisle_if-i-were-hiring-a-data-scientist-id-give-activity-7538320473730846721-wQCC",
+  "author": "Guillaume Belisle",
+  "posted_at": "2026-12-14T19:14:16+00:00",
+  "snippet": "phone call. Both ... - LinkedIn If I were hiring a data scientist, I'd give them two customers and one phone call. Both accounts are worth the same. Our model estimates that ...",
+  "location": ""
+ },
+ {
   "kind": "job",
   "source": "Jobright Data Analysis",
   "title": "Data Scientist",
