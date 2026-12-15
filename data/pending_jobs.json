@@ -239,5 +239,23 @@
   "found_at": "2026-12-15T09:20:15+00:00",
   "role_group": "Data Engineering",
   "level": "Senior"
+ },
+ {
+  "key": "goog:134024962674434758",
+  "company": "Google",
+  "title": "Customer Solutions Engineer, AI Infrastructure, Google Cloud",
+  "location": "Kirkland, WA, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/134024962674434758",
+  "posted_at": "2026-12-15T09:38:31+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 114,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-15T09:40:18+00:00",
+  "role_group": "AI / ML",
+  "level": "Not stated"
  }
 ]
