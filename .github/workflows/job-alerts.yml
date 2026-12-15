@@ -102,6 +102,11 @@ jobs:
             echo "Nothing new to save."
           else
             git commit -m "Update seen jobs"
-            git pull --rebase --autostash
-            git push
+            # If another run saved at the same moment, settle the clash (keeps both runs' seen jobs) and retry.
+            for attempt in 1 2 3; do
+              git pull --rebase --autostash || { python resolve_conflicts.py && GIT_EDITOR=true git rebase --continue; } || { git rebase --abort; exit 1; }
+              if git push; then exit 0; fi
+              sleep 5
+            done
+            exit 1
           fi
