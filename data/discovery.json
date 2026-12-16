@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-16T07:30:18+00:00",
+ "last_run": "2026-12-16T08:30:23+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -685,6 +685,18 @@
    "status": "added",
    "tried_on": "2026-12-12T23:26:11+00:00"
   },
+  "lever|animocabrands": {
+   "company": "Animoca Brands Limited",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-16T08:30:24+00:00"
+  },
+  "lever|ataccama": {
+   "company": "Ataccama",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-16T08:30:24+00:00"
+  },
   "lever|bioagilytix": {
    "company": "BioAgilytix",
    "source": "Google Alerts",
@@ -709,6 +721,12 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "lever|getmaple": {
+   "company": "Maple",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-16T08:30:25+00:00"
+  },
   "lever|immuta": {
    "company": "Immuta",
    "source": "Google Alerts",
@@ -726,6 +744,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-12T23:26:11+00:00"
+  },
+  "lever|myob-2": {
+   "company": "MYOB",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-16T08:30:24+00:00"
   },
   "lever|mytos": {
    "company": "Mytos",
@@ -756,6 +780,24 @@
    "source": "Google Alerts",
    "status": "gone",
    "tried_on": "2026-12-12T23:26:11+00:00"
+  },
+  "lever|shyftlabs": {
+   "company": "ShyftLabs",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-16T08:30:24+00:00"
+  },
+  "lever|smart-working-solutions": {
+   "company": "Smart Working Solutions",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-16T08:30:24+00:00"
+  },
+  "lever|tx-inc.com": {
+   "company": "TX/TXO Inc.",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-16T08:30:24+00:00"
   },
   "lever|vestiairecollective": {
    "company": "Vestiaire Collective",
