@@ -136,5 +136,23 @@
   "found_at": "2026-12-16T06:45:15+00:00",
   "role_group": "Data Science",
   "level": "Senior"
+ },
+ {
+  "key": "goog:73798401514185414",
+  "company": "Google",
+  "title": "Senior Research Engineer, DeepMind",
+  "location": "Mountain View, CA, USA / New York, NY, USA / San Francisco, CA, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/73798401514185414",
+  "posted_at": "2026-12-16T08:41:21+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 126,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-16T08:45:19+00:00",
+  "role_group": "Software Engineering",
+  "level": "Senior"
  }
 ]
