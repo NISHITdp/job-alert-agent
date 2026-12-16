@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-16T22:00:24+00:00",
+ "last_run": "2026-12-16T23:00:23+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -1032,6 +1032,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-15T07:02:16+00:00"
+  },
+  "smartrecruiters|linkedin3": {
+   "company": "LinkedIn",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-16T23:00:29+00:00"
   },
   "smartrecruiters|marlabsinc1": {
    "company": "Marlabs Inc",
