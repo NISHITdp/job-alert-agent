@@ -118,5 +118,23 @@
   "found_at": "2026-12-16T06:35:18+00:00",
   "role_group": "Data Science",
   "level": "Mid"
+ },
+ {
+  "key": "amz:fa367bab-02ad-4f6e-969a-19eb09d6820b",
+  "company": "Amazon",
+  "title": "Senior Applied Scientist, Alexa Sensitive Content Intelligence (ASCI)",
+  "location": "Bellevue, Washington, USA",
+  "url": "https://www.amazon.jobs/en/jobs/10630634/senior-applied-scientist-alexa-sensitive-content-intelligence-asci",
+  "posted_at": "2026-12-16T12:00:00+00:00",
+  "us": true,
+  "day_only": true,
+  "uiuc_hires": 191,
+  "size": "Big",
+  "company_jobs": 658,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-16T06:45:15+00:00",
+  "role_group": "Data Science",
+  "level": "Senior"
  }
 ]
