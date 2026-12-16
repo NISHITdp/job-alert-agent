@@ -1,6 +1,28 @@
 [
  {
   "kind": "job",
+  "source": "Jobright Business Analyst",
+  "title": "Associate Business Analyst",
+  "company": "Synerga Partners",
+  "location": "New York, NY, United States",
+  "url": "https://jobright.ai/jobs/info/6b224db819685f257d0ad65e?utm_campaign=Business%20Analyst&utm_source=1103",
+  "posted_at": "2026-12-16T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
+  "source": "Jobright Business Analyst",
+  "title": "Business Analyst",
+  "company": "McKinsey & Company",
+  "location": "Atlanta",
+  "url": "https://jobright.ai/jobs/info/6b224b9b93b485be5433dfc2?utm_campaign=Business%20Analyst&utm_source=1103",
+  "posted_at": "2026-12-16T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
   "source": "Tavily search",
   "title": "Digital - Senior Data Engineer/Data Engineer",
   "company": "Aritzia",
