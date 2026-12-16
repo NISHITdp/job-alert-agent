@@ -49,5 +49,22 @@
   "found_at": "2026-12-16T05:25:16+00:00",
   "role_group": "Software Engineering",
   "level": "Senior"
+ },
+ {
+  "key": "ab:antares:8ced3819-8d24-4d91-9b0f-bf1a83ebfc1c",
+  "company": "Antares",
+  "title": "Software Engineer II-Senior, Core Compute Platform",
+  "location": "Los Angeles",
+  "url": "https://jobs.ashbyhq.com/Antares/8ced3819-8d24-4d91-9b0f-bf1a83ebfc1c",
+  "posted_at": "2026-12-16T05:28:12+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Mid-size",
+  "company_jobs": 87,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-16T05:30:31+00:00",
+  "role_group": "Software Engineering",
+  "level": "Senior"
  }
 ]
