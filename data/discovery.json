@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-16T12:25:39+00:00",
+ "last_run": "2026-12-16T13:25:15+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -7,11 +7,23 @@
    "status": "added",
    "tried_on": "2026-12-12T22:30:23+00:00"
   },
+  "ashby|ad-hoc": {
+   "company": "Ad Hoc",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-16T13:25:23+00:00"
+  },
   "ashby|agentdynamics": {
    "company": "AgentDynamics",
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T20:35:22+00:00"
+  },
+  "ashby|amca": {
+   "company": "Amca",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-16T13:25:23+00:00"
   },
   "ashby|backbone": {
    "company": "Backbone",
@@ -30,6 +42,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-12T23:26:18+00:00"
+  },
+  "ashby|beo-energy": {
+   "company": "BEO",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-16T13:25:23+00:00"
   },
   "ashby|blp-digital": {
    "company": "BLP",
@@ -79,11 +97,23 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "ashby|cow-dao": {
+   "company": "CoW DAO",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-16T13:25:23+00:00"
+  },
   "ashby|cylake-inc": {
    "company": "Cylake, Inc",
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "ashby|empathy": {
+   "company": "Empathy",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-16T13:25:23+00:00"
   },
   "ashby|ethon": {
    "company": "Ethon",
@@ -151,6 +181,12 @@
    "status": "no US jobs",
    "tried_on": "2026-12-12T20:35:22+00:00"
   },
+  "ashby|kepora": {
+   "company": "Kepora LLC",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-16T13:25:23+00:00"
+  },
   "ashby|kira": {
    "company": "Kira",
    "source": "SimplifyJobs list",
@@ -162,6 +198,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "ashby|lanternhq": {
+   "company": "Lantern",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-16T13:25:23+00:00"
   },
   "ashby|machinacognita": {
    "company": "Machina Cognita Technologies",
@@ -181,6 +223,18 @@
    "status": "no US jobs",
    "tried_on": "2026-12-12T23:26:18+00:00"
   },
+  "ashby|monticelloam": {
+   "company": "MONTICELLOAM, LLC",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-16T13:25:23+00:00"
+  },
+  "ashby|nadia-solver": {
+   "company": "Nadia Solver",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-16T13:25:23+00:00"
+  },
   "ashby|netholabs": {
    "company": "Netholabs",
    "source": "SimplifyJobs list",
@@ -199,17 +253,59 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "ashby|novita-ai": {
+   "company": "Novita AI",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-16T13:25:23+00:00"
+  },
   "ashby|old-mission-capital": {
    "company": "Old Mission",
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T22:30:22+00:00"
   },
+  "ashby|onesix-solutions-llc": {
+   "company": "OneSix",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-16T13:25:23+00:00"
+  },
+  "ashby|ostrom": {
+   "company": "Ostrom",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-16T13:25:23+00:00"
+  },
+  "ashby|p-1": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "gone",
+   "tried_on": "2026-12-16T13:25:23+00:00"
+  },
+  "ashby|p-1%2520ai": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "gone",
+   "tried_on": "2026-12-16T13:25:23+00:00"
+  },
   "ashby|parasail": {
    "company": "Parasail",
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
+  },
+  "ashby|people-culture-talent": {
+   "company": "People Culture Talent",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-16T13:25:23+00:00"
+  },
+  "ashby|planday-from-xero": {
+   "company": "Planday from Xero",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-16T13:25:23+00:00"
   },
   "ashby|punctua": {
    "company": "Punctua",
@@ -294,6 +390,12 @@
    "source": "SimplifyJobs list",
    "status": "no US jobs",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "ashby|workhuman": {
+   "company": "Workhuman",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-16T13:25:23+00:00"
   },
   "ashby|xterra%20ai": {
    "company": "Xterra AI",
