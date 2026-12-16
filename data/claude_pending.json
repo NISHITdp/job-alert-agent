@@ -9,5 +9,27 @@
   "posted_at": "2026-12-15T18:00:00+00:00",
   "day_only": true,
   "snippet": ""
+ },
+ {
+  "kind": "job",
+  "source": "Jobright Software Engineer",
+  "title": "Software Engineer",
+  "company": "Optum",
+  "location": "United States",
+  "url": "https://jobright.ai/jobs/info/6b00c2e50f536e0ba727702f?utm_campaign=Software%20Engineering&utm_source=1103",
+  "posted_at": "2026-12-15T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
+  "source": "Jobright Business Analyst",
+  "title": "Business Analyst",
+  "company": "Censeo Consulting Group",
+  "location": "Washington, DC, United States",
+  "url": "https://jobright.ai/jobs/info/6b221c3419685f257d0accc5?utm_campaign=Business%20Analyst&utm_source=1103",
+  "posted_at": "2026-12-15T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
  }
 ]
