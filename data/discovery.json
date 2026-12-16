@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-16T16:20:17+00:00",
+ "last_run": "2026-12-16T17:15:27+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -817,6 +817,12 @@
    "status": "no US jobs",
    "tried_on": "2026-12-12T22:30:22+00:00"
   },
+  "lever|civitta": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "gone",
+   "tried_on": "2026-12-16T17:15:33+00:00"
+  },
   "lever|crosscountry-consulting": {
    "company": "CrossCountry Consulting",
    "source": "SimplifyJobs list",
@@ -846,6 +852,12 @@
    "source": "Google Alerts",
    "status": "recruiter",
    "tried_on": "2026-12-12T23:26:11+00:00"
+  },
+  "lever|lodgify": {
+   "company": "Lodgify",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-16T17:15:33+00:00"
   },
   "lever|lumafield": {
    "company": "Lumafield",
@@ -882,6 +894,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-15T09:55:23+00:00"
+  },
+  "lever|purchasingplatform": {
+   "company": "Purchasing Platform",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-16T17:15:33+00:00"
   },
   "lever|riptidetech": {
    "company": "",
