@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-16T18:15:16+00:00",
+ "last_run": "2026-12-16T19:10:19+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -613,6 +613,12 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "greenhouse|next-internal": {
+   "company": "ERGO NEXT Group INTERNAL",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-16T19:10:38+00:00"
+  },
   "greenhouse|omiocorp": {
    "company": "Omio",
    "source": "Google Alerts",
@@ -780,6 +786,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-13T13:00:25+00:00"
+  },
+  "greenhouse|xdesign": {
+   "company": "CreateFuture",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-16T19:10:38+00:00"
   },
   "greenhouse|xpengmotors": {
    "company": "XPENG",
