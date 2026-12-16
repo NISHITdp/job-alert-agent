@@ -1,0 +1,155 @@
+{
+ "problems": [
+  {
+   "id": "2026-12-18-sql-1",
+   "lang": "sql",
+   "level": "Easy",
+   "title": "On-time delivery rate by city",
+   "prompt": "For deliveries with status `delivered` only, compute each city's on-time rate. A delivery is on time when `delivered_at` is at or before `promised_at` (both are text in the same `YYYY-MM-DD HH:MM` format, so you can compare them directly).\n\nReturn columns `city`, `delivered`, `on_time`, `on_time_pct` (percent rounded to 1 decimal), sorted by `on_time_pct` from highest to lowest, then `city` A to Z. Cancelled and in-transit deliveries must not count.",
+   "tables": "deliveries(delivery_id, driver_id, city, promised_at, delivered_at, status)\ndrivers(driver_id, name, city, hired_on)",
+   "setup": "CREATE TABLE drivers (driver_id INTEGER, name TEXT, city TEXT, hired_on TEXT);\nINSERT INTO drivers VALUES (1,'Ravi','Chicago','2025-03-01'),(2,'Sofia','Chicago','2025-07-15'),(3,'Tom','Austin','2026-01-10'),(4,'Mei','Austin','2026-11-20'),(5,'Jon','Denver','2026-12-01');\nCREATE TABLE deliveries (delivery_id INTEGER, driver_id INTEGER, city TEXT, promised_at TEXT, delivered_at TEXT, status TEXT);\nINSERT INTO deliveries VALUES\n(1001,1,'Chicago','2026-12-01 12:00','2026-12-01 11:40','delivered'),\n(1002,1,'Chicago','2026-12-01 15:00','2026-12-01 15:25','delivered'),\n(1003,2,'Chicago','2026-12-02 10:00','2026-12-02 10:00','delivered'),\n(1004,2,'Chicago','2026-12-02 13:00',NULL,'cancelled'),\n(1005,3,'Austin','2026-12-02 18:00','2026-12-02 17:30','delivered'),\n(1006,3,'Austin','2026-12-03 09:00','2026-12-03 09:45','delivered'),\n(1007,4,'Austin','2026-12-03 11:00','2026-12-03 12:10','delivered'),\n(1008,4,'Austin','2026-12-03 16:00',NULL,'in_transit'),\n(1009,NULL,'Denver','2026-12-03 12:00','2026-12-03 11:55','delivered'),\n(1010,9,'Denver','2026-12-04 14:00','2026-12-04 14:30','delivered'),\n(1011,1,'Chicago','2026-12-04 08:00','2026-12-04 07:50','delivered'),\n(1012,3,'Austin','2026-12-04 19:00','2026-12-04 18:20','delivered'),\n(1013,2,'Chicago','2026-12-05 12:00',NULL,'cancelled'),\n(1014,1,'Chicago','2026-12-05 17:00','2026-12-05 16:45','delivered');",
+   "starter": "-- write your query here\nSELECT\n",
+   "hint": "Filter to delivered in WHERE, then COUNT(*) for the total and SUM(CASE WHEN delivered_at <= promised_at THEN 1 ELSE 0 END) for the on-time count. Multiply by 100.0 before dividing so you don't get integer division.",
+   "solution": "SELECT city,\n       COUNT(*) AS delivered,\n       SUM(CASE WHEN delivered_at <= promised_at THEN 1 ELSE 0 END) AS on_time,\n       ROUND(100.0 * SUM(CASE WHEN delivered_at <= promised_at THEN 1 ELSE 0 END) / COUNT(*), 1) AS on_time_pct\nFROM deliveries\nWHERE status = 'delivered'\nGROUP BY city\nORDER BY on_time_pct DESC, city;",
+   "explanation": "WHERE status = 'delivered' drops the cancelled and in-transit rows first, so their empty delivered_at never enters the math. COUNT(*) counts delivered rows per city. The CASE turns each on-time delivery into a 1 and each late one into a 0, so SUM counts the on-time ones. 100.0 (not 100) forces decimal division; with whole numbers SQLite would round 3/4 down to 0. ROUND(..., 1) gives one decimal, and the ORDER BY puts the best city first with the city name breaking ties.",
+   "expected": "city | delivered | on_time | on_time_pct\nChicago | 5 | 4 | 80\nAustin | 4 | 2 | 50\nDenver | 2 | 1 | 50"
+  },
+  {
+   "id": "2026-12-18-sql-2",
+   "lang": "sql",
+   "level": "Easy",
+   "title": "Delivered count per driver, including zeros",
+   "prompt": "Return every driver in the `drivers` table with the number of `delivered` deliveries they made. Drivers with no delivered deliveries must still appear with 0. Deliveries whose `driver_id` is NULL or doesn't match any driver are ignored.\n\nReturn columns `name`, `delivered`, sorted by `delivered` from highest to lowest, then `name` A to Z.",
+   "tables": "drivers(driver_id, name, city, hired_on)\ndeliveries(delivery_id, driver_id, city, promised_at, delivered_at, status)",
+   "setup": "CREATE TABLE drivers (driver_id INTEGER, name TEXT, city TEXT, hired_on TEXT);\nINSERT INTO drivers VALUES (1,'Ravi','Chicago','2025-03-01'),(2,'Sofia','Chicago','2025-07-15'),(3,'Tom','Austin','2026-01-10'),(4,'Mei','Austin','2026-11-20'),(5,'Jon','Denver','2026-12-01');\nCREATE TABLE deliveries (delivery_id INTEGER, driver_id INTEGER, city TEXT, promised_at TEXT, delivered_at TEXT, status TEXT);\nINSERT INTO deliveries VALUES\n(1001,1,'Chicago','2026-12-01 12:00','2026-12-01 11:40','delivered'),\n(1002,1,'Chicago','2026-12-01 15:00','2026-12-01 15:25','delivered'),\n(1003,2,'Chicago','2026-12-02 10:00','2026-12-02 10:00','delivered'),\n(1004,2,'Chicago','2026-12-02 13:00',NULL,'cancelled'),\n(1005,3,'Austin','2026-12-02 18:00','2026-12-02 17:30','delivered'),\n(1006,3,'Austin','2026-12-03 09:00','2026-12-03 09:45','delivered'),\n(1007,4,'Austin','2026-12-03 11:00','2026-12-03 12:10','delivered'),\n(1008,4,'Austin','2026-12-03 16:00',NULL,'in_transit'),\n(1009,NULL,'Denver','2026-12-03 12:00','2026-12-03 11:55','delivered'),\n(1010,9,'Denver','2026-12-04 14:00','2026-12-04 14:30','delivered'),\n(1011,1,'Chicago','2026-12-04 08:00','2026-12-04 07:50','delivered'),\n(1012,3,'Austin','2026-12-04 19:00','2026-12-04 18:20','delivered'),\n(1013,2,'Chicago','2026-12-05 12:00',NULL,'cancelled'),\n(1014,1,'Chicago','2026-12-05 17:00','2026-12-05 16:45','delivered');",
+   "starter": "-- write your query here\nSELECT\n",
+   "hint": "Start FROM drivers and LEFT JOIN deliveries. Where you put the status = 'delivered' condition matters: in the WHERE clause it quietly removes the drivers with zero.",
+   "solution": "SELECT d.name,\n       COUNT(x.delivery_id) AS delivered\nFROM drivers d\nLEFT JOIN deliveries x\n  ON x.driver_id = d.driver_id\n AND x.status = 'delivered'\nGROUP BY d.driver_id, d.name\nORDER BY delivered DESC, d.name;",
+   "explanation": "Starting from drivers with a LEFT JOIN keeps every driver, even with no match. The status filter sits in the ON clause, so it only decides which deliveries attach; if it were in WHERE, drivers with no delivered rows (Jon) would have a NULL status and get filtered out, turning the LEFT JOIN into an inner join. COUNT(x.delivery_id) counts only real matches, so a driver with no match gets 0 (COUNT(*) would wrongly give 1). Delivery 1009 (NULL driver) and 1010 (driver 9, not in the table) never match any driver, so they're ignored.",
+   "expected": "name | delivered\nRavi | 4\nTom | 3\nMei | 1\nSofia | 1\nJon | 0"
+  },
+  {
+   "id": "2026-12-18-sql-3",
+   "lang": "sql",
+   "level": "Easy",
+   "title": "Ticket counts by channel",
+   "prompt": "Support wants one row per channel with ticket counts. The channel values are not consistent in case (`chat` vs `Chat`), so treat them as the same channel, written in lowercase. Some tickets have no priority; they still count in the totals.\n\nReturn columns `channel`, `total`, `open_tickets`, `high_priority`, where `open_tickets` counts status `open` and `high_priority` counts priority `high`. Sort by `total` from highest to lowest, then `channel` A to Z.",
+   "tables": "tickets(ticket_id, customer_id, channel, priority, status, created_at)",
+   "setup": "CREATE TABLE tickets (ticket_id INTEGER, customer_id INTEGER, channel TEXT, priority TEXT, status TEXT, created_at TEXT);\nINSERT INTO tickets VALUES\n(1,11,'chat','high','open','2026-12-01 09:10'),\n(2,12,'email','low','closed','2026-12-01 10:00'),\n(3,13,'chat','low','closed','2026-12-01 11:30'),\n(4,11,'phone','high','closed','2026-12-02 08:45'),\n(5,14,'email','medium','open','2026-12-02 13:20'),\n(6,15,'chat','medium','closed','2026-12-02 15:00'),\n(7,12,'email','high','open','2026-12-03 09:05'),\n(8,16,'phone','low','closed','2026-12-03 10:40'),\n(9,17,'chat','high','closed','2026-12-03 12:00'),\n(10,18,'email',NULL,'open','2026-12-03 16:30'),\n(11,13,'chat','low','open','2026-12-04 09:00'),\n(12,19,'phone','medium','closed','2026-12-04 11:15'),\n(13,20,'Chat','high','open','2026-12-04 14:00');",
+   "starter": "-- write your query here\nSELECT\n",
+   "hint": "GROUP BY LOWER(channel). Use SUM(CASE WHEN ... THEN 1 ELSE 0 END) once per count you need.",
+   "solution": "SELECT LOWER(channel) AS channel,\n       COUNT(*) AS total,\n       SUM(CASE WHEN status = 'open' THEN 1 ELSE 0 END) AS open_tickets,\n       SUM(CASE WHEN priority = 'high' THEN 1 ELSE 0 END) AS high_priority\nFROM tickets\nGROUP BY LOWER(channel)\nORDER BY total DESC, channel;",
+   "explanation": "LOWER(channel) makes 'Chat' and 'chat' the same group, so ticket 13 lands in chat. COUNT(*) counts every ticket, including ticket 10 with a NULL priority. Each SUM(CASE ...) is conditional aggregation: it adds 1 only for rows that match, which builds several counts in one pass. A NULL priority is not equal to 'high', so the CASE gives 0 for it rather than an error.",
+   "expected": "channel | total | open_tickets | high_priority\nchat | 6 | 3 | 3\nemail | 4 | 3 | 1\nphone | 3 | 0 | 1"
+  },
+  {
+   "id": "2026-12-18-sql-4",
+   "lang": "sql",
+   "level": "Medium",
+   "title": "Latest status of each loan application",
+   "prompt": "`loan_events` logs every status change of each loan application. Return each application's latest status. If two events of the same application have the exact same `event_time`, the one with the higher `event_id` is the latest. One application also has a duplicated event; it must still appear once.\n\nReturn columns `app_id`, `status`, `event_time`, sorted by `app_id`.",
+   "tables": "loan_events(event_id, app_id, status, event_time)",
+   "setup": "CREATE TABLE loan_events (event_id INTEGER, app_id TEXT, status TEXT, event_time TEXT);\nINSERT INTO loan_events VALUES\n(1,'A100','submitted','2026-11-28 09:00'),\n(2,'A100','under_review','2026-11-29 10:00'),\n(3,'A100','approved','2026-12-01 15:00'),\n(4,'A101','submitted','2026-11-30 11:00'),\n(5,'A101','under_review','2026-12-01 09:30'),\n(6,'A102','submitted','2026-12-01 08:00'),\n(7,'A102','under_review','2026-12-02 12:00'),\n(8,'A102','rejected','2026-12-03 17:00'),\n(9,'A102','appeal','2026-12-03 17:00'),\n(10,'A103','submitted','2026-12-02 10:00'),\n(11,'A104','submitted','2026-12-02 14:00'),\n(12,'A104','under_review','2026-12-03 09:00'),\n(13,'A104','approved','2026-12-04 16:00'),\n(14,'A104','approved','2026-12-04 16:00');",
+   "starter": "-- write your query here\nSELECT\n",
+   "hint": "ROW_NUMBER() OVER (PARTITION BY app_id ORDER BY event_time DESC, event_id DESC) and keep row 1. Don't use MAX(event_time) with a GROUP BY: it can't tell you which status goes with the tie.",
+   "solution": "WITH ranked AS (\n  SELECT app_id, status, event_time,\n         ROW_NUMBER() OVER (\n           PARTITION BY app_id\n           ORDER BY event_time DESC, event_id DESC\n         ) AS rn\n  FROM loan_events\n)\nSELECT app_id, status, event_time\nFROM ranked\nWHERE rn = 1\nORDER BY app_id;",
+   "explanation": "ROW_NUMBER numbers each application's events, newest first. The second sort key, event_id DESC, breaks the tie for A102, where 'rejected' and 'appeal' share 17:00, so 'appeal' (event 9) wins. For A104 the duplicated 'approved' rows get numbers 1 and 2, so keeping rn = 1 shows it once. A103 has only one event, so it shows 'submitted'. ROW_NUMBER is the right choice here because it always gives exactly one row 1; RANK would give both tied rows a 1.",
+   "expected": "app_id | status | event_time\nA100 | approved | 2026-12-01 15:00\nA101 | under_review | 2026-12-01 09:30\nA102 | appeal | 2026-12-03 17:00\nA103 | submitted | 2026-12-02 10:00\nA104 | approved | 2026-12-04 16:00"
+  },
+  {
+   "id": "2026-12-18-sql-5",
+   "lang": "sql",
+   "level": "Medium",
+   "title": "Month-over-month payment change",
+   "prompt": "Using only `succeeded` payments, compute total payments per month and the change from the previous month. Ignore payments with a NULL amount. The first month has no previous month, so its `prev_total` and `change` should be NULL.\n\nReturn columns `month` (as `YYYY-MM`), `total`, `prev_total`, `change`, all money rounded to 2 decimals, sorted by `month`.",
+   "tables": "payments(payment_id, customer_id, amount, status, paid_at)",
+   "setup": "CREATE TABLE payments (payment_id INTEGER, customer_id INTEGER, amount REAL, status TEXT, paid_at TEXT);\nINSERT INTO payments VALUES\n(1,1,120.00,'succeeded','2026-08-03'),\n(2,2,80.50,'succeeded','2026-08-14'),\n(3,3,45.00,'failed','2026-08-20'),\n(4,1,200.00,'succeeded','2026-09-02'),\n(5,4,60.00,'succeeded','2026-09-18'),\n(6,2,75.25,'succeeded','2026-09-30'),\n(7,3,300.00,'failed','2026-10-05'),\n(8,5,150.00,'succeeded','2026-10-11'),\n(9,1,90.00,'succeeded','2026-10-27'),\n(10,4,NULL,'succeeded','2026-10-28'),\n(11,2,110.00,'succeeded','2026-11-04'),\n(12,5,40.00,'succeeded','2026-11-19'),\n(13,3,95.00,'succeeded','2026-12-01'),\n(14,1,130.00,'succeeded','2026-12-09'),\n(15,4,220.00,'succeeded','2026-12-15'),\n(16,2,30.00,'failed','2026-12-16');",
+   "starter": "-- write your query here\nWITH monthly AS (\n  SELECT\n)\nSELECT\n",
+   "hint": "First a CTE with strftime('%Y-%m', paid_at) and SUM(amount) per month. Then LAG(total) OVER (ORDER BY month) gives the previous month's total on each row.",
+   "solution": "WITH monthly AS (\n  SELECT strftime('%Y-%m', paid_at) AS month,\n         SUM(amount) AS total\n  FROM payments\n  WHERE status = 'succeeded' AND amount IS NOT NULL\n  GROUP BY strftime('%Y-%m', paid_at)\n)\nSELECT month,\n       ROUND(total, 2) AS total,\n       ROUND(LAG(total) OVER (ORDER BY month), 2) AS prev_total,\n       ROUND(total - LAG(total) OVER (ORDER BY month), 2) AS change\nFROM monthly\nORDER BY month;",
+   "explanation": "strftime('%Y-%m', paid_at) turns each date into its month, which is how SQLite groups by month (it has no DATE_TRUNC). The WHERE drops failed payments and the NULL amount. The CTE gives one row per month. LAG(total) OVER (ORDER BY month) looks one row back, so each month sees the previous month's total; the first month has nothing before it, so LAG returns NULL and the change is NULL too. Rounding happens at the end so no money is lost to early rounding.",
+   "expected": "month | total | prev_total | change\n2026-08 | 200.5 | NULL | NULL\n2026-09 | 335.25 | 200.5 | 134.75\n2026-10 | 240 | 335.25 | -95.25\n2026-11 | 150 | 240 | -90\n2026-12 | 445 | 150 | 295"
+  },
+  {
+   "id": "2026-12-18-py-1",
+   "lang": "python",
+   "level": "Easy",
+   "title": "Clean complaint categories and count them",
+   "prompt": "`complaints.csv` has customer complaints. The `category` column is messy: extra spaces, mixed upper and lower case, and some blanks. One complaint is an exact duplicate row.\n\nDrop exact duplicate rows. Clean `category` by trimming spaces and making it lowercase. Fill blank categories with `unknown`. Then print the number of complaints per category, sorted by count from highest to lowest, then category A to Z.\n\nPrint a DataFrame with columns `category`, `complaints` using `print(out.to_string(index=False))`.",
+   "files": {
+    "complaints.csv": "complaint_id,product_line,category,received\n1,Interior Paint, Color Match ,2026-11-02\n2,Exterior Paint,peeling,2026-11-03\n3,Interior Paint,color match,2026-11-03\n4,Stain,,2026-11-05\n5,Exterior Paint,Peeling,2026-11-06\n5,Exterior Paint,Peeling,2026-11-06\n6,Primer,odor,2026-11-07\n7,Interior Paint,COLOR MATCH,2026-11-08\n8,Exterior Paint,peeling ,2026-11-10\n9,Stain,Odor,2026-11-11\n10,Interior Paint,,2026-11-12\n11,Primer,coverage,2026-11-12\n12,Interior Paint,coverage,2026-11-14\n"
+   },
+   "setup": "import pandas as pd",
+   "starter": "import pandas as pd\n\ndf = pd.read_csv('complaints.csv')\n# your code here\n",
+   "hint": "drop_duplicates(), then .str.strip().str.lower() on category, then .fillna('unknown'). Blank cells are read as NaN. Sort with sort_values(['complaints', 'category'], ascending=[False, True]).",
+   "solution": "import pandas as pd\n\ndf = pd.read_csv('complaints.csv').drop_duplicates()\ndf['category'] = df['category'].str.strip().str.lower().fillna('unknown')\nout = df.groupby('category').size().reset_index(name='complaints')\nout = out.sort_values(['complaints', 'category'], ascending=[False, True])\nprint(out.to_string(index=False))",
+   "explanation": "drop_duplicates removes the second copy of complaint 5. Blank cells come in as NaN; .str.strip() and .str.lower() skip NaN, so ' Color Match ' and 'COLOR MATCH' both become 'color match' while blanks stay NaN, and fillna('unknown') then labels them. groupby('category').size() counts rows per category, reset_index(name=...) turns it into a two-column table, and the two-key sort puts the biggest count first with names breaking ties.",
+   "expected": "   category  complaints\ncolor match           3\n    peeling           3\n   coverage           2\n       odor           2\n    unknown           2"
+  },
+  {
+   "id": "2026-12-18-py-2",
+   "lang": "python",
+   "level": "Easy",
+   "title": "Delivered revenue by customer segment",
+   "prompt": "`orders.csv` has orders and `customers.csv` has each customer's segment. Only `delivered` orders count. One delivered order has a blank amount: treat it as 0. One order belongs to a customer who isn't in `customers.csv`: keep it and put it in segment `Unknown`.\n\nPrint each segment's number of delivered orders and total revenue (rounded to 2 decimals), sorted by revenue from highest to lowest.\n\nPrint a DataFrame with columns `segment`, `orders`, `revenue` using `print(out.to_string(index=False))`.",
+   "files": {
+    "orders.csv": "order_id,customer_id,amount,status\n501,1,40.00,delivered\n502,2,25.50,delivered\n503,1,60.00,returned\n504,3,15.00,delivered\n505,4,80.00,delivered\n506,2,35.00,delivered\n507,5,22.00,delivered\n508,3,,delivered\n509,1,55.00,delivered\n510,4,18.00,cancelled\n511,6,30.00,delivered\n",
+    "customers.csv": "customer_id,segment\n1,Pro\n2,Retail\n3,Retail\n4,Pro\n5,Contractor\n"
+   },
+   "setup": "import pandas as pd",
+   "starter": "import pandas as pd\n\norders = pd.read_csv('orders.csv')\ncustomers = pd.read_csv('customers.csv')\n# your code here\n",
+   "hint": "Filter to delivered, fill the blank amount with 0, then merge with how='left' so the unmatched customer is kept, and fill its missing segment with 'Unknown'.",
+   "solution": "import pandas as pd\n\norders = pd.read_csv('orders.csv')\ncustomers = pd.read_csv('customers.csv')\nd = orders[orders['status'] == 'delivered'].copy()\nd['amount'] = d['amount'].fillna(0)\nd = d.merge(customers, on='customer_id', how='left')\nd['segment'] = d['segment'].fillna('Unknown')\nout = d.groupby('segment').agg(orders=('order_id', 'count'), revenue=('amount', 'sum')).reset_index()\nout['revenue'] = out['revenue'].round(2)\nout = out.sort_values('revenue', ascending=False)\nprint(out.to_string(index=False))",
+   "explanation": "Filtering first keeps only delivered orders, so the returned and cancelled ones drop out. fillna(0) on amount means order 508 still counts as an order but adds no revenue. A left merge keeps every order even when the customer is missing (customer 6), and its segment comes back NaN, which fillna turns into 'Unknown'. An inner merge would have silently dropped that order. Named aggregation then builds the order count and revenue in one groupby.",
+   "expected": "   segment  orders  revenue\n       Pro       3    175.0\n    Retail       4     75.5\n   Unknown       1     30.0\nContractor       1     22.0"
+  },
+  {
+   "id": "2026-12-18-py-3",
+   "lang": "python",
+   "level": "Easy",
+   "title": "Count errors per service from a log file",
+   "prompt": "`app.log` is a plain text log. A normal line looks like `2026-12-04 09:00:03 ERROR payments timeout calling bank api`: date, time, level, service, then the message. Some lines are broken or empty and don't follow this shape, and the level is sometimes lowercase.\n\nWithout pandas, count ERROR lines per service (treat `error` and `ERROR` as the same). Skip lines that have fewer than 4 space-separated parts. Print one line per service as `service: count`, sorted by count from highest to lowest, then service A to Z. After that, print `skipped: N` with the number of lines skipped.",
+   "files": {
+    "app.log": "2026-12-04 09:00:01 INFO payments request ok\n2026-12-04 09:00:03 ERROR payments timeout calling bank api\n2026-12-04 09:00:05 WARN search slow query 1200ms\n2026-12-04 09:01:10 ERROR auth invalid token\n2026-12-04 09:01:12 INFO search request ok\n2026-12-04 09:02:00 ERROR payments timeout calling bank api\nthis line is garbage from a crashed writer\n2026-12-04 09:02:30 ERROR search index unavailable\n2026-12-04 09:03:00 INFO auth login ok\n2026-12-04 09:03:30 ERROR payments card declined\n2026-12-04 09:04:00 error auth invalid token\n\n2026-12-04 09:04:30 ERROR\n2026-12-04 09:05:00 WARN payments retrying\n"
+   },
+   "setup": "",
+   "starter": "from collections import Counter\n\nwith open('app.log') as f:\n    lines = f.read().splitlines()\n# your code here\n",
+   "hint": "line.split() gives a list of parts. Parts 2 and 3 are the level and service. Use a Counter and sort its items with key=lambda kv: (-kv[1], kv[0]).",
+   "solution": "from collections import Counter\n\nwith open('app.log') as f:\n    lines = f.read().splitlines()\n\ncounts = Counter()\nskipped = 0\nfor line in lines:\n    parts = line.split()\n    if len(parts) < 4:\n        skipped += 1\n        continue\n    level, service = parts[2].upper(), parts[3]\n    if level == 'ERROR':\n        counts[service] += 1\n\nfor service, n in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0])):\n    print(f'{service}: {n}')\nprint(f'skipped: {skipped}')",
+   "explanation": "split() with no argument splits on any run of spaces, and an empty line gives an empty list. A good line has at least 4 parts, so the empty line and the cut-off `09:04:30 ERROR` line are counted as skipped. parts[2].upper() makes 'error' and 'ERROR' match. Counter adds 1 per service. Sorting by (-count, name) gives the highest count first and alphabetical order for ties. Note the garbage line has 8 parts, so it isn't skipped; its third part is 'garbage', not ERROR, so it's simply not counted. That's a reminder that a length check alone isn't full validation.",
+   "expected": "payments: 3\nauth: 2\nsearch: 1\nskipped: 2"
+  },
+  {
+   "id": "2026-12-18-py-4",
+   "lang": "python",
+   "level": "Medium",
+   "title": "Time split, baseline and a simple rule",
+   "prompt": "`loans.csv` has past loans with a debt-to-income ratio (`dti`) and whether the loan `defaulted` (1) or not (0).\n\nSplit by time: rows with `application_date` before `2026-07-01` are train, the rest are test. Then evaluate two models on the test set:\n- **baseline:** always predict the most common `defaulted` value in the train set.\n- **rule:** predict 1 when `dti >= 0.45`, else 0.\n\nFor each model compute accuracy, precision and recall for class 1 (if a model never predicts 1, its precision is 0). Print a DataFrame with columns `model`, `accuracy`, `precision`, `recall` (rounded to 2 decimals), baseline first, using `print(out.to_string(index=False))`.",
+   "files": {
+    "loans.csv": "loan_id,application_date,dti,defaulted\n1,2026-01-05,0.22,0\n2,2026-01-19,0.48,1\n3,2026-02-02,0.31,0\n4,2026-02-14,0.52,0\n5,2026-02-27,0.18,0\n6,2026-03-08,0.46,1\n7,2026-03-21,0.29,0\n8,2026-04-03,0.41,0\n9,2026-04-17,0.55,1\n10,2026-04-30,0.25,0\n11,2026-05-12,0.33,0\n12,2026-05-26,0.47,0\n13,2026-06-09,0.20,0\n14,2026-06-22,0.58,1\n15,2026-07-02,0.27,0\n16,2026-07-15,0.49,1\n17,2026-07-29,0.35,0\n18,2026-08-11,0.45,0\n19,2026-08-25,0.23,0\n20,2026-09-06,0.61,1\n21,2026-09-19,0.38,1\n22,2026-10-01,0.30,0\n23,2026-10-14,0.50,0\n24,2026-10-27,0.19,0\n"
+   },
+   "setup": "import pandas as pd\nimport numpy as np",
+   "starter": "import pandas as pd\nimport numpy as np\n\ndf = pd.read_csv('loans.csv', parse_dates=['application_date'])\n# your code here\n",
+   "hint": "train = df[df['application_date'] < '2026-07-01']. The baseline is train['defaulted'].mode()[0]. For precision and recall, count true positives (pred 1 and actual 1), predicted positives and actual positives.",
+   "solution": "import pandas as pd\nimport numpy as np\n\ndf = pd.read_csv('loans.csv', parse_dates=['application_date'])\ntrain = df[df['application_date'] < '2026-07-01']\ntest = df[df['application_date'] >= '2026-07-01']\ny = test['defaulted'].to_numpy()\n\ndef scores(pred):\n    tp = int(((pred == 1) & (y == 1)).sum())\n    pred_pos = int((pred == 1).sum())\n    actual_pos = int((y == 1).sum())\n    accuracy = (pred == y).mean()\n    precision = tp / pred_pos if pred_pos else 0.0\n    recall = tp / actual_pos if actual_pos else 0.0\n    return accuracy, precision, recall\n\nmajority = train['defaulted'].mode()[0]\nbaseline_pred = np.full(len(y), majority)\nrule_pred = (test['dti'] >= 0.45).astype(int).to_numpy()\n\nrows = []\nfor name, pred in [('baseline', baseline_pred), ('rule', rule_pred)]:\n    a, p, r = scores(pred)\n    rows.append({'model': name, 'accuracy': round(a, 2), 'precision': round(p, 2), 'recall': round(r, 2)})\nout = pd.DataFrame(rows)\nprint(out.to_string(index=False))",
+   "explanation": "Splitting by date (not randomly) copies real life: you train on the past and predict the future, and nothing from the future leaks into training. The most common train label is 0, so the baseline predicts 'no default' for everyone. It gets 0.70 accuracy while catching zero defaults, which is why accuracy alone is misleading on imbalanced data. The rule's predictions are compared with the truth: tp counts loans flagged and really defaulted, precision is tp over everything flagged, recall is tp over every real default. The `if pred_pos else 0.0` guard avoids dividing by zero for the baseline. Notice both models score 0.70 accuracy, but only the rule catches defaults (2 of 3): same accuracy, very different usefulness.",
+   "expected": "   model  accuracy  precision  recall\nbaseline       0.7        0.0    0.00\n    rule       0.7        0.5    0.67"
+  },
+  {
+   "id": "2026-12-18-py-5",
+   "lang": "python",
+   "level": "Medium",
+   "title": "Validate, clean and dedupe a payments feed",
+   "prompt": "`payments.csv` is a raw payments feed. Build a small cleaning step:\n1. Reject rows with a missing `payment_id` (reason `missing_id`).\n2. Reject rows whose `amount` is missing or not a number (reason `bad_amount`).\n3. Reject rows whose amount is 0 or negative (reason `non_positive`).\nCheck the reasons in that order and give each rejected row only its first failing reason.\n4. Make `currency` uppercase.\n5. A `payment_id` can appear more than once; keep only its latest row by `updated_at`.\n\nFirst print the rejected counts as `reason: count`, one per line, sorted by reason A to Z. Then print the clean table with columns `payment_id`, `customer_id`, `amount`, `currency`, sorted by `payment_id`, using `print(clean.to_string(index=False))`.",
+   "files": {
+    "payments.csv": "payment_id,customer_id,amount,currency,updated_at\nP1,10,25.00,usd,2026-12-01 09:00\nP2,11,abc,USD,2026-12-01 09:05\nP3,12,-5.00,USD,2026-12-01 09:10\nP4,10,40.00,eur,2026-12-01 09:20\n,13,15.00,USD,2026-12-01 09:25\nP1,10,27.50,USD,2026-12-01 11:00\nP5,14,60.00,USD,2026-12-01 12:00\nP6,15,12.00,usd,2026-12-01 12:30\nP4,10,40.00,EUR,2026-12-01 08:00\nP7,16,,USD,2026-12-01 13:00\nP8,17,99.99,gbp,2026-12-01 13:30\n"
+   },
+   "setup": "import pandas as pd",
+   "starter": "import pandas as pd\n\ndf = pd.read_csv('payments.csv')\n# your code here\n",
+   "hint": "pd.to_numeric(df['amount'], errors='coerce') turns 'abc' and blanks into NaN. Build a `reason` column with the checks in order, keep the rows where it's empty, then sort by updated_at and drop_duplicates('payment_id', keep='last').",
+   "solution": "import pandas as pd\n\ndf = pd.read_csv('payments.csv')\ndf['amount_num'] = pd.to_numeric(df['amount'], errors='coerce')\n\ndf['reason'] = None\ndf.loc[df['payment_id'].isna(), 'reason'] = 'missing_id'\ndf.loc[df['reason'].isna() & df['amount_num'].isna(), 'reason'] = 'bad_amount'\ndf.loc[df['reason'].isna() & (df['amount_num'] <= 0), 'reason'] = 'non_positive'\n\nfor reason, n in df['reason'].value_counts().sort_index().items():\n    print(f'{reason}: {n}')\n\nclean = df[df['reason'].isna()].copy()\nclean['currency'] = clean['currency'].str.upper()\nclean['updated_at'] = pd.to_datetime(clean['updated_at'])\nclean = clean.sort_values('updated_at').drop_duplicates('payment_id', keep='last')\nclean = clean.assign(amount=clean['amount_num'].round(2))\nclean = clean[['payment_id', 'customer_id', 'amount', 'currency']].sort_values('payment_id')\nprint(clean.to_string(index=False))",
+   "explanation": "Because 'abc' is in the amount column, pandas reads the whole column as text; pd.to_numeric(..., errors='coerce') converts it to numbers and turns anything that isn't a number (and blanks) into NaN. The reason column is filled check by check, and each later check only touches rows that don't have a reason yet, so every rejected row gets its first failing reason. value_counts().sort_index() prints the reasons alphabetically. For the clean rows, sorting by the real datetime and keeping the last copy of each payment_id keeps the latest version: P1 keeps the 11:00 row (27.50), and for P4 the 09:20 row wins even though the 08:00 row came later in the file. File order is not time order.",
+   "expected": "bad_amount: 2\nmissing_id: 1\nnon_positive: 1\npayment_id  customer_id  amount currency\n        P1           10   27.50      USD\n        P4           10   40.00      EUR\n        P5           14   60.00      USD\n        P6           15   12.00      USD\n        P8           17   99.99      GBP"
+  }
+ ]
+}
