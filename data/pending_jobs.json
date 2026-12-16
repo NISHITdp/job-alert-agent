@@ -100,5 +100,23 @@
   "found_at": "2026-12-16T06:20:28+00:00",
   "role_group": "Software Engineering",
   "level": "Not stated"
+ },
+ {
+  "key": "amz:ea18d822-9f6d-46a3-b720-705abe1725e0",
+  "company": "Amazon",
+  "title": "Applied Scientist II, Alexa Sensitive Content Intelligence (ASCI)",
+  "location": "Bellevue, Washington, USA",
+  "url": "https://www.amazon.jobs/en/jobs/10630622/applied-scientist-ii-alexa-sensitive-content-intelligence-asci",
+  "posted_at": "2026-12-16T12:00:00+00:00",
+  "us": true,
+  "day_only": true,
+  "uiuc_hires": 191,
+  "size": "Big",
+  "company_jobs": 658,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-16T06:35:18+00:00",
+  "role_group": "Data Science",
+  "level": "Mid"
  }
 ]
