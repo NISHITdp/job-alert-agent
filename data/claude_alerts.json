@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2026-12-16T12:41:42+00:00",
- "last_run": "2026-12-16T13:27:57+00:00",
- "last_tavily": "2026-12-16T09:42:27+00:00",
+ "last_run": "2026-12-16T13:42:54+00:00",
+ "last_tavily": "2026-12-16T13:43:06+00:00",
  "sent": {
   "job:626|full stack developer": "2026-12-15",
   "job:actfore|junior data scientist": "2026-12-15",
@@ -65,6 +65,7 @@
   "job:culper technology|jr cloud software engineer": "2026-12-15",
   "job:cvs health|data scientist": "2026-12-12",
   "job:cvshealth|senior quality software engineer": "2026-12-16",
+  "job:deephealth|clinical research scientist i": "2026-12-16",
   "job:delaware valley floral group|junior bi data analyst": "2026-12-12",
   "job:dhl supply chain|business data analyst i": "2026-12-12",
   "job:dhl supply chain|business data analyst ii": "2026-12-16",
@@ -182,6 +183,7 @@
   "job:saic|software engineer associate": "2026-12-12",
   "job:sailpoint|data platform engineer": "2026-12-16",
   "job:santa clara family health plan|business systems analyst i ii iii": "2026-12-15",
+  "job:shipt|senior data scientist ii": "2026-12-16",
   "job:short s travel management|software engineer i": "2026-12-16",
   "job:siemens eda siemens digital industries software|software engineer computational geometry": "2026-12-14",
   "job:siemens|software engineer computational geometry": "2026-12-14",
@@ -255,7 +257,8 @@
   "post:7538606278751821824": "2026-12-16",
   "post:7538616309345976320": "2026-12-16",
   "post:7538628309245493249": "2026-12-16",
-  "post:7538694377162977280": "2026-12-16"
+  "post:7538694377162977280": "2026-12-16",
+  "post:7538920933022027777": "2026-12-16"
  },
- "tavily_next": 0
+ "tavily_next": 3
 }
