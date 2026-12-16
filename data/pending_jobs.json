@@ -32,5 +32,22 @@
   "found_at": "2026-12-16T05:20:18+00:00",
   "role_group": "Software Engineering",
   "level": "Senior"
+ },
+ {
+  "key": "ab:antares:061d9be9-1d30-4d8b-adb7-206a87f83383",
+  "company": "Antares",
+  "title": "Software Engineer II-Senior, Applications & Data Systems",
+  "location": "Los Angeles",
+  "url": "https://jobs.ashbyhq.com/Antares/061d9be9-1d30-4d8b-adb7-206a87f83383",
+  "posted_at": "2026-12-16T05:24:04+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Mid-size",
+  "company_jobs": 86,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-16T05:25:16+00:00",
+  "role_group": "Software Engineering",
+  "level": "Senior"
  }
 ]
