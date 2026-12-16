@@ -66,5 +66,22 @@
   "found_at": "2026-12-16T05:30:31+00:00",
   "role_group": "Software Engineering",
   "level": "Senior"
+ },
+ {
+  "key": "ab:trust-wallet:aec7dcb2-241d-4e76-a876-a45db14a1851",
+  "company": "Trust Wallet",
+  "title": "Senior Data Engineer",
+  "location": "Remote - Global (Remote)",
+  "url": "https://jobs.ashbyhq.com/trust-wallet/aec7dcb2-241d-4e76-a876-a45db14a1851",
+  "posted_at": "2026-12-16T05:33:12+00:00",
+  "us": null,
+  "uiuc_hires": 0,
+  "size": "Startup / small",
+  "company_jobs": 6,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-16T05:35:15+00:00",
+  "role_group": "Data Engineering",
+  "level": "Senior"
  }
 ]
