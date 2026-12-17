@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-16T23:00:23+00:00",
+ "last_run": "2026-12-17T00:00:32+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -102,6 +102,12 @@
    "source": "Google Alerts",
    "status": "no US jobs",
    "tried_on": "2026-12-16T13:25:23+00:00"
+  },
+  "ashby|criticalmaterialsgroup": {
+   "company": "Critical Materials Group",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-17T00:00:34+00:00"
   },
   "ashby|cylake-inc": {
    "company": "Cylake, Inc",
@@ -408,6 +414,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T22:30:22+00:00"
+  },
+  "ashby|ylookup": {
+   "company": "Ylookup",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-17T00:00:34+00:00"
   },
   "ashby|zable": {
    "company": "Zable",
