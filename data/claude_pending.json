@@ -12,6 +12,17 @@
  },
  {
   "kind": "job",
+  "source": "Jobright Data Analysis",
+  "title": "Data Analyst - Customer Experience",
+  "company": "Xtalks",
+  "location": "Irvine, CA, United States",
+  "url": "https://jobright.ai/jobs/info/6b23a9434f423626a8649f16?utm_campaign=Data%20Analysis&utm_source=1103",
+  "posted_at": "2026-12-17T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
   "source": "Tavily search",
   "title": "Data Scientist, OBGYN Research",
   "company": "Massgeneralbrigham",
