@@ -139,5 +139,22 @@
   "found_at": "2026-12-17T09:45:24+00:00",
   "role_group": "AI / ML",
   "level": "Not stated"
+ },
+ {
+  "key": "ab:foundationhealthcareers:1977973c-b780-4fc6-9df2-ab632cf7f5ab",
+  "company": "Foundation Health",
+  "title": "Senior Software Engineer",
+  "location": "Orlando, FL (Remote)",
+  "url": "https://jobs.ashbyhq.com/foundationhealthcareers/1977973c-b780-4fc6-9df2-ab632cf7f5ab",
+  "posted_at": "2026-12-17T09:48:35+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Startup / small",
+  "company_jobs": 6,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-17T09:50:18+00:00",
+  "role_group": "Software Engineering",
+  "level": "Senior"
  }
 ]
