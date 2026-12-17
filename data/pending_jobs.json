@@ -16,5 +16,23 @@
   "found_at": "2026-12-17T05:25:22+00:00",
   "role_group": "Software Engineering",
   "level": "Senior"
+ },
+ {
+  "key": "goog:115769371686511302",
+  "company": "Google",
+  "title": "Software Engineer III, AI/Machine Learning, Google Distributed Cloud",
+  "location": "Sunnyvale, CA, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/115769371686511302",
+  "posted_at": "2026-12-17T06:06:43+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 121,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-17T06:10:20+00:00",
+  "role_group": "AI / ML",
+  "level": "Senior"
  }
 ]
