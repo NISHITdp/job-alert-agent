@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-17T18:10:31+00:00",
- "last_run": "2026-12-17T18:38:00+00:00",
+ "last_run": "2026-12-17T18:52:47+00:00",
  "last_tavily": "2026-12-17T17:52:52+00:00",
  "sent": {
   "job:626|full stack developer": "2026-12-15",
@@ -136,6 +136,7 @@
   "job:hbk hottinger br el kj r|redhawk software engineer": "2026-12-12",
   "job:hewlett packard enterprise|storage systems software engineer": "2026-12-16",
   "job:horace mann|software engineer i": "2026-12-16",
+  "job:ibm|entry level software developer tucson az": "2026-12-17",
   "job:ibm|entry level supply chain software developer": "2026-12-14",
   "job:imagen technologies|software engineer": "2026-12-15",
   "job:infosys|java full stack developer": "2026-12-12",
@@ -176,6 +177,7 @@
   "job:lockheed martin|software engineer": "2026-12-17",
   "job:lockheed martin|software engineer asc e1": "2026-12-14",
   "job:lockheed martin|software engineer asc early career": "2026-12-16",
+  "job:lockheed martin|software engineer associate early career": "2026-12-17",
   "job:lockheed martin|software engineer e2": "2026-12-12",
   "job:lockheed martin|software engineer early career": "2026-12-16",
   "job:lodging analytics research consulting|lodging data analyst": "2026-12-16",
@@ -196,6 +198,7 @@
   "job:micron|senior business analyst": "2026-12-15",
   "job:microsoft|software engineer ctj poly": "2026-12-15",
   "job:midwest express clinic|healthcare data analyst chicago": "2026-12-12",
+  "job:military spouse jobs|software engineer i fort wayne in": "2026-12-17",
   "job:mission technologies a division of hii|junior full stack software engineer 31266": "2026-12-16",
   "job:motorola solutions|software engineer java python": "2026-12-16",
   "job:motorola solutions|web interface software engineer": "2026-12-12",
