@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-17T00:00:32+00:00",
+ "last_run": "2026-12-17T01:00:23+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -1861,6 +1861,12 @@
    "status": "blocked",
    "tried_on": "2026-12-14T17:00:37+00:00"
   },
+  "workday|radiosystemscorporation.wd501.myworkdayjobs.com|radiosystemscorporation|psbcareers": {
+   "company": "PetSafe Brands",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-17T01:00:35+00:00"
+  },
   "workday|redhat.wd5.myworkdayjobs.com|redhat|jobs": {
    "company": "",
    "source": "Google Alerts",
@@ -1878,6 +1884,12 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:16+00:00"
+  },
+  "workday|republic.wd5.myworkdayjobs.com|republic|republic": {
+   "company": "Republic Services",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-17T01:00:35+00:00"
   },
   "workday|revantage.wd1.myworkdayjobs.com|revantage|revantage": {
    "company": "",
