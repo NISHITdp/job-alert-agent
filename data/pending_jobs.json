@@ -87,5 +87,23 @@
   "found_at": "2026-12-17T08:10:26+00:00",
   "role_group": "AI / ML",
   "level": "Senior"
+ },
+ {
+  "key": "goog:90053169102365382",
+  "company": "Google",
+  "title": "Software Engineer, Threat Intelligence, DeepMind",
+  "location": "Mountain View, CA, USA / New York, NY, USA / San Francisco, CA, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/90053169102365382",
+  "posted_at": "2026-12-17T09:28:59+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 118,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-17T09:30:25+00:00",
+  "role_group": "Software Engineering",
+  "level": "Not stated"
  }
 ]
