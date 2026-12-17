@@ -45,6 +45,50 @@
  },
  {
   "kind": "job",
+  "source": "Tavily search",
+  "title": "Data Analyst, Specialist",
+  "company": "Vanguard",
+  "location": "Charlotte NC",
+  "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Charlotte-NC/Data-Analyst--Specialist_184522-1/apply/autofillWithResume?source=Corporate_Website",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "Data Management and Analysis Acquire and compile structured and unstructured data, verifying its quality, accuracy, and reasonableness."
+ },
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Meter Data Analyst",
+  "company": "Ercot",
+  "location": "Taylor TX",
+  "url": "https://ercot.wd1.myworkdayjobs.com/ercot_careers/job/Taylor-TX/Meter-Data-Analyst_R2584-1/apply",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "Start Your Application. Meter Data Analyst. Autofill with Resume · Apply Manually · Use My Last Application. Follow Us. © 2026 Workday, Inc. All rights"
+ },
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "AI Software Engineer",
+  "company": "Ngc",
+  "location": "united states remote",
+  "url": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/united-states-remote/ai-software-engineer_r10263913",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "Experience applying machine learning algorithms to structures and unstructured data to solve complex business problems. Familiarity with cloud"
+ },
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Software Engineer II",
+  "company": "Spgi",
+  "location": "new york ny",
+  "url": "https://spgi.wd5.myworkdayjobs.com/kensho_careers/job/new-york-ny/software-engineer-ii_332945-1",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "With expertise in machine learning, natural language processing, and data discovery, we develop and deploy novel solutions to innovate and drive progress at"
+ },
+ {
+  "kind": "job",
   "source": "Jobright Software Engineer",
   "title": "Associate Software Engineer",
   "company": "Litera",

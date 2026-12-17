@@ -105,5 +105,39 @@
   "found_at": "2026-12-17T09:30:25+00:00",
   "role_group": "Software Engineering",
   "level": "Not stated"
+ },
+ {
+  "key": "ab:foundationhealthcareers:56e64ab7-620a-498a-a932-9e3907688ab2",
+  "company": "Foundation Health",
+  "title": "Software Engineer",
+  "location": "Orlando, FL (Remote)",
+  "url": "https://jobs.ashbyhq.com/foundationhealthcareers/56e64ab7-620a-498a-a932-9e3907688ab2",
+  "posted_at": "2026-12-17T09:46:52+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Startup / small",
+  "company_jobs": 7,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-17T09:45:24+00:00",
+  "role_group": "Software Engineering",
+  "level": "Not stated"
+ },
+ {
+  "key": "ab:mistral.ai:992cfe47-486d-419d-8e73-baf78b34e48d",
+  "company": "Mistral",
+  "title": "AI Scientist, RSI",
+  "location": "Paris / Palo Alto / San Francisco / Zurich / Warsaw / London (Remote)",
+  "url": "https://jobs.ashbyhq.com/mistral.ai/992cfe47-486d-419d-8e73-baf78b34e48d",
+  "posted_at": "2026-12-17T09:42:19+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Mid-size",
+  "company_jobs": 296,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-17T09:45:24+00:00",
+  "role_group": "AI / ML",
+  "level": "Not stated"
  }
 ]
