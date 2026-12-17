@@ -2,19 +2,21 @@
  "topic_index": 3,
  "topic_questions_done": 0,
  "round": 1,
- "resume_depth_done": 10,
- "behavioral_done": 10,
+ "resume_depth_done": 12,
+ "behavioral_done": 12,
  "case_studies_done": 1,
- "system_designs_done": 0,
- "coding_sets_done": 1,
+ "system_designs_done": 1,
+ "coding_sets_done": 2,
  "days_written": [
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "coding_written": [
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ]
 }
