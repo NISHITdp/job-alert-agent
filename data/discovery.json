@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-17T17:10:33+00:00",
+ "last_run": "2026-12-17T18:10:42+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -883,6 +883,12 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "lever|dataroid": {
+   "company": "Dataroid",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-17T18:10:44+00:00"
+  },
   "lever|getmaple": {
    "company": "Maple",
    "source": "Google Alerts",
@@ -979,6 +985,12 @@
    "status": "no US jobs",
    "tried_on": "2026-12-16T08:30:24+00:00"
   },
+  "lever|subsense": {
+   "company": "Subsense",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-17T18:10:44+00:00"
+  },
   "lever|tx-inc.com": {
    "company": "TX/TXO Inc.",
    "source": "Google Alerts",
@@ -990,6 +1002,12 @@
    "source": "Google Alerts",
    "status": "no US jobs",
    "tried_on": "2026-12-12T23:26:11+00:00"
+  },
+  "lever|watchguard": {
+   "company": "WatchGuard Technologies, Inc.",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-17T18:10:44+00:00"
   },
   "lever|weekdayworks": {
    "company": "",
@@ -1579,6 +1597,12 @@
    "status": "added",
    "tried_on": "2026-12-13T02:15:21+00:00"
   },
+  "workday|central1resources.wd10.myworkdayjobs.com|central1resources|central1": {
+   "company": "Central1Resources",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-17T18:10:44+00:00"
+  },
   "workday|cerence.wd5.myworkdayjobs.com|cerence|cerence": {
    "company": "",
    "source": "Google Alerts",
@@ -1938,6 +1962,12 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:17+00:00"
+  },
+  "workday|msd.wd5.myworkdayjobs.com|msd|searchjobs": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-17T18:10:44+00:00"
   },
   "workday|mtb.wd5.myworkdayjobs.com|mtb|campus": {
    "company": "M&T Bank",
