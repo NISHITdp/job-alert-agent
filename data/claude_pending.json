@@ -23,6 +23,28 @@
  },
  {
   "kind": "job",
+  "source": "Google Alerts",
+  "title": "AI Data Engineer",
+  "company": "Caa",
+  "location": "Nashville TN",
+  "url": "https://caa.wd1.myworkdayjobs.com/en-US/Careers/job/Nashville-TN/AI-Data-Engineer_JR9606/apply/applyManually?q=jr+analyst",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "... AI Engineer is a member of a highly motivated CAA Tech team responsible for accelerating the creation of opportunity through the strategic use of ..."
+ },
+ {
+  "kind": "job",
+  "source": "Google Alerts",
+  "title": "People Analytics Data Engineer",
+  "company": "Generalmotors",
+  "location": "Remote United States",
+  "url": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Remote---United-States/HR-Data-Engineer_JR-202624233-2/apply?source=jobfound.org",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "Start Your Application. People Analytics Data Engineer. Autofill with Resume · Apply Manually · Use My Last Application ..."
+ },
+ {
+  "kind": "job",
   "source": "Jobright Software Engineer",
   "title": "Associate Software Engineer",
   "company": "Litera",
