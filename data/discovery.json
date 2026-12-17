@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-17T20:05:47+00:00",
+ "last_run": "2026-12-17T21:05:25+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -1213,6 +1213,12 @@
    "status": "added",
    "tried_on": "2026-12-12T23:26:11+00:00"
   },
+  "smartrecruiters|wix2": {
+   "company": "Wix",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-17T21:05:33+00:00"
+  },
   "workable|ajaib": {
    "company": "Ajaib",
    "source": "Google Alerts",
@@ -1236,6 +1242,12 @@
    "source": "SimplifyJobs list",
    "status": "recruiter",
    "tried_on": "2026-12-12T20:35:23+00:00"
+  },
+  "workable|belmont-lavan-ltd": {
+   "company": "Belmont Lavan Ltd",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-17T21:05:33+00:00"
   },
   "workable|beon": {
    "company": "",
@@ -1297,6 +1309,18 @@
    "status": "no US jobs",
    "tried_on": "2026-12-17T08:40:22+00:00"
   },
+  "workable|fuku": {
+   "company": "Fuku",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-17T21:05:33+00:00"
+  },
+  "workable|hilobyaktiia": {
+   "company": "Hilo By Aktiia",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-17T21:05:33+00:00"
+  },
   "workable|infomineo": {
    "company": "Infomineo",
    "source": "Google Alerts",
@@ -1309,11 +1333,23 @@
    "status": "no US jobs",
    "tried_on": "2026-12-13T13:00:25+00:00"
   },
+  "workable|jeffreym-consulting": {
+   "company": "JeffreyM Consulting",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-17T21:05:33+00:00"
+  },
   "workable|justone-gr": {
    "company": "JUST ONE | Recruitment & Executive Search agency",
    "source": "Google Alerts",
    "status": "recruiter",
    "tried_on": "2026-12-15T12:45:28+00:00"
+  },
+  "workable|keywords-intl1": {
+   "company": "Keywords Studios",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-17T21:05:33+00:00"
   },
   "workable|leading-path-consulting": {
    "company": "Leading Path Consulting",
@@ -1345,6 +1381,12 @@
    "status": "no US jobs",
    "tried_on": "2026-12-12T23:26:17+00:00"
   },
+  "workable|parrot-analytics-4": {
+   "company": "Parrot Analytics",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-17T21:05:33+00:00"
+  },
   "workable|pavago": {
    "company": "",
    "source": "Google Alerts",
@@ -1368,6 +1410,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-15T12:45:28+00:00"
+  },
+  "workable|proarch-3": {
+   "company": "ProArch",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-17T21:05:33+00:00"
   },
   "workable|prolucid-technologies": {
    "company": "Prolucid Technologies ",
@@ -1434,6 +1482,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-16T22:00:28+00:00"
+  },
+  "workable|wallbid": {
+   "company": "Wallbid",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-17T21:05:33+00:00"
   },
   "workable|weekday-1": {
    "company": "",
@@ -1752,6 +1806,12 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T01:20:17+00:00"
+  },
+  "workday|geisinger.wd5.myworkdayjobs.com|geisinger|geisingerexternal": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-17T21:05:33+00:00"
   },
   "workday|generalmotors.wd5.myworkdayjobs.com|generalmotors|careers_gm": {
    "company": "General Motors",
