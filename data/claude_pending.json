@@ -1,6 +1,17 @@
 [
  {
   "kind": "job",
+  "source": "SimplifyJobs",
+  "title": "Data Engineer 1",
+  "company": "NationsBenefits",
+  "location": "Plantation, FL",
+  "url": "https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply?utm_source=Simplify&ref=Simplify",
+  "posted_at": "2026-12-17T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
   "source": "Tavily search",
   "title": "Data Scientist, OBGYN Research",
   "company": "Massgeneralbrigham",
