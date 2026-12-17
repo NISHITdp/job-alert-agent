@@ -1,1 +1,46 @@
-[]
+[
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Data Scientist, OBGYN Research",
+  "company": "Massgeneralbrigham",
+  "location": "boston ma",
+  "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/boston-ma/data-scientist--obgyn-research_rq4090034",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "Responsible for analyzing data, uncovering the underlying data patterns and logic, and developing data-driven applications. They will work"
+ },
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Data Scientist",
+  "company": "Parsons",
+  "location": "US MD Annapolis Junction",
+  "url": "https://parsons.wd5.myworkdayjobs.com/en-US/Search/job/US---MD-Annapolis-Junction/Data-Scientist_R189342/apply/autofillWithResume",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "Parsons Corporation values and understands that your privacy is important to you and that you care about how your personal data is used and shared."
+ },
+ {
+  "kind": "job",
+  "source": "Jobright Software Engineer",
+  "title": "Associate Software Engineer",
+  "company": "Litera",
+  "location": "Denver, CO, United States",
+  "url": "https://jobright.ai/jobs/info/6b235e75d32cd76f641e2b71?utm_campaign=Software%20Engineering&utm_source=1103",
+  "posted_at": "2026-12-15T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
+  "source": "Jobright Software Engineer",
+  "title": "Associate Software Engineer/Software Engineer - Manhattan Beach CA (AHT)",
+  "company": "Northrop Grumman",
+  "location": "Manhattan Beach, CA, United States",
+  "url": "https://jobright.ai/jobs/info/6b235e9ae1324869ae9f9c4b?utm_campaign=Software%20Engineering&utm_source=1103",
+  "posted_at": "2026-12-15T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ }
+]
