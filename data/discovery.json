@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-17T14:25:17+00:00",
+ "last_run": "2026-12-17T15:20:18+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -24,6 +24,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-16T13:25:23+00:00"
+  },
+  "ashby|anrok": {
+   "company": "Anrok",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-17T15:20:24+00:00"
   },
   "ashby|backbone": {
    "company": "Backbone",
@@ -1698,6 +1704,12 @@
    "source": "Google Alerts",
    "status": "blocked",
    "tried_on": "2026-12-17T09:35:26+00:00"
+  },
+  "workday|frontiereconomics.wd3.myworkdayjobs.com|frontiereconomics|frontier_economics_careers": {
+   "company": "Frontier Economics",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-17T15:20:24+00:00"
   },
   "workday|geaerospace.wd5.myworkdayjobs.com|geaerospace|ge_externalsite": {
    "company": "GE Aerospace",
