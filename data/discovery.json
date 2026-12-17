@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-17T01:00:23+00:00",
+ "last_run": "2026-12-17T02:00:26+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -487,6 +487,12 @@
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
   },
+  "greenhouse|datapao": {
+   "company": "DATAPAO",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-17T02:00:32+00:00"
+  },
   "greenhouse|deliveroo": {
    "company": "Deliveroo ",
    "source": "SimplifyJobs list",
@@ -942,6 +948,12 @@
    "source": "Google Alerts",
    "status": "gone",
    "tried_on": "2026-12-12T23:26:11+00:00"
+  },
+  "lever|safran-ai": {
+   "company": "Safran.AI",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-17T02:00:32+00:00"
   },
   "lever|shyftlabs": {
    "company": "ShyftLabs",
