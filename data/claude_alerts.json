@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-17T18:10:31+00:00",
- "last_run": "2026-12-17T18:22:51+00:00",
+ "last_run": "2026-12-17T18:38:00+00:00",
  "last_tavily": "2026-12-17T17:52:52+00:00",
  "sent": {
   "job:626|full stack developer": "2026-12-15",
@@ -229,6 +229,7 @@
   "job:omnicom|analyst business analytics": "2026-12-12",
   "job:onto innovation|senior software engineer": "2026-12-12",
   "job:onto innovation|software engineer 3": "2026-12-17",
+  "job:opensity solutions|ig data support analyst": "2026-12-17",
   "job:optum|patient access center data analyst i kelsey seybold clinic remote": "2026-12-14",
   "job:optum|software engineer": "2026-12-16",
   "job:pam transport|associate business analyst": "2026-12-15",
@@ -322,6 +323,7 @@
   "job:true anomaly|flight software engineer i": "2026-12-12",
   "job:tsys|senior marketing data analyst": "2026-12-14",
   "job:two circles|business intelligence analyst": "2026-12-15",
+  "job:ucsf health|research data analyst": "2026-12-17",
   "job:uicgs bowhead family of companies|junior power bi and power platform analyst": "2026-12-12",
   "job:ukpea vik i upiat corporation|data analyst junior": "2026-12-15",
   "job:unc health|hcs analytics interoperability developer": "2026-12-16",
