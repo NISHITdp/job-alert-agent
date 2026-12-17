@@ -51,5 +51,41 @@
   "found_at": "2026-12-17T07:00:29+00:00",
   "role_group": "Software Engineering",
   "level": "Not stated"
+ },
+ {
+  "key": "wd:mdtkangaroo:R-802018-1",
+  "company": "MiniMed",
+  "title": "AI/Data Science Eng I",
+  "location": "2 Locations",
+  "url": "https://mdtkangaroo.wd108.myworkdayjobs.com/en-US/MiniMedCareers/job/Hyderabad-Telangana-India/AI-Data-Science-Eng-I---Databricks--SQL--Python_R-802018-1",
+  "posted_at": "2026-12-17T08:11:09+00:00",
+  "us": null,
+  "day_only": false,
+  "uiuc_hires": 0,
+  "size": "Big",
+  "company_jobs": 70,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-17T08:10:26+00:00",
+  "role_group": "AI / ML",
+  "level": "Entry"
+ },
+ {
+  "key": "goog:144066128061047494",
+  "company": "Google",
+  "title": "Software Engineer III, AI/ML GenAI",
+  "location": "Mountain View, CA, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/144066128061047494",
+  "posted_at": "2026-12-17T08:09:31+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 120,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-17T08:10:26+00:00",
+  "role_group": "AI / ML",
+  "level": "Senior"
  }
 ]
