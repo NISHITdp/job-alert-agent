@@ -1,6 +1,6 @@
 {
- "last_alert_email": "2026-12-18T23:17:46+00:00",
- "last_run": "2026-12-18T23:27:45+00:00",
+ "last_alert_email": "2026-12-18T23:35:45+00:00",
+ "last_run": "2026-12-18T23:42:52+00:00",
  "last_tavily": "2026-12-18T21:58:11+00:00",
  "sent": {
   "job:626|full stack developer": "2026-12-15",
@@ -207,6 +207,7 @@
   "job:leidos|junior software engineer": "2026-12-16",
   "job:leidos|software engineer": "2026-12-15",
   "job:leonardo drs|software engineer i ii radar software": "2026-12-12",
+  "job:levi strauss co|analyst marketplace insights": "2026-12-18",
   "job:litera|associate software engineer": "2026-12-17",
   "job:lockheed martin|data analyst asc early career": "2026-12-17",
   "job:lockheed martin|data scientist asc early career": "2026-12-17",
@@ -368,6 +369,7 @@
   "job:the cadmus group|senior data engineer": "2026-12-12",
   "job:the city university of new york|business data and reporting analyst": "2026-12-12",
   "job:the d e shaw group|software developer": "2026-12-12",
+  "job:the hanover insurance group|associate data analyst": "2026-12-18",
   "job:the swift group llc|software engineer": "2026-12-12",
   "job:the university of alabama|business systems analyst i cchs": "2026-12-15",
   "job:the university of alabama|business systems analyst i cchs 531406": "2026-12-15",
