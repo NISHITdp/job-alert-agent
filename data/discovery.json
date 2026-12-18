@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-18T22:30:27+00:00",
+ "last_run": "2026-12-18T23:30:27+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -757,6 +757,12 @@
    "status": "added",
    "tried_on": "2026-12-17T19:10:35+00:00"
   },
+  "greenhouse|shipstationglobal": {
+   "company": "ShipStation Global",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-18T23:30:34+00:00"
+  },
   "greenhouse|sirenopt": {
    "company": "SirenOpt",
    "source": "SimplifyJobs list",
@@ -1303,6 +1309,12 @@
    "status": "no US jobs",
    "tried_on": "2026-12-15T12:45:28+00:00"
   },
+  "workable|carnallfarrar": {
+   "company": "Carnall Farrar",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-18T23:30:34+00:00"
+  },
   "workable|creditorwatch": {
    "company": "CreditorWatch",
    "source": "Google Alerts",
@@ -1314,6 +1326,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "workable|digital-zone": {
+   "company": "Digital Zone",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-18T23:30:34+00:00"
   },
   "workable|emerging-travel-group": {
    "company": "Emerging Travel Group",
@@ -1374,6 +1392,12 @@
    "source": "Google Alerts",
    "status": "no US jobs",
    "tried_on": "2026-12-16T12:25:46+00:00"
+  },
+  "workable|intetics-2": {
+   "company": "Intetics",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-18T23:30:34+00:00"
   },
   "workable|invisionai": {
    "company": "Invision AI",
