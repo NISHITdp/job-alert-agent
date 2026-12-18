@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-18T05:00:29+00:00",
+ "last_run": "2026-12-18T06:00:42+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -1608,6 +1608,12 @@
    "source": "Google Alerts",
    "status": "blocked",
    "tried_on": "2026-12-15T09:55:23+00:00"
+  },
+  "workday|bitsight.wd1.myworkdayjobs.com|bitsight|bitsight": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-18T06:00:44+00:00"
   },
   "workday|blackrock.wd1.myworkdayjobs.com|blackrock|blackrock_professional": {
    "company": "",
