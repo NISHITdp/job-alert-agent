@@ -34,6 +34,39 @@
  },
  {
   "kind": "job",
+  "source": "Tavily search",
+  "title": "Senior Data Engineer",
+  "company": "Parsons",
+  "location": "US Remote Any Location",
+  "url": "https://parsons.wd5.myworkdayjobs.com/Search/job/US---Remote-Any-Location/Sr-Data-Engineer_R189143",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "Parsons is seeking a Senior Data Engineer to help build, run and evolve our enterprise data platform. This is a hybrid role: you will own the platform that"
+ },
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Data Engineer",
+  "company": "Bah",
+  "location": "Quantico VA",
+  "url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Quantico-VA/Data-Engineer_R0254477/apply/applyManually?source=JB-3-966",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "As a data engineer, you know that organizing data can yield pivotal insights when it's gathered from disparate sources. We need an experienced data engineer"
+ },
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Senior Software Development Engineer - C1.ai",
+  "company": "Workday",
+  "location": "USA CA San Francisco C1",
+  "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-San-Francisco-C1/Senior-Software-Development-Engineer---C1ai_JR-0112671",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "Build features end-to-end, from data model to UI, and own them after launch. Make decisions about architecture, scope, and tradeoffs without"
+ },
+ {
+  "kind": "job",
   "source": "Jobright Software Engineer",
   "title": "Software Engineer",
   "company": "Exponent",

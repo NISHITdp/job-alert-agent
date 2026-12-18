@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2026-12-18T09:28:31+00:00",
- "last_run": "2026-12-18T09:37:45+00:00",
- "last_tavily": "2026-12-18T05:52:59+00:00",
+ "last_run": "2026-12-18T09:52:39+00:00",
+ "last_tavily": "2026-12-18T09:52:41+00:00",
  "sent": {
   "job:626|full stack developer": "2026-12-15",
   "job:acosta|client data analyst i": "2026-12-17",
@@ -49,6 +49,7 @@
   "job:bae systems|entry level software engineer": "2026-12-17",
   "job:bae systems|software engineer i": "2026-12-17",
   "job:bah|ai ml engineer": "2026-12-12",
+  "job:bah|data engineer": "2026-12-18",
   "job:bah|data scientist": "2026-12-14",
   "job:bah|real time software engineer": "2026-12-16",
   "job:baptistjax|sr ai engineer enterprise data analytics remote eligible baptist": "2026-12-18",
@@ -265,6 +266,7 @@
   "job:pam transport|associate business analyst": "2026-12-15",
   "job:parsons corporation|software developer": "2026-12-14",
   "job:parsons|data scientist": "2026-12-17",
+  "job:parsons|senior data engineer": "2026-12-18",
   "job:paypal|backend engineer fraud protection": "2026-12-12",
   "job:paypal|data scientist": "2026-12-15",
   "job:paypal|software engineer": "2026-12-15",
@@ -379,6 +381,7 @@
   "job:wiley|associate software engineer build release engineer": "2026-12-16",
   "job:wolverine trading|entry level c software engineer": "2026-12-13",
   "job:women empowered for succes wes|business data and reporting analyst": "2026-12-16",
+  "job:workday|senior software development engineer c1 ai": "2026-12-18",
   "job:world view|software engineer i": "2026-12-12",
   "job:worldgate llc|business analyst": "2026-12-17",
   "job:wyetech llc|software engineer skill level 0 or 1": "2026-12-12",
@@ -417,5 +420,5 @@
   "post:7539359743665037313": "2026-12-18",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 9
+ "tavily_next": 0
 }
