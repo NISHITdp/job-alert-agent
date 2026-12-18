@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-18T02:00:23+00:00",
+ "last_run": "2026-12-18T02:05:49+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -149,13 +149,13 @@
    "company": "Focused",
    "source": "Google Alerts",
    "status": "added",
-   "tried_on": "2026-12-18T02:02:26+00:00"
+   "tried_on": "2026-12-18T02:06:11+00:00"
   },
   "ashby|futrue": {
    "company": "FUTRUE",
    "source": "Google Alerts",
    "status": "no US jobs",
-   "tried_on": "2026-12-18T02:02:26+00:00"
+   "tried_on": "2026-12-18T02:06:11+00:00"
   },
   "ashby|glacis-ai": {
    "company": "Glacis",
@@ -431,7 +431,7 @@
    "company": "vCluster Labs",
    "source": "Google Alerts",
    "status": "added",
-   "tried_on": "2026-12-18T02:02:26+00:00"
+   "tried_on": "2026-12-18T02:06:11+00:00"
   },
   "ashby|viggle": {
    "company": "Viggle AI",
@@ -1181,7 +1181,7 @@
    "company": "Reach plc",
    "source": "Google Alerts",
    "status": "no US jobs",
-   "tried_on": "2026-12-18T02:02:26+00:00"
+   "tried_on": "2026-12-18T02:06:11+00:00"
   },
   "smartrecruiters|sapitbusinesssysteme": {
    "company": "SAP IT Business Systeme",
@@ -1325,7 +1325,7 @@
    "company": "Financeit",
    "source": "Google Alerts",
    "status": "no US jobs",
-   "tried_on": "2026-12-18T02:02:26+00:00"
+   "tried_on": "2026-12-18T02:06:11+00:00"
   },
   "workable|flexion-inc-1": {
    "company": "Flexion Inc 1",
