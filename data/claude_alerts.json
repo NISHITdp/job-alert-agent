@@ -1,6 +1,6 @@
 {
- "last_alert_email": "2026-12-18T03:35:22+00:00",
- "last_run": "2026-12-18T05:22:46+00:00",
+ "last_alert_email": "2026-12-18T05:31:57+00:00",
+ "last_run": "2026-12-18T05:38:00+00:00",
  "last_tavily": "2026-12-18T01:47:59+00:00",
  "sent": {
   "job:626|full stack developer": "2026-12-15",
@@ -90,6 +90,7 @@
   "job:conagrabrands|associate automation ai engineer": "2026-12-15",
   "job:coorstek|data engineer 1": "2026-12-17",
   "job:corebridge financial|business analyst assistant supporting asia market": "2026-12-15",
+  "job:corgi|full stack engineer new product line": "2026-12-18",
   "job:corgi|full stack software engineer": "2026-12-18",
   "job:corgi|software engineer": "2026-12-18",
   "job:cotiviti|senior data engineer risk adjustment in south jordan utah cotiviti": "2026-12-16",
@@ -125,6 +126,7 @@
   "job:epsilon systems solutions inc|software engineer i taf": "2026-12-18",
   "job:ercot|meter data analyst": "2026-12-17",
   "job:expedition technology|software engineer cloud development r116": "2026-12-17",
+  "job:exponent|software engineer": "2026-12-18",
   "job:fedex|e58i0 marketing analyst senior": "2026-12-16",
   "job:firstenergy|associate advanced senior business analyst vegetation management akron firstenergy headquarters": "2026-12-16",
   "job:freedom technology solutions group llc|junior software engineer 744": "2026-12-12",
