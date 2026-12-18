@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-18T01:00:26+00:00",
+ "last_run": "2026-12-18T02:00:23+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -144,6 +144,18 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
+  },
+  "ashby|focused-dot-io": {
+   "company": "Focused",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-18T02:02:26+00:00"
+  },
+  "ashby|futrue": {
+   "company": "FUTRUE",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-18T02:02:26+00:00"
   },
   "ashby|glacis-ai": {
    "company": "Glacis",
@@ -414,6 +426,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-16T20:10:20+00:00"
+  },
+  "ashby|vclusterlabs": {
+   "company": "vCluster Labs",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-18T02:02:26+00:00"
   },
   "ashby|viggle": {
    "company": "Viggle AI",
@@ -1159,6 +1177,12 @@
    "status": "no US jobs",
    "tried_on": "2026-12-15T07:02:16+00:00"
   },
+  "smartrecruiters|reachplc": {
+   "company": "Reach plc",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-18T02:02:26+00:00"
+  },
   "smartrecruiters|sapitbusinesssysteme": {
    "company": "SAP IT Business Systeme",
    "source": "Google Alerts",
@@ -1296,6 +1320,12 @@
    "source": "Google Alerts",
    "status": "no US jobs",
    "tried_on": "2026-12-12T23:26:17+00:00"
+  },
+  "workable|financeit": {
+   "company": "Financeit",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-18T02:02:26+00:00"
   },
   "workable|flexion-inc-1": {
    "company": "Flexion Inc 1",
