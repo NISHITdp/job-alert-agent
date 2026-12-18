@@ -23,6 +23,17 @@
  },
  {
   "kind": "job",
+  "source": "Google Alerts",
+  "title": "Data Scientist",
+  "company": "Fractal",
+  "location": "New York",
+  "url": "https://fractal.wd1.myworkdayjobs.com/en-US/Careers/job/New-York/Data-Scientist_SR-47889-1/apply/autofillWithResume?q=data+analyst",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "... Data Scientist with deep Pharmaceutical Commercial domain expertise to strengthen our onsite presence and support the growth of advanced analytics ..."
+ },
+ {
+  "kind": "job",
   "source": "Jobright Software Engineer",
   "title": "Software Engineer",
   "company": "Exponent",
