@@ -1,7 +1,7 @@
 {
- "last_alert_email": "2026-12-18T16:54:50+00:00",
- "last_run": "2026-12-18T17:37:46+00:00",
- "last_tavily": "2026-12-18T13:52:47+00:00",
+ "last_alert_email": "2026-12-18T17:52:48+00:00",
+ "last_run": "2026-12-18T17:53:05+00:00",
+ "last_tavily": "2026-12-18T17:53:11+00:00",
  "sent": {
   "job:626|full stack developer": "2026-12-15",
   "job:acosta|client data analyst i": "2026-12-17",
@@ -55,6 +55,7 @@
   "job:baptistjax|sr ai engineer enterprise data analytics remote eligible baptist": "2026-12-18",
   "job:baylor scott white health|analytics developer 1": "2026-12-12",
   "job:bcbsa|senior data scientist": "2026-12-17",
+  "job:betmgminc|senior machine learning ops engineer": "2026-12-18",
   "job:bigcommerce|senior data engineer": "2026-12-16",
   "job:bny|associate full stack engineer": "2026-12-18",
   "job:boeing|associate software engineer": "2026-12-14",
@@ -211,10 +212,12 @@
   "job:major league soccer soccer|ai engineer": "2026-12-12",
   "job:mantech|application developer": "2026-12-12",
   "job:mantech|junior software developer": "2026-12-16",
+  "job:manulife|senior machine learning engineer": "2026-12-18",
   "job:marc|software engineer": "2026-12-16",
   "job:maricopa county|business analyst": "2026-12-18",
   "job:mass general brigham|business planning analyst sustain analytics": "2026-12-17",
   "job:massgeneralbrigham|data scientist obgyn research": "2026-12-17",
+  "job:mastercard|software engineer i": "2026-12-18",
   "job:maximus|data scientist": "2026-12-16",
   "job:mcdonald s|software engineer 1": "2026-12-16",
   "job:mcdonald s|software engineer i": "2026-12-17",
@@ -313,6 +316,7 @@
   "job:sanofi|pat senior data scientist": "2026-12-18",
   "job:santa clara family health plan|business systems analyst i ii iii": "2026-12-15",
   "job:sdi presence|junior data engineer": "2026-12-17",
+  "job:seagate technology|test infrastructure software engineer": "2026-12-18",
   "job:sensata|senior business systems analyst supply chain order processing": "2026-12-17",
   "job:shipt|senior data scientist ii": "2026-12-16",
   "job:short s travel management|software engineer i": "2026-12-16",
@@ -432,5 +436,5 @@
   "post:7539547045712322561": "2026-12-18",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 3
+ "tavily_next": 6
 }
