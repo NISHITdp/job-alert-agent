@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-18T07:00:22+00:00",
+ "last_run": "2026-12-18T07:55:42+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -1836,6 +1836,12 @@
    "source": "Google Alerts",
    "status": "blocked",
    "tried_on": "2026-12-17T09:35:26+00:00"
+  },
+  "workday|fractal.wd1.myworkdayjobs.com|fractal|careers": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-18T07:55:49+00:00"
   },
   "workday|frontiereconomics.wd3.myworkdayjobs.com|frontiereconomics|frontier_economics_careers": {
    "company": "Frontier Economics",
