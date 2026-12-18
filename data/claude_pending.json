@@ -1,6 +1,28 @@
 [
  {
   "kind": "job",
+  "source": "Tavily search",
+  "title": "Sr. AI Engineer, Enterprise Data Analytics, Remote Eligible, Baptist ...",
+  "company": "Baptistjax",
+  "location": "remote florida",
+  "url": "https://baptistjax.wd1.myworkdayjobs.com/external_careers/job/remote---florida/sr-ai-engineer--enterprise-data-analytics--remote-eligible--baptist-health_2026-809280",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "This role is a software engineer who designs, builds, and operates production AI agents: software that reasons with an LLM, plans, calls tools"
+ },
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Computer Graphics, Next Generation AI/ML Animation R&D",
+  "company": "Sonyglobal",
+  "location": "Culver City",
+  "url": "https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/Culver-City/Staff-Research-Engineer---Computer-Graphics--Next-Generation-AI-ML-Animation-R-D_JR-120032-1/apply/applyManually",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "Staff Research Engineer – Computer Graphics, Next Generation AI/ML Animation R&D."
+ },
+ {
+  "kind": "job",
   "source": "Jobright Software Engineer",
   "title": "Software Engineer",
   "company": "Exponent",
@@ -20,5 +42,27 @@
   "posted_at": "2026-12-17T18:00:00+00:00",
   "day_only": true,
   "snippet": ""
+ },
+ {
+  "kind": "post",
+  "source": "Tavily search",
+  "title": "Hiring: Staff AI Engineer | Enterprise AI | Cassie Wandell - LinkedIn",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/cassie-wandell_hiring-staff-ai-engineer-enterprise-ai-activity-7539348569506398209-Eofi",
+  "author": "Cassie Wandell",
+  "posted_at": "2026-12-17T15:19:33+00:00",
+  "snippet": "Hiring: Staff AI Engineer | Enterprise AI | Remote | Up to $350K Base + Bonus & Equity We are partnering with a growing enterprise AI company",
+  "location": ""
+ },
+ {
+  "kind": "post",
+  "source": "Tavily search",
+  "title": "Monika Saleta, DrBA's Post - LinkedIn",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/monikasaleta_hiring-ai-engineer-germany-work-mode-activity-7539253232104181760-i5Ow",
+  "author": "Monikasaleta",
+  "posted_at": "2026-12-17T09:00:43+00:00",
+  "snippet": "HIRING ○ AI Engineer. Hands-on experience with supervised/unsupervised learning, NLP, and deep learning techniques. Email job@monikasaleta.com",
+  "location": ""
  }
 ]
