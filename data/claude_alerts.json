@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-18T18:02:00+00:00",
- "last_run": "2026-12-18T22:27:40+00:00",
+ "last_run": "2026-12-18T22:42:50+00:00",
  "last_tavily": "2026-12-18T21:58:11+00:00",
  "sent": {
   "job:626|full stack developer": "2026-12-15",
@@ -109,6 +109,7 @@
   "job:cvs health|software development engineer operational analytics": "2026-12-17",
   "job:cvshealth|data scientist pharmacy benefits": "2026-12-17",
   "job:cvshealth|senior quality software engineer": "2026-12-16",
+  "job:daimler truck north america|junior full stack developer bsa chec": "2026-12-18",
   "job:datasite|senior ai engineer production integrations": "2026-12-17",
   "job:davita kidney care|business analyst revenue operations": "2026-12-16",
   "job:davita|business analyst revenue operations": "2026-12-17",
@@ -191,6 +192,7 @@
   "job:kiss beauty group|category data analyst": "2026-12-16",
   "job:klyros growth solutions|associate business analyst": "2026-12-14",
   "job:knowesis inc|data scientist i": "2026-12-16",
+  "job:kooth digital health|junior business intelligence analyst": "2026-12-18",
   "job:kratos defense and security solutions|business analyst": "2026-12-12",
   "job:l e k consulting|data science associate": "2026-12-12",
   "job:l3harris technologies|associate software engineer new grad": "2026-12-15",
@@ -369,6 +371,7 @@
   "job:the swift group llc|software engineer": "2026-12-12",
   "job:the university of alabama|business systems analyst i cchs": "2026-12-15",
   "job:the university of alabama|business systems analyst i cchs 531406": "2026-12-15",
+  "job:the university of alabama|era business analyst i": "2026-12-18",
   "job:the voleon group|software engineer university hire 2027": "2026-12-12",
   "job:thinktek|quantitative analyst junior level": "2026-12-12",
   "job:thomson reuters|software engineer i": "2026-12-17",
