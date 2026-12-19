@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-19T10:15:22+00:00",
+ "last_run": "2026-12-19T10:23:32+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -173,7 +173,7 @@
    "company": "Freetrade",
    "source": "SimplifyJobs list",
    "status": "no US jobs",
-   "tried_on": "2026-12-19T10:20:37+00:00"
+   "tried_on": "2026-12-19T10:23:40+00:00"
   },
   "ashby|futrue": {
    "company": "FUTRUE",
