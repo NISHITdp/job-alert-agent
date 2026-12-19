@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-18T23:30:27+00:00",
+ "last_run": "2026-12-19T00:30:26+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -30,6 +30,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-17T15:20:24+00:00"
+  },
+  "ashby|arcfront": {
+   "company": "Arcfront",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-19T00:30:33+00:00"
   },
   "ashby|backbone": {
    "company": "Backbone",
@@ -103,6 +109,12 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "ashby|conveo": {
+   "company": "Conveo.ai",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-19T00:30:33+00:00"
+  },
   "ashby|cow-dao": {
    "company": "CoW DAO",
    "source": "Google Alerts",
@@ -169,6 +181,18 @@
    "status": "added",
    "tried_on": "2026-12-12T22:30:23+00:00"
   },
+  "ashby|hippocratic": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "gone",
+   "tried_on": "2026-12-19T00:30:33+00:00"
+  },
+  "ashby|hippocratic%2520ai": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "gone",
+   "tried_on": "2026-12-19T00:30:33+00:00"
+  },
   "ashby|hyphenate": {
    "company": "Hyphenate",
    "source": "SimplifyJobs list",
@@ -234,6 +258,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-16T13:25:23+00:00"
+  },
+  "ashby|luminovo": {
+   "company": "Luminovo",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-19T00:30:33+00:00"
   },
   "ashby|machinacognita": {
    "company": "Machina Cognita Technologies",
@@ -367,6 +397,24 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "ashby|ria-money-transfer": {
+   "company": "Ria Money Transfer",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-19T00:30:33+00:00"
+  },
+  "ashby|scale": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "gone",
+   "tried_on": "2026-12-19T00:30:33+00:00"
+  },
+  "ashby|scale%2520army%2520careers": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "gone",
+   "tried_on": "2026-12-19T00:30:33+00:00"
+  },
   "ashby|scoreplay": {
    "company": "ScorePlay",
    "source": "Google Alerts",
@@ -408,6 +456,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-12T23:26:18+00:00"
+  },
+  "ashby|stealthbatterycorp": {
+   "company": "StealthBatteryCorp.",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-19T00:30:33+00:00"
   },
   "ashby|stradahq": {
    "company": "Strada",
@@ -1027,6 +1081,12 @@
    "status": "no US jobs",
    "tried_on": "2026-12-16T08:30:24+00:00"
   },
+  "lever|steerbridge": {
+   "company": "SteerBridge",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-19T00:30:33+00:00"
+  },
   "lever|subsense": {
    "company": "Subsense",
    "source": "Google Alerts",
@@ -1620,6 +1680,12 @@
    "source": "Google Alerts",
    "status": "blocked",
    "tried_on": "2026-12-15T09:55:23+00:00"
+  },
+  "workday|assetmark.wd5.myworkdayjobs.com|assetmark|assetmark_careers": {
+   "company": "AssetMark",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-19T00:30:33+00:00"
   },
   "workday|asurion.wd5.myworkdayjobs.com|asurion|asurioncareers_us": {
    "company": "",
