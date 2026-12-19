@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2026-12-19T04:34:52+00:00",
- "last_run": "2026-12-19T05:42:55+00:00",
- "last_tavily": "2026-12-19T01:57:51+00:00",
+ "last_run": "2026-12-19T05:57:44+00:00",
+ "last_tavily": "2026-12-19T05:57:47+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -239,6 +239,7 @@
   "job:maricopa county|business analyst": "2026-12-18",
   "job:mass general brigham|business planning analyst sustain analytics": "2026-12-17",
   "job:massgeneralbrigham|business planning analyst sustain analytics": "2026-12-19",
+  "job:massgeneralbrigham|data scientist": "2026-12-19",
   "job:massgeneralbrigham|data scientist obgyn research": "2026-12-17",
   "job:mastercard|software engineer 1": "2026-12-18",
   "job:mastercard|software engineer i": "2026-12-18",
@@ -469,8 +470,12 @@
   "post:7539348569506398209": "2026-12-18",
   "post:7539359743665037313": "2026-12-18",
   "post:7539547045712322561": "2026-12-18",
+  "post:7539731083693809664": "2026-12-19",
   "post:7539742992019136512": "2026-12-19",
+  "post:7539776890182451200": "2026-12-19",
+  "post:7539800450112356352": "2026-12-19",
+  "post:7539894785940193280": "2026-12-19",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 0
+ "tavily_next": 3
 }

@@ -1,1 +1,57 @@
-[]
+[
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Data Scientist",
+  "company": "Massgeneralbrigham",
+  "location": "Somerville MA",
+  "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/en-US/MGBExternal/job/Somerville-MA/Data-Scientist_RQ4089455/apply/useMyLastApplication?q=software",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "... Data Scientist – Computational Pathology, Artificial Intelligence, and Research Infrastructure The Department of Dermatology at Mass General Brigham is"
+ },
+ {
+  "kind": "post",
+  "source": "Tavily search",
+  "title": "Pradeep M's Post - LinkedIn",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/pradeepanalyst_harvard-business-review-called-data-scientist-activity-7539894785940193280-j-rk",
+  "author": "Pradeepanalyst",
+  "posted_at": "2026-12-19T03:30:01+00:00",
+  "snippet": "Companies were hiring aggressively, and demand kept climbing. In 2020, one interview platform saw data science interviews drop 15%. Open 10",
+  "location": ""
+ },
+ {
+  "kind": "post",
+  "source": "Tavily search",
+  "title": "Yashita Sahu's Post - LinkedIn",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/yashitasahu_opentowork-businessanalyst-hiring-activity-7539800450112356352-yEWQ",
+  "author": "Yashitasahu",
+  "posted_at": "2026-12-18T21:15:10+00:00",
+  "snippet": "I turn messy data and unclear requirements into decisions teams can act on. **What I'm looking for:** - Senior Business Analyst, Data Analyst",
+  "location": ""
+ },
+ {
+  "kind": "post",
+  "source": "Tavily search",
+  "title": "Kumaresh Piyush's Post - LinkedIn",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/kumaresh-piyush-875b8215_hiring-senior-data-scientist-genai-agentic-activity-7539776890182451200-U1a7",
+  "author": "Kumaresh Piyush",
+  "posted_at": "2026-12-18T19:41:32+00:00",
+  "snippet": "Hiring Senior Data Scientist, GenAI & Agentic AI Location: Charlotte, NC | Dallas, TX | Phoenix/Chandler, AZ | San Francisco Bay Area,",
+  "location": ""
+ },
+ {
+  "kind": "post",
+  "source": "Tavily search",
+  "title": "Cassie Wandell - Senior Data Scientist, Predictive Modeling - LinkedIn",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/cassie-wandell_hiring-senior-data-scientist-predictive-activity-7539731083693809664-0evq",
+  "author": "Cassie Wandell",
+  "posted_at": "2026-12-18T16:39:31+00:00",
+  "snippet": "Hiring: Senior Data Scientist, Predictive Modeling | Remote up to $215k base + bonus We're working with an established software company",
+  "location": ""
+ }
+]
