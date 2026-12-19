@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-19T17:10:27+00:00",
+ "last_run": "2026-12-19T18:05:38+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -594,6 +594,18 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T20:35:23+00:00"
+  },
+  "greenhouse|autoscout24": {
+   "company": "AutoScout24",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-19T18:05:47+00:00"
+  },
+  "greenhouse|betsson": {
+   "company": "Betsson Group",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-19T18:05:47+00:00"
   },
   "greenhouse|blenheimchalcot": {
    "company": "Blenheim Chalcot",
