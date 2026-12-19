@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-19T05:20:23+00:00",
+ "last_run": "2026-12-19T06:15:25+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -1182,6 +1182,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-12T23:26:17+00:00"
+  },
+  "smartrecruiters|asos": {
+   "company": "ASOS",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-19T06:15:33+00:00"
   },
   "smartrecruiters|babblecloud": {
    "company": "Babble Cloud",
