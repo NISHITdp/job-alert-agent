@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-19T01:25:37+00:00",
+ "last_run": "2026-12-19T02:25:38+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -132,6 +132,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "ashby|datasnipper": {
+   "company": "DataSnipper",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-19T02:25:44+00:00"
   },
   "ashby|empathy": {
    "company": "Empathy",
@@ -756,6 +762,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "greenhouse|practicebetter": {
+   "company": "Practice Better",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-19T02:25:44+00:00"
   },
   "greenhouse|privateequityinsights": {
    "company": "Private Equity Insights",
