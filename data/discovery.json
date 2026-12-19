@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-19T00:30:26+00:00",
+ "last_run": "2026-12-19T01:25:37+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -1135,6 +1135,12 @@
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
   },
+  "oracle|fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
+   "company": "GM Financial",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-19T01:25:44+00:00"
+  },
   "oracle|icfcjb.fa.ocs.oraclecloud.com|aerospace": {
    "company": "Honeywell Aerospace",
    "source": "SimplifyJobs list",
@@ -1927,6 +1933,12 @@
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:17+00:00"
   },
+  "workday|epiqsystems.wd503.myworkdayjobs.com|epiqsystems|epiq_careers": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-19T01:25:44+00:00"
+  },
   "workday|evergreenix.wd1.myworkdayjobs.com|evergreenix|external-careers2": {
    "company": "Everfox",
    "source": "SimplifyJobs list",
@@ -2256,6 +2268,18 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-13T01:20:20+00:00"
+  },
+  "workday|orionadvisor.wd1.myworkdayjobs.com|orionadvisor|orion_careers": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-19T01:25:44+00:00"
+  },
+  "workday|osv-tifec.wd5.myworkdayjobs.com|osv-tifec|fanthreesixty": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-19T01:25:44+00:00"
   },
   "workday|pae.wd1.myworkdayjobs.com|pae|amentum_careers": {
    "company": "Amentum",
