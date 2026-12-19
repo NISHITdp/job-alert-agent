@@ -1,6 +1,17 @@
 [
  {
   "kind": "job",
+  "source": "Jobright Data Analysis",
+  "title": "Data Scientist",
+  "company": "Booz Allen Hamilton",
+  "location": "Fort Meade, MD, United States",
+  "url": "https://jobright.ai/jobs/info/6b264f4f14df4cb6e63c8edf?utm_campaign=Data%20Analysis&utm_source=1103",
+  "posted_at": "2026-12-19T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
   "source": "Tavily search",
   "title": "Data Scientist",
   "company": "Massgeneralbrigham",
