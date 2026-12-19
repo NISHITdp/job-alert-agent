@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-19T22:05:21+00:00",
+ "last_run": "2026-12-19T23:00:26+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -816,6 +816,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "greenhouse|personalizedbeautydiscoveryincdbaipsy": {
+   "company": "IPSY",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-19T23:00:40+00:00"
   },
   "greenhouse|practicebetter": {
    "company": "Practice Better",
