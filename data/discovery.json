@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-19T18:05:38+00:00",
+ "last_run": "2026-12-19T19:05:19+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -102,6 +102,12 @@
    "source": "Google Alerts",
    "status": "recruiter",
    "tried_on": "2026-12-12T23:26:11+00:00"
+  },
+  "ashby|color-health": {
+   "company": "Color Health",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-19T19:05:21+00:00"
   },
   "ashby|composio": {
    "company": "Composio",
@@ -372,6 +378,12 @@
    "source": "Google Alerts",
    "status": "gone",
    "tried_on": "2026-12-16T13:25:23+00:00"
+  },
+  "ashby|parambil": {
+   "company": "Parambil",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-19T19:05:21+00:00"
   },
   "ashby|parasail": {
    "company": "Parasail",
@@ -2394,6 +2406,12 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-17T01:00:35+00:00"
+  },
+  "workday|recar.wd108.myworkdayjobs.com|recar|slatecareers": {
+   "company": "Recar",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-19T19:05:21+00:00"
   },
   "workday|redhat.wd5.myworkdayjobs.com|redhat|jobs": {
    "company": "",
