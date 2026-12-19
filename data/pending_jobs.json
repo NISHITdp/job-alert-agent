@@ -15,5 +15,22 @@
   "found_at": "2026-12-19T06:05:30+00:00",
   "role_group": "Forward Deployed",
   "level": "Mid"
+ },
+ {
+  "key": "ab:narrative:0a86818c-66ec-495e-93fd-7ff61afcee2d",
+  "company": "Narrative",
+  "title": "Research Engineer, AI",
+  "location": "New York City",
+  "url": "https://jobs.ashbyhq.com/narrative/0a86818c-66ec-495e-93fd-7ff61afcee2d",
+  "posted_at": "2026-12-19T06:34:22+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Startup / small",
+  "company_jobs": 3,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-19T06:35:20+00:00",
+  "role_group": "AI / ML",
+  "level": "Not stated"
  }
 ]
