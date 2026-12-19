@@ -556,5 +556,39 @@
   "found_at": "2026-12-19T07:05:21+00:00",
   "role_group": "Data Engineering",
   "level": "Senior"
+ },
+ {
+  "key": "ab:ifsnexusblack:72407876-319f-4a03-9632-58af444a9821",
+  "company": "IFS Nexus Black",
+  "title": "AI Engineer",
+  "location": "United States (Remote)",
+  "url": "https://jobs.ashbyhq.com/ifsnexusblack/72407876-319f-4a03-9632-58af444a9821",
+  "posted_at": "2026-12-18T21:57:14+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Startup / small",
+  "company_jobs": 3,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-19T07:15:34+00:00",
+  "role_group": "AI / ML",
+  "level": "Not stated"
+ },
+ {
+  "key": "ab:ifsnexusblack:af403d92-fc21-42d9-bc1f-783b479b46e9",
+  "company": "IFS Nexus Black",
+  "title": "AI Product Specialist (US)",
+  "location": "United States (Remote)",
+  "url": "https://jobs.ashbyhq.com/ifsnexusblack/af403d92-fc21-42d9-bc1f-783b479b46e9",
+  "posted_at": "2026-12-18T21:16:23+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Startup / small",
+  "company_jobs": 3,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-19T07:15:34+00:00",
+  "role_group": "AI / ML",
+  "level": "Not stated"
  }
 ]
