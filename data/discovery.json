@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-19T03:25:15+00:00",
+ "last_run": "2026-12-19T04:20:22+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -955,6 +955,12 @@
    "status": "no US jobs",
    "tried_on": "2026-12-16T08:30:24+00:00"
   },
+  "lever|arcteryx.com": {
+   "company": "ARC'TERYX",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-19T04:20:25+00:00"
+  },
   "lever|ataccama": {
    "company": "Ataccama",
    "source": "Google Alerts",
@@ -1459,6 +1465,12 @@
    "status": "added",
    "tried_on": "2026-12-17T21:05:33+00:00"
   },
+  "workable|fundingsocieties": {
+   "company": "Funding Societies | Modalku Group",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-19T04:20:25+00:00"
+  },
   "workable|hilobyaktiia": {
    "company": "Hilo By Aktiia",
    "source": "Google Alerts",
@@ -1632,6 +1644,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "workable|uni-systems": {
+   "company": "Uni Systems",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-19T04:20:25+00:00"
   },
   "workable|v4c": {
    "company": "V4C.ai",
