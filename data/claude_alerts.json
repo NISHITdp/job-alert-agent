@@ -1,7 +1,7 @@
 {
- "last_alert_email": "2026-12-20T05:31:48+00:00",
- "last_run": "2026-12-20T05:42:43+00:00",
- "last_tavily": "2026-12-20T01:57:48+00:00",
+ "last_alert_email": "2026-12-20T05:56:11+00:00",
+ "last_run": "2026-12-20T05:57:46+00:00",
+ "last_tavily": "2026-12-20T05:57:48+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -41,6 +41,7 @@
   "job:apex|data engineer customer data platform": "2026-12-15",
   "job:applied materials|marketing analyst new college grad master s": "2026-12-16",
   "job:applied materials|software engineer new college grad bs ms degree": "2026-12-12",
+  "job:argonne|scientific data services engineer ai hpc": "2026-12-20",
   "job:aritzia|digital senior data engineer data engineer": "2026-12-16",
   "job:aritzia|senior data engineer data engineer performance marketing": "2026-12-14",
   "job:ascensus|associate software engineer": "2026-12-12",
@@ -497,5 +498,5 @@
   "post:7539951407966330880": "2026-12-19",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 6
+ "tavily_next": 9
 }
