@@ -1,6 +1,17 @@
 [
  {
   "kind": "job",
+  "source": "Jobright Software Engineer",
+  "title": "Engineering Development Program (EDP) - Software Engineering",
+  "company": "Travelers",
+  "location": "Hartford, CT, United States",
+  "url": "https://jobright.ai/jobs/info/6a96788e26613756de6d836b?utm_campaign=Software%20Engineering&utm_source=1103",
+  "posted_at": "2026-12-20T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
   "source": "Tavily search",
   "title": "Scientific Data Services Engineer – AI & HPC",
   "company": "Argonne",
