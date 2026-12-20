@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-20T22:35:23+00:00",
+ "last_run": "2026-12-20T23:30:26+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -2148,6 +2148,12 @@
    "source": "Google Alerts",
    "status": "blocked",
    "tried_on": "2026-12-13T02:15:21+00:00"
+  },
+  "workday|cnx.wd1.myworkdayjobs.com|cnx|external_global": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-20T23:30:36+00:00"
   },
   "workday|coke.wd1.myworkdayjobs.com|coke|coca-cola-careers": {
    "company": "",
