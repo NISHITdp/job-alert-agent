@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-20T03:45:23+00:00",
+ "last_run": "2026-12-20T04:40:39+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -798,6 +798,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-16T19:10:38+00:00"
+  },
+  "greenhouse|nomnom": {
+   "company": "Nom Nom",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-20T04:40:41+00:00"
   },
   "greenhouse|omiocorp": {
    "company": "Omio",
