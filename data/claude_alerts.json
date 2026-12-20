@@ -1,6 +1,6 @@
 {
- "last_alert_email": "2026-12-20T21:15:21+00:00",
- "last_run": "2026-12-20T23:22:53+00:00",
+ "last_alert_email": "2026-12-20T23:36:25+00:00",
+ "last_run": "2026-12-20T23:37:45+00:00",
  "last_tavily": "2026-12-20T22:08:05+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -9,6 +9,7 @@
   "job:acosta|client data analyst i": "2026-12-17",
   "job:actfore|junior data scientist": "2026-12-15",
   "job:activate consulting|2027 business analyst": "2026-12-17",
+  "job:actively ai|applied research engineer new grad": "2026-12-20",
   "job:adobe|2027 university graduate research scientist engineer": "2026-12-15",
   "job:adobe|research scientist new grad": "2026-12-17",
   "job:adobe|software development engineer 2027 university graduate": "2026-12-14",
@@ -105,6 +106,7 @@
   "job:city of new york|it application development research assistant bureau of it application and platform engineering": "2026-12-20",
   "job:city of new york|software engineer": "2026-12-20",
   "job:city of new york|sustainability data analyst": "2026-12-18",
+  "job:cnx|snowflake data engineer": "2026-12-20",
   "job:cnx|software engineer ai engineering": "2026-12-17",
   "job:coalition for responsible community development|data and reporting analyst": "2026-12-12",
   "job:cognizant|full stack software developer": "2026-12-12",
