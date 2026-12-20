@@ -1,6 +1,6 @@
 {
- "last_alert_email": "2026-12-20T05:56:11+00:00",
- "last_run": "2026-12-20T06:27:49+00:00",
+ "last_alert_email": "2026-12-20T06:41:40+00:00",
+ "last_run": "2026-12-20T06:42:53+00:00",
  "last_tavily": "2026-12-20T05:57:48+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -423,6 +423,7 @@
   "job:two circles|business intelligence analyst": "2026-12-15",
   "job:tyson foods|data engineer 1": "2026-12-17",
   "job:tysonfoods|data engineer ii": "2026-12-19",
+  "job:uab|job description data scientist assistant": "2026-12-20",
   "job:ucsf health|research data analyst": "2026-12-17",
   "job:uicgs bowhead family of companies|junior power bi and power platform analyst": "2026-12-12",
   "job:ukpea vik i upiat corporation|data analyst junior": "2026-12-15",
