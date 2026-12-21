@@ -177,5 +177,22 @@
   "found_at": "2026-12-21T08:40:27+00:00",
   "role_group": "Software Engineering",
   "level": "Not stated"
+ },
+ {
+  "key": "ab:normalcomputing:c1974eda-ca4c-4b59-b04d-dd493385cce7",
+  "company": "Normal Computing Corporation",
+  "title": "Solutions Engineer, AI Infrastructure",
+  "location": "Mountain View, CA (Remote)",
+  "url": "https://jobs.ashbyhq.com/NormalComputing/c1974eda-ca4c-4b59-b04d-dd493385cce7",
+  "posted_at": "2026-12-21T09:08:16+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Startup / small",
+  "company_jobs": 32,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-21T09:10:46+00:00",
+  "role_group": "AI / ML",
+  "level": "Not stated"
  }
 ]
