@@ -11,6 +11,17 @@
   "snippet": "Search for Jobs Introduce Yourself. Back to Job Posting. Frontier AI Engineer. current step 1 of 7. step 2 of 7. step 3 of 7. step 4 of 7. step 5 of 7."
  },
  {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Artificial Intelligence and Machine Learning Engineer",
+  "company": "Bah",
+  "location": "Camp Lejeune NC",
+  "url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Camp-Lejeune-NC/Artificial-Intelligence-and-Machine-Learning-Engineer_R0250591/apply/autofillWithResume?source=CWS-17380",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "Artificial Intelligence and Machine Learning Engineer The Opportunity: Are you excited at the prospect of unlocking the secrets held by a data set?"
+ },
+ {
   "kind": "post",
   "source": "Tavily search",
   "title": "Yash Nikam - Data Analyst - LinkedIn",
