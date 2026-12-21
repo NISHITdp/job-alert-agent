@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-21T14:36:30+00:00",
- "last_run": "2026-12-21T16:35:27+00:00",
+ "last_run": "2026-12-21T16:39:01+00:00",
  "last_tavily": "2026-12-21T14:04:16+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -370,6 +370,7 @@
   "job:rtx|receiver exciter processing architecture software engineer i onsite": "2026-12-12",
   "job:rtx|software engineer 1": "2026-12-16",
   "job:rtx|software engineer i": "2026-12-12",
+  "job:rtx|software engineer new grad": "2026-12-21",
   "job:rubrik|software engineer data protection": "2026-12-16",
   "job:s p global|data acquisition analyst": "2026-12-18",
   "job:saab inc|associate software engineer": "2026-12-12",
@@ -390,6 +391,7 @@
   "job:skadden|ai engineer knowledge systems": "2026-12-21",
   "job:skyryse|junior software engineer": "2026-12-12",
   "job:smithfield foods|career foundation program data analytics may spring 2027 graduates": "2026-12-17",
+  "job:smx|data analyst": "2026-12-21",
   "job:smx|junior software engineer": "2026-12-15",
   "job:sony electronics|associate data analyst": "2026-12-14",
   "job:sonyglobal|computer graphics next generation ai ml animation r d": "2026-12-18",
