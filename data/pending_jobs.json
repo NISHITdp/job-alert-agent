@@ -246,5 +246,23 @@
   "found_at": "2026-12-21T09:40:34+00:00",
   "role_group": "Software Engineering",
   "level": "Senior"
+ },
+ {
+  "key": "goog:120093372961432262",
+  "company": "Google",
+  "title": "Software Engineer, Control Plane",
+  "location": "Sunnyvale, CA, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/120093372961432262",
+  "posted_at": "2026-12-21T10:13:23+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 121,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-21T10:15:41+00:00",
+  "role_group": "Software Engineering",
+  "level": "Not stated"
  }
 ]
