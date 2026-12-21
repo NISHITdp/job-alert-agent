@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-21T15:35:23+00:00",
+ "last_run": "2026-12-21T16:30:45+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -2352,6 +2352,12 @@
    "source": "Google Alerts",
    "status": "blocked",
    "tried_on": "2026-12-18T09:50:24+00:00"
+  },
+  "workday|globalfoundries.wd1.myworkdayjobs.com|globalfoundries|external": {
+   "company": "GlobalFoundries",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-21T16:32:49+00:00"
   },
   "workday|globalhr.wd5.myworkdayjobs.com|globalhr|rec_rtx_ext_gateway": {
    "company": "RTX",
