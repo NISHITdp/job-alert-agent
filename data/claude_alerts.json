@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-21T19:32:54+00:00",
- "last_run": "2026-12-21T20:27:55+00:00",
+ "last_run": "2026-12-21T20:42:57+00:00",
  "last_tavily": "2026-12-21T18:13:20+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -149,6 +149,7 @@
   "job:duly health and care|data engineer 1": "2026-12-12",
   "job:duly health and care|data scientist i": "2026-12-12",
   "job:duly health and care|power bi analyst i": "2026-12-12",
+  "job:early warning|software engineer java paze": "2026-12-21",
   "job:eaton|software engineer i fort wayne in": "2026-12-17",
   "job:edgewater federal solutions inc|application developer i": "2026-12-12",
   "job:embrava|technical business analyst": "2026-12-21",
@@ -291,6 +292,7 @@
   "job:midwest express clinic|healthcare data analyst chicago": "2026-12-12",
   "job:military spouse jobs|software engineer i fort wayne in": "2026-12-17",
   "job:mission technologies a division of hii|junior full stack software engineer 31266": "2026-12-16",
+  "job:mission technologies a division of hii|software engineer associate 31585": "2026-12-21",
   "job:mobility global|associate data analyst": "2026-12-18",
   "job:motorola solutions|software engineer java python": "2026-12-16",
   "job:motorola solutions|web interface software engineer": "2026-12-12",
