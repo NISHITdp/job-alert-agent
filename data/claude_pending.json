@@ -1,6 +1,17 @@
 [
  {
   "kind": "job",
+  "source": "Jobright Software Engineer",
+  "title": "Backend Developer, Palantir",
+  "company": "Deloitte",
+  "location": "Rosslyn, VA, United States",
+  "url": "https://jobright.ai/jobs/info/6ab680f44873fd3fd852d7b6?utm_campaign=Software%20Engineering&utm_source=1103",
+  "posted_at": "2026-12-21T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
   "source": "Google Alerts",
   "title": "Frontier AI Engineer",
   "company": "Postman",
