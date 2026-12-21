@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-21T19:35:21+00:00",
+ "last_run": "2026-12-21T20:30:28+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -990,6 +990,18 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-12T23:26:13+00:00"
+  },
+  "greenhouse|tastylive": {
+   "company": "tastylive",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-21T20:30:34+00:00"
+  },
+  "greenhouse|tastytrade": {
+   "company": "tastytrade",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-21T20:30:34+00:00"
   },
   "greenhouse|topsort": {
    "company": "Topsort",
@@ -2694,6 +2706,12 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-17T01:00:35+00:00"
+  },
+  "workday|rbc.wd3.myworkdayjobs.com|rbc|externalprivatepostingstudents": {
+   "company": "Royal Bank of Canada",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-21T20:30:34+00:00"
   },
   "workday|recar.wd108.myworkdayjobs.com|recar|slatecareers": {
    "company": "Recar",
