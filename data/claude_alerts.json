@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2026-12-21T17:53:49+00:00",
- "last_run": "2026-12-21T17:57:55+00:00",
- "last_tavily": "2026-12-21T14:04:16+00:00",
+ "last_run": "2026-12-21T18:13:14+00:00",
+ "last_tavily": "2026-12-21T18:13:20+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -199,6 +199,7 @@
   "job:hbk hottinger br el kj r|redhawk software engineer": "2026-12-12",
   "job:hewlett packard enterprise|storage systems software engineer": "2026-12-16",
   "job:horace mann|software engineer i": "2026-12-16",
+  "job:hrone|associate business analyst": "2026-12-21",
   "job:hub international|business intelligence associate": "2026-12-17",
   "job:ibm|entry level back end developer 2026": "2026-12-20",
   "job:ibm|entry level software developer tucson az": "2026-12-17",
@@ -319,6 +320,7 @@
   "job:northrop grumman|software engineer security verification": "2026-12-16",
   "job:northwell health|data analyst": "2026-12-12",
   "job:northwood|software engineer early career": "2026-12-12",
+  "job:nshe|peoplesoft business systems analyst": "2026-12-21",
   "job:nyc department of health and mental hygiene|data analyst": "2026-12-12",
   "job:nyc department of health and mental hygiene|it application development research assistant bureau of it application and platform engineering": "2026-12-17",
   "job:nyc department of health and mental hygiene|software engineer": "2026-12-19",
@@ -406,6 +408,7 @@
   "job:state of georgia|data engineer 1": "2026-12-21",
   "job:state of ohio|healthcare data analyst pn 20099219": "2026-12-14",
   "job:statestreet|ai product business analyst ai enablement avp": "2026-12-14",
+  "job:statestreet|alpha product business analyst avp": "2026-12-21",
   "job:steampunk|senior data engineer databricks in mclean virginia steampunk": "2026-12-16",
   "job:sterling bridge|associate business analyst": "2026-12-21",
   "job:strive health services llc|data analyst": "2026-12-18",
@@ -545,5 +548,5 @@
   "post:7540602466535538688": "2026-12-21",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 9
+ "tavily_next": 0
 }
