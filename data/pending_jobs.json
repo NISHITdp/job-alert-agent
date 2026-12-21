@@ -141,5 +141,41 @@
   "found_at": "2026-12-21T08:10:21+00:00",
   "role_group": "AI / ML",
   "level": "Senior"
+ },
+ {
+  "key": "goog:93546764220408518",
+  "company": "Google",
+  "title": "Software Engineer III, AI/ML, Google Cloud Compute Infrastructure",
+  "location": "Kirkland, WA, USA / Sunnyvale, CA, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/93546764220408518",
+  "posted_at": "2026-12-21T08:37:11+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 117,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-21T08:40:27+00:00",
+  "role_group": "AI / ML",
+  "level": "Senior"
+ },
+ {
+  "key": "goog:119701946821944006",
+  "company": "Google",
+  "title": "Software Engineer, Semantic Understanding, Search Ads Personalization",
+  "location": "Mountain View, CA, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/119701946821944006",
+  "posted_at": "2026-12-21T08:37:10+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 117,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-21T08:40:27+00:00",
+  "role_group": "Software Engineering",
+  "level": "Not stated"
  }
 ]
