@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-22T05:23:17+00:00",
- "last_run": "2026-12-22T06:33:03+00:00",
+ "last_run": "2026-12-22T06:47:45+00:00",
  "last_tavily": "2026-12-22T06:18:27+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -491,6 +491,7 @@
   "job:ukpea vik i upiat corporation|data analyst junior": "2026-12-15",
   "job:unc health|hcs analytics interoperability developer": "2026-12-16",
   "job:university of chicago|software engineer": "2026-12-12",
+  "job:university of utah|business intelligence analysts": "2026-12-22",
   "job:upenn|practice based research network data analyst": "2026-12-19",
   "job:upenn|senior data analyst": "2026-12-16",
   "job:ust|junior full stack developer": "2026-12-12",
