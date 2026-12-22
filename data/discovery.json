@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-22T18:55:16+00:00",
+ "last_run": "2026-12-22T19:50:21+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -1098,6 +1098,12 @@
    "source": "Google Alerts",
    "status": "no US jobs",
    "tried_on": "2026-12-16T19:10:38+00:00"
+  },
+  "greenhouse|xebiacee": {
+   "company": "Poland and Central-Eastern Europe",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-22T19:50:30+00:00"
   },
   "greenhouse|xpengmotors": {
    "company": "XPENG",
@@ -2742,6 +2748,12 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:17+00:00"
+  },
+  "workday|marvell.wd1.myworkdayjobs.com|marvell|marvellcareers": {
+   "company": "Marvell",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-22T19:50:30+00:00"
   },
   "workday|marvell.wd1.myworkdayjobs.com|marvell|marvellcareers2": {
    "company": "Marvell",
