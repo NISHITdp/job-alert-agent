@@ -1,6 +1,6 @@
 {
- "last_alert_email": "2026-12-22T18:51:23+00:00",
- "last_run": "2026-12-22T19:22:58+00:00",
+ "last_alert_email": "2026-12-22T19:30:18+00:00",
+ "last_run": "2026-12-22T19:38:02+00:00",
  "last_tavily": "2026-12-22T18:38:13+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -180,6 +180,7 @@
   "job:expedition technology|software engineer cloud development r116": "2026-12-17",
   "job:exponent|software engineer": "2026-12-18",
   "job:fedex|e58i0 marketing analyst senior": "2026-12-16",
+  "job:fidelity investments|april 2027 leap software engineer": "2026-12-22",
   "job:firstenergy|associate advanced senior business analyst vegetation management akron firstenergy headquarters": "2026-12-16",
   "job:fluor corporation|project business analyst i": "2026-12-18",
   "job:foreflight|software engineer i platform experience": "2026-12-21",
