@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-22T15:33:17+00:00",
- "last_run": "2026-12-22T15:38:06+00:00",
+ "last_run": "2026-12-22T15:53:09+00:00",
  "last_tavily": "2026-12-22T14:38:12+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -436,6 +436,7 @@
   "job:sonyglobal|senior technical business analyst": "2026-12-21",
   "job:sonyglobal|sr software engineer ai native": "2026-12-22",
   "job:space dynamics laboratory|software engineer": "2026-12-12",
+  "job:spatial front inc|associate software developer soon to be or recent graduates": "2026-12-22",
   "job:spgi|software engineer ii": "2026-12-17",
   "job:stanford university|research data analyst 1": "2026-12-14",
   "job:stanford university|software developer associate": "2026-12-14",
