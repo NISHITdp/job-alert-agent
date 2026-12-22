@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Sr. Software Engineer, AI Native",
+  "company": "Sonyglobal",
+  "location": "Remote Texas",
+  "url": "https://sonyglobal.wd1.myworkdayjobs.com/pt-BR/SonyGlobalCareers/job/Remote---Texas/Sr-Software-Engineer--AI-Native_JR-119291/apply/autofillWithResume",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "... AI-Native Senior Software Engineer to support the development of the applications that power the Sony Engagement Platform. In this role, you will design and"
+ },
+ {
+  "kind": "post",
+  "source": "Tavily search",
+  "title": "Ganesh R's Post - LinkedIn",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/rganesh0203_nttdata-hiring-dataengineer-activity-7540969908168314880-4gDo",
+  "author": "Rganesh0203",
+  "posted_at": "2026-12-22T02:42:10+00:00",
+  "snippet": "NTT DATA IS HIRING – Data Engineer Advisor | Microsoft Fabric Platform",
+  "location": ""
+ }
+]
