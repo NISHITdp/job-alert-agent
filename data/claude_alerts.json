@@ -1,7 +1,7 @@
 {
- "last_alert_email": "2026-12-22T22:20:13+00:00",
- "last_run": "2026-12-22T22:28:08+00:00",
- "last_tavily": "2026-12-22T18:38:13+00:00",
+ "last_alert_email": "2026-12-22T22:39:35+00:00",
+ "last_run": "2026-12-22T22:42:55+00:00",
+ "last_tavily": "2026-12-22T22:42:57+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -129,6 +129,7 @@
   "job:coke|senior software engineer supply chain": "2026-12-16",
   "job:colas usa|business intelligence developer i": "2026-12-16",
   "job:coldstream|data analyst": "2026-12-18",
+  "job:columbia university irving medical center|data analyst": "2026-12-22",
   "job:conagrabrands|associate automation ai engineer": "2026-12-15",
   "job:coorstek|data engineer 1": "2026-12-17",
   "job:corebridge financial|business analyst assistant supporting asia market": "2026-12-15",
@@ -357,6 +358,7 @@
   "job:northwell health|data analyst": "2026-12-12",
   "job:northwood|software engineer early career": "2026-12-12",
   "job:nshe|peoplesoft business systems analyst": "2026-12-21",
+  "job:nyc department of finance|data analyst": "2026-12-22",
   "job:nyc department of health and mental hygiene|data analyst": "2026-12-12",
   "job:nyc department of health and mental hygiene|it application development research assistant bureau of it application and platform engineering": "2026-12-17",
   "job:nyc department of health and mental hygiene|software engineer": "2026-12-19",
@@ -479,6 +481,7 @@
   "job:tata consultancy services|forward deployed engineer": "2026-12-17",
   "job:tech x|software developer": "2026-12-12",
   "job:tepa companies|application developer": "2026-12-16",
+  "job:teradyne|software engineer": "2026-12-22",
   "job:the cadmus group|senior data engineer": "2026-12-12",
   "job:the city university of new york|business data and reporting analyst": "2026-12-12",
   "job:the d e shaw group|software developer": "2026-12-12",
@@ -623,8 +626,9 @@
   "post:7540998316160024577": "2026-12-22",
   "post:7541088451656507392": "2026-12-22",
   "post:7541129192747388928": "2026-12-22",
+  "post:7541183954033369088": "2026-12-22",
   "post:7541190030829146112": "2026-12-22",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 6
+ "tavily_next": 9
 }
