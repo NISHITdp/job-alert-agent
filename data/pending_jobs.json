@@ -103,5 +103,23 @@
   "found_at": "2026-12-22T08:40:20+00:00",
   "role_group": "Data Science",
   "level": "Senior"
+ },
+ {
+  "key": "goog:112470046529200838",
+  "company": "Google",
+  "title": "Software Engineer, Full Stack, Flow",
+  "location": "Mountain View, CA, USA / New York, NY, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/112470046529200838",
+  "posted_at": "2026-12-22T09:08:07+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 120,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-22T09:10:33+00:00",
+  "role_group": "Software Engineering",
+  "level": "Not stated"
  }
 ]
