@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-22T19:30:18+00:00",
- "last_run": "2026-12-22T20:23:06+00:00",
+ "last_run": "2026-12-22T20:38:02+00:00",
  "last_tavily": "2026-12-22T18:38:13+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -57,6 +57,7 @@
   "job:b4corp|812358 software engineer 280 000 00": "2026-12-15",
   "job:b4corp|812360 software engineer 315 000 00": "2026-12-18",
   "job:b4corp|812365 data scientist 280 000 00": "2026-12-19",
+  "job:backstage|junior software engineer": "2026-12-22",
   "job:bae systems inc|software engineer i": "2026-12-17",
   "job:bae systems|2027 entry level software engineer": "2026-12-12",
   "job:bae systems|application developers": "2026-12-16",
@@ -516,8 +517,10 @@
   "job:uicgs bowhead family of companies|junior power bi and power platform analyst": "2026-12-12",
   "job:ukpea vik i upiat corporation|data analyst junior": "2026-12-15",
   "job:unc health|hcs analytics interoperability developer": "2026-12-16",
+  "job:univera healthcare|software engineer": "2026-12-22",
   "job:university of chicago|software engineer": "2026-12-12",
   "job:university of utah|business intelligence analysts": "2026-12-22",
+  "job:university of wisconsin madison school of pharmacy|software engineer developer ii": "2026-12-22",
   "job:upenn|practice based research network data analyst": "2026-12-19",
   "job:upenn|senior data analyst": "2026-12-16",
   "job:ust|junior full stack developer": "2026-12-12",
