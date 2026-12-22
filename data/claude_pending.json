@@ -1,6 +1,17 @@
 [
  {
   "kind": "job",
+  "source": "Jobright Software Engineer",
+  "title": "Software Engineer",
+  "company": "Booz Allen Hamilton",
+  "location": "Rome, NY, United States",
+  "url": "https://jobright.ai/jobs/info/6b2a443c0ca95bbbff87a5b3?utm_campaign=Software%20Engineering&utm_source=1103",
+  "posted_at": "2026-12-22T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
   "source": "Tavily search",
   "title": "Sr. Software Engineer, AI Native",
   "company": "Sonyglobal",
