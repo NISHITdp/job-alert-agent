@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2026-12-22T01:16:19+00:00",
- "last_run": "2026-12-22T02:02:59+00:00",
- "last_tavily": "2026-12-21T22:13:01+00:00",
+ "last_run": "2026-12-22T02:17:50+00:00",
+ "last_tavily": "2026-12-22T02:17:53+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -350,6 +350,7 @@
   "job:optum|patient access center data analyst i kelsey seybold clinic remote": "2026-12-14",
   "job:optum|software engineer": "2026-12-16",
   "job:pacific gas and electric company|business analyst associate": "2026-12-17",
+  "job:palig|enrollment data services analyst": "2026-12-22",
   "job:pam transport|associate business analyst": "2026-12-15",
   "job:parsons corporation|software developer": "2026-12-14",
   "job:parsons|data scientist": "2026-12-17",
@@ -388,6 +389,7 @@
   "job:roblox|software engineer early career": "2026-12-15",
   "job:roche|machine learning scientist frontier research ai for drug discovery": "2026-12-18",
   "job:rocket companies|software engineer 1": "2026-12-14",
+  "job:rockwellautomation|sourcing analyst advanced analytics ai": "2026-12-22",
   "job:rtx|receiver exciter processing architecture software engineer i onsite": "2026-12-12",
   "job:rtx|software engineer 1": "2026-12-16",
   "job:rtx|software engineer i": "2026-12-12",
@@ -408,6 +410,7 @@
   "job:sensata|senior business systems analyst supply chain order processing": "2026-12-17",
   "job:shipt|senior data scientist ii": "2026-12-16",
   "job:short s travel management|software engineer i": "2026-12-16",
+  "job:sidley|data analyst international trade customs practice": "2026-12-22",
   "job:siemens eda siemens digital industries software|software engineer computational geometry": "2026-12-14",
   "job:siemens|software engineer computational geometry": "2026-12-14",
   "job:sigma defense systems llc|1776 software engineer": "2026-12-15",
@@ -576,5 +579,5 @@
   "post:7540831878984142848": "2026-12-21",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 3
+ "tavily_next": 6
 }
