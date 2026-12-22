@@ -1,7 +1,7 @@
 {
- "last_alert_email": "2026-12-22T13:19:59+00:00",
- "last_run": "2026-12-22T14:22:59+00:00",
- "last_tavily": "2026-12-22T10:28:12+00:00",
+ "last_alert_email": "2026-12-22T14:37:55+00:00",
+ "last_run": "2026-12-22T14:38:07+00:00",
+ "last_tavily": "2026-12-22T14:38:12+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -37,6 +37,7 @@
   "job:american honda motor company inc|business systems analyst": "2026-12-17",
   "job:american student assistance|junior software engineer": "2026-12-18",
   "job:ameriprise financial services llc|business systems analyst i": "2026-12-12",
+  "job:amgen|associate data scientist": "2026-12-22",
   "job:anduril industries|mission software engineer undersea reconnaissance strike": "2026-12-12",
   "job:ann taylor|customer data insights analyst": "2026-12-16",
   "job:ann taylor|digital analytics reporting analyst": "2026-12-17",
@@ -64,6 +65,7 @@
   "job:bah|ai ml engineer": "2026-12-12",
   "job:bah|applied ai engineer": "2026-12-20",
   "job:bah|artificial intelligence and machine learning engineer": "2026-12-21",
+  "job:bah|computer vision ai engineer": "2026-12-22",
   "job:bah|data engineer": "2026-12-18",
   "job:bah|data scientist": "2026-12-14",
   "job:bah|real time software engineer": "2026-12-16",
@@ -145,6 +147,7 @@
   "job:dell technologies|applied data scientist user insights": "2026-12-18",
   "job:deloitte|backend developer palantir": "2026-12-21",
   "job:deloitte|consultant ii backend software engineering tax transformation": "2026-12-17",
+  "job:department of finance|data analyst": "2026-12-22",
   "job:dev10|entry level software developer": "2026-12-16",
   "job:dhl supply chain|business data analyst i": "2026-12-12",
   "job:dhl supply chain|business data analyst ii": "2026-12-16",
@@ -153,6 +156,7 @@
   "job:duly health and care|data engineer 1": "2026-12-12",
   "job:duly health and care|data scientist i": "2026-12-12",
   "job:duly health and care|power bi analyst i": "2026-12-12",
+  "job:e80 group|cs software engineer": "2026-12-22",
   "job:early warning|software engineer java paze": "2026-12-21",
   "job:eaton|software engineer i fort wayne in": "2026-12-17",
   "job:edgewater federal solutions inc|application developer i": "2026-12-12",
@@ -503,6 +507,7 @@
   "job:upenn|senior data analyst": "2026-12-16",
   "job:ust|junior full stack developer": "2026-12-12",
   "job:ust|junior software developer": "2026-12-16",
+  "job:utaustin|research engineering scientist associate i": "2026-12-22",
   "job:utilisave llc|forensic regulatory data analyst": "2026-12-19",
   "job:vagaro|software engineer": "2026-12-16",
   "job:vanguard|ai engineer": "2026-12-19",
@@ -526,6 +531,7 @@
   "job:windward risk managers|business analyst i ii iii": "2026-12-20",
   "job:wk|senior product software engineer ai enabled products and": "2026-12-21",
   "job:wolverine trading|entry level c software engineer": "2026-12-13",
+  "job:wolverine trading|new grad c software engineer": "2026-12-22",
   "job:women empowered for succes wes|business data and reporting analyst": "2026-12-16",
   "job:workday|senior software development engineer c1 ai": "2026-12-18",
   "job:workday|senior software engineer context and semantics": "2026-12-20",
@@ -592,7 +598,8 @@
   "post:7540795956338827264": "2026-12-21",
   "post:7540831878984142848": "2026-12-21",
   "post:7540969908168314880": "2026-12-22",
+  "post:7541088451656507392": "2026-12-22",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 0
+ "tavily_next": 3
 }
