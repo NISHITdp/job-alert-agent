@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-22T04:20:29+00:00",
+ "last_run": "2026-12-22T05:20:21+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -228,6 +228,12 @@
    "source": "Google Alerts",
    "status": "gone",
    "tried_on": "2026-12-19T00:30:33+00:00"
+  },
+  "ashby|hipropel": {
+   "company": "Propel",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-22T05:20:47+00:00"
   },
   "ashby|hyphenate": {
    "company": "Hyphenate",
