@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-22T01:16:19+00:00",
- "last_run": "2026-12-22T02:33:02+00:00",
+ "last_run": "2026-12-22T02:47:59+00:00",
  "last_tavily": "2026-12-22T02:17:53+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -48,6 +48,7 @@
   "job:aritzia|senior data engineer data engineer performance marketing": "2026-12-14",
   "job:ascensus|associate software engineer": "2026-12-12",
   "job:assetmark|junior calculations software engineer": "2026-12-19",
+  "job:auria space|software developer": "2026-12-22",
   "job:austin brockenbrough associates llc|software engineer": "2026-12-17",
   "job:b4corp|812355 software engineer 300 000 00": "2026-12-12",
   "job:b4corp|812358 software engineer 280 000 00": "2026-12-15",
@@ -302,6 +303,7 @@
   "job:midwest express clinic|healthcare data analyst chicago": "2026-12-12",
   "job:military spouse jobs|software engineer i fort wayne in": "2026-12-17",
   "job:mission technologies a division of hii|junior full stack software engineer 31266": "2026-12-16",
+  "job:mission technologies a division of hii|software engineer 30476": "2026-12-22",
   "job:mission technologies a division of hii|software engineer associate 31585": "2026-12-21",
   "job:mobility global|associate data analyst": "2026-12-18",
   "job:motorola solutions|software engineer java python": "2026-12-16",
@@ -473,6 +475,7 @@
   "job:torentify|software engineer python": "2026-12-21",
   "job:travelers|engineering development program software engineering": "2026-12-20",
   "job:treehouse foods|application developer business applications process automation": "2026-12-13",
+  "job:trimble inc|software engineer": "2026-12-22",
   "job:trinity health|data analyst": "2026-12-15",
   "job:trinzic|entry level software engineer flight software and computer vision": "2026-12-12",
   "job:trinzic|junior software engineer": "2026-12-15",
