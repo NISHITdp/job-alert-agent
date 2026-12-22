@@ -85,5 +85,23 @@
   "found_at": "2026-12-22T08:10:22+00:00",
   "role_group": "AI / ML",
   "level": "Senior"
+ },
+ {
+  "key": "goog:73204287278064326",
+  "company": "Google",
+  "title": "Senior Research Scientist | Professional Intelligence, Antigravity, DeepMind",
+  "location": "Mountain View, CA, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/73204287278064326",
+  "posted_at": "2026-12-22T08:37:12+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 122,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-22T08:40:20+00:00",
+  "role_group": "Data Science",
+  "level": "Senior"
  }
 ]
