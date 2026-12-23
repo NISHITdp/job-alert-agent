@@ -1,6 +1,17 @@
 [
  {
   "kind": "job",
+  "source": "Jobright Software Engineer",
+  "title": "Software Engineer I  (entry level)",
+  "company": "Identity Digital Inc.",
+  "location": "Bellevue, WA, United States",
+  "url": "https://jobright.ai/jobs/info/6b2b83e5c59bb841665f85fe?utm_campaign=Software%20Engineering&utm_source=1103",
+  "posted_at": "2026-12-23T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
   "source": "Tavily search",
   "title": "Data Scientist - Regulatory Affairs, CMC Operations",
   "company": "Msd",
