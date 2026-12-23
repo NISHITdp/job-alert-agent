@@ -1,1 +1,35 @@
-[]
+[
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Data Scientist - Regulatory Affairs, CMC Operations",
+  "company": "Msd",
+  "location": "USA Pennsylvania North Wales Upper Gwynedd",
+  "url": "https://msd.wd5.myworkdayjobs.com/zh-CN/SearchJobs/job/USA---Pennsylvania---North-Wales-Upper-Gwynedd/Data-Scientist---Regulatory-Affairs--CMC-Operations_R432450-1/apply/autofillWithResume",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "... Data Scientist to join our CMC Operations team. This role will be responsible for developing and maintaining innovative data science solutions, including"
+ },
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Data Scientist, Senior",
+  "company": "Bah",
+  "location": "Alexandria VA",
+  "url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Alexandria-VA/Data-Scientist--Senior_R0249122/apply/useMyLastApplication?source=JB-15400",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "Data Scientist, Senior The Opportunity: As a data scientist, you're excited at the prospect of unlocking the secrets held by a data set,"
+ },
+ {
+  "kind": "post",
+  "source": "Google Alerts",
+  "title": "Bachelor's degree in Data Analytics, Statistics, Computer… | Mohamed",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/mohamed-ibrahiem-818380172_we-are-hiring-data-analyst-we-are-looking-activity-7541139609376821248-uVVb",
+  "author": "Mohamed Ibrahiem",
+  "posted_at": "2026-12-22T13:56:30+00:00",
+  "snippet": "Ibrahiem - LinkedIn WE ARE HIRING | Data Analyst We are looking for a detail ... I'm currently open to new opportunities in AI/ML Engineering, Python Development, Data ...",
+  "location": ""
+ }
+]
