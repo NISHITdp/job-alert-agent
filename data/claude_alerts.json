@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-23T19:16:38+00:00",
- "last_run": "2026-12-23T19:23:28+00:00",
+ "last_run": "2026-12-23T19:38:04+00:00",
  "last_tavily": "2026-12-23T18:53:03+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -95,6 +95,7 @@
   "job:boeing|entry level software engineer test verification": "2026-12-16",
   "job:boeing|real time software engineer": "2026-12-23",
   "job:boeing|software engineer": "2026-12-12",
+  "job:boeing|software engineer bixby": "2026-12-23",
   "job:boeing|software engineer machine learning": "2026-12-14",
   "job:booz allen hamilton|data scientist": "2026-12-19",
   "job:booz allen hamilton|data scientist junior": "2026-12-17",
@@ -590,6 +591,7 @@
   "job:volarisgroup|business analyst": "2026-12-17",
   "job:wayne state university|research data analyst institute of gerontology": "2026-12-22",
   "job:wd|software engineer": "2026-12-23",
+  "job:wesco|associate analyst master data digital": "2026-12-23",
   "job:westmont college|associate crm developer and business analyst": "2026-12-17",
   "job:wiley|associate software engineer build release engineer": "2026-12-16",
   "job:willow processing|business analyst": "2026-12-18",
