@@ -87,5 +87,22 @@
   "found_at": "2026-12-23T10:00:26+00:00",
   "role_group": "Software Engineering",
   "level": "Senior"
+ },
+ {
+  "key": "lv:dollskill:ab1e6ec0-7665-4261-98f3-e1d261dc4cd9",
+  "company": "Dolls Kill",
+  "title": "Merchandise & Marketing Data Analyst",
+  "location": "Oakland, CA",
+  "url": "https://jobs.lever.co/dollskill/ab1e6ec0-7665-4261-98f3-e1d261dc4cd9",
+  "posted_at": "2026-12-22T19:46:00+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Startup / small",
+  "company_jobs": 9,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-23T10:10:35+00:00",
+  "role_group": "Analyst / BI",
+  "level": "Not stated"
  }
 ]
