@@ -471,6 +471,164 @@
    ]
   },
   {
+   "date": "2026-12-25",
+   "title": "Fri Dec 25 set",
+   "problems": [
+    {
+     "id": "2026-12-25-sql-1",
+     "lang": "sql",
+     "level": "Easy",
+     "title": "Complaint status counts per product line",
+     "prompt": "The quality team wants one row per product line with its complaints split by status. The `status` column is messy: the same status shows up as `Open`, `open ` (trailing space) or `OPEN`. A NULL status still counts in `total` but in none of the status columns. Complaints with a NULL `product_line` should be grouped under the name `Unknown`.\n\nReturn `product_line`, `total`, `open_count`, `closed_count`, `escalated_count`. Sort by `total` descending, then `product_line`.",
+     "tables": "complaints(complaint_id, product_line, status, created_at)",
+     "setup": "CREATE TABLE complaints (complaint_id INTEGER, product_line TEXT, status TEXT, created_at TEXT);\nINSERT INTO complaints VALUES\n(1,'Interior','Open','2026-12-01'),\n(2,'Interior','closed','2026-12-01'),\n(3,'Exterior','OPEN','2026-12-02'),\n(4,'Interior','open ','2026-12-02'),\n(5,'Stains','Escalated','2026-12-03'),\n(6,'Exterior','Closed','2026-12-03'),\n(7,NULL,'open','2026-12-04'),\n(8,'Exterior','escalated','2026-12-04'),\n(9,'Interior',NULL,'2026-12-05'),\n(10,'Stains','closed','2026-12-05'),\n(11,'Exterior','Open','2026-12-06'),\n(12,'Interior','ESCALATED','2026-12-06'),\n(13,NULL,'Closed','2026-12-07'),\n(14,'Stains','  closed','2026-12-07');",
+     "starter": "-- write your query here\nSELECT\n  ...\nFROM complaints\nGROUP BY ...;",
+     "hint": "Clean the status once with LOWER(TRIM(status)), then count with SUM(CASE WHEN ... THEN 1 ELSE 0 END). COALESCE handles the missing product line.",
+     "solution": "SELECT COALESCE(product_line, 'Unknown') AS product_line,\n       COUNT(*) AS total,\n       SUM(CASE WHEN LOWER(TRIM(status)) = 'open' THEN 1 ELSE 0 END) AS open_count,\n       SUM(CASE WHEN LOWER(TRIM(status)) = 'closed' THEN 1 ELSE 0 END) AS closed_count,\n       SUM(CASE WHEN LOWER(TRIM(status)) = 'escalated' THEN 1 ELSE 0 END) AS escalated_count\nFROM complaints\nGROUP BY COALESCE(product_line, 'Unknown')\nORDER BY total DESC, product_line;",
+     "expected": "product_line | total | open_count | closed_count | escalated_count\nInterior | 5 | 2 | 1 | 1\nExterior | 4 | 2 | 1 | 1\nStains | 3 | 0 | 2 | 1\nUnknown | 2 | 1 | 1 | 0",
+     "explanation": "This is conditional aggregation: one pass over the table, and each CASE turns a row into a 1 or a 0 for one column, so SUM counts the matches. LOWER(TRIM(status)) makes 'open ', 'OPEN' and '  closed' all compare equal to the clean value. Without TRIM, complaint 4 and 14 would fall out of every status column. Complaint 9 has a NULL status: LOWER(TRIM(NULL)) is NULL, NULL = 'open' is not true, so the CASE gives 0 everywhere, but COUNT(*) still counts the row in total. That is why Interior's total (5) is bigger than its three status columns added up (4). COALESCE(product_line, 'Unknown') turns the missing product line into a real group. Grouping by the same expression you select keeps it portable to other databases."
+    },
+    {
+     "id": "2026-12-25-sql-2",
+     "lang": "sql",
+     "level": "Easy",
+     "title": "Average delay per driver (NULL is not zero)",
+     "prompt": "Each row is one delivery. `delay_min` is minutes late (negative means early). Some delivered rows have a NULL `delay_min` because the scanner failed. Use only rows with `status = 'delivered'`.\n\nFor each driver with **at least 3 delivered rows**, return `driver_id`, `delivered` (number of delivered rows), `timed` (delivered rows that have a delay value) and `avg_delay_min` (average of the known delays, rounded to 1 decimal; NULL delays are left out, not treated as 0). Sort by `avg_delay_min` descending, then `driver_id`.",
+     "tables": "deliveries(delivery_id, driver_id, status, delay_min)",
+     "setup": "CREATE TABLE deliveries (delivery_id INTEGER, driver_id TEXT, status TEXT, delay_min REAL);\nINSERT INTO deliveries VALUES\n(1,'D1','delivered',12),\n(2,'D1','delivered',-3),\n(3,'D1','delivered',NULL),\n(4,'D1','cancelled',NULL),\n(5,'D2','delivered',30),\n(6,'D2','delivered',18),\n(7,'D2','cancelled',45),\n(8,'D3','delivered',5),\n(9,'D3','delivered',5),\n(10,'D3','delivered',8),\n(11,'D3','delivered',2),\n(12,'D4','delivered',NULL),\n(13,'D4','delivered',40),\n(14,'D4','delivered',20),\n(15,'D4','delivered',NULL),\n(16,'D5','delivered',0),\n(17,'D5','delivered',-6),\n(18,'D5','delivered',-2);",
+     "starter": "-- write your query here\nSELECT driver_id,\n       ...\nFROM deliveries\nWHERE ...\nGROUP BY driver_id\nHAVING ...;",
+     "hint": "COUNT(*) counts rows, COUNT(delay_min) counts only non-NULL values, and AVG already skips NULLs. Filter rows with WHERE, filter groups with HAVING.",
+     "solution": "SELECT driver_id,\n       COUNT(*) AS delivered,\n       COUNT(delay_min) AS timed,\n       ROUND(AVG(delay_min), 1) AS avg_delay_min\nFROM deliveries\nWHERE status = 'delivered'\nGROUP BY driver_id\nHAVING COUNT(*) >= 3\nORDER BY avg_delay_min DESC, driver_id;",
+     "expected": "driver_id | delivered | timed | avg_delay_min\nD4 | 4 | 2 | 30\nD3 | 4 | 4 | 5\nD1 | 3 | 2 | 4.5\nD5 | 3 | 3 | -2.7",
+     "explanation": "WHERE status = 'delivered' runs before grouping, so D2's cancelled 45 minute row never counts. HAVING COUNT(*) >= 3 runs after grouping and drops D2, which only has 2 delivered rows. COUNT(*) counts every delivered row, COUNT(delay_min) counts only rows with a value, and AVG skips NULLs on its own, so D4's average is (40 + 20) / 2 = 30, not 60 / 4 = 15. If you wrote AVG(COALESCE(delay_min, 0)) you would make missing scans look like on-time deliveries, which flatters exactly the drivers with broken data. Showing `timed` next to `delivered` tells the reader how much each average is based on."
+    },
+    {
+     "id": "2026-12-25-sql-3",
+     "lang": "sql",
+     "level": "Easy",
+     "title": "Weekly new users (weeks start Monday, no double counting)",
+     "prompt": "The sign-ups table was loaded twice for some days, so the same `user_id` can appear more than once with the same date. Count **distinct** new users per week, where a week starts on Monday.\n\nReturn `week_start` (the Monday, as `YYYY-MM-DD`) and `new_users`. Only weeks that have sign-ups. Sort by `week_start`.",
+     "tables": "signups(user_id, signup_date, channel)",
+     "setup": "CREATE TABLE signups (user_id TEXT, signup_date TEXT, channel TEXT);\nINSERT INTO signups VALUES\n('u1','2026-11-30','ads'),\n('u2','2026-12-01','organic'),\n('u2','2026-12-01','organic'),\n('u3','2026-12-06','ads'),\n('u4','2026-12-07','referral'),\n('u5','2026-12-09','ads'),\n('u5','2026-12-09','ads'),\n('u6','2026-12-13','organic'),\n('u7','2026-12-21','ads'),\n('u8','2026-12-23','organic'),\n('u8','2026-12-23','organic'),\n('u9','2026-12-27','referral');",
+     "starter": "-- write your query here\nSELECT date(signup_date, ...) AS week_start,\n       ...\nFROM signups\nGROUP BY ...;",
+     "hint": "In SQLite, date(d, '-6 days', 'weekday 1') gives the Monday on or before d: go back 6 days, then move forward to the next Monday. Then COUNT(DISTINCT user_id).",
+     "solution": "SELECT date(signup_date, '-6 days', 'weekday 1') AS week_start,\n       COUNT(DISTINCT user_id) AS new_users\nFROM signups\nGROUP BY week_start\nORDER BY week_start;",
+     "expected": "week_start | new_users\n2026-11-30 | 3\n2026-12-07 | 3\n2026-12-21 | 3",
+     "explanation": "'weekday 1' moves a date forward to the next Monday, or keeps it if it already is a Monday. Going back 6 days first means every date from Monday to Sunday lands on that week's Monday: Sunday 2026-12-06 minus 6 days is Monday 2026-11-30, which stays put, while Monday 2026-12-07 minus 6 days is a Tuesday that moves forward to 2026-12-07 itself. COUNT(DISTINCT user_id) ignores the rows that were loaded twice, so u2, u5 and u8 count once. The week of 2026-12-14 has no sign-ups, so it simply isn't in the output; showing empty weeks as 0 would need a calendar table, like the next problem. strftime('%W') is another option, but it gives week numbers that restart every January, which is harder to read than a real date."
+    },
+    {
+     "id": "2026-12-25-sql-4",
+     "lang": "sql",
+     "level": "Medium",
+     "title": "Missing and duplicate nightly loads",
+     "prompt": "A nightly job should load each date **exactly once**. `load_runs` has one row per attempt. Only attempts with `status = 'succeeded'` count; failed attempts are fine as long as a later attempt succeeded.\n\nFor every date from `2026-12-01` to `2026-12-10` (inclusive), find the problem dates: `missing` if the date has no succeeded run, `duplicate` if it has more than one succeeded run. Return `load_date`, `problem`, `succeeded_runs`. Leave out dates with exactly one succeeded run. Sort by `load_date`.",
+     "tables": "load_runs(run_id, load_date, status, rows_loaded)",
+     "setup": "CREATE TABLE load_runs (run_id INTEGER, load_date TEXT, status TEXT, rows_loaded INTEGER);\nINSERT INTO load_runs VALUES\n(1,'2026-12-01','succeeded',1200),\n(2,'2026-12-02','succeeded',1180),\n(3,'2026-12-03','failed',0),\n(4,'2026-12-03','succeeded',1250),\n(5,'2026-12-04','succeeded',1190),\n(6,'2026-12-04','succeeded',1190),\n(7,'2026-12-06','failed',0),\n(8,'2026-12-07','succeeded',1300),\n(9,'2026-12-08','succeeded',1310),\n(10,'2026-12-09','failed',0),\n(11,'2026-12-09','failed',0),\n(12,'2026-12-10','succeeded',1275),\n(13,'2026-12-10','succeeded',640),\n(14,'2026-12-11','succeeded',1290);",
+     "starter": "-- write your query here\nWITH RECURSIVE days(d) AS (\n  SELECT '2026-12-01'\n  UNION ALL\n  SELECT ... FROM days WHERE ...\n)\nSELECT ...\n",
+     "hint": "Build every date with a recursive CTE, count succeeded runs per date in a second CTE, then LEFT JOIN the dates to the counts. A date with no row in the counts gets NULL, so COALESCE it to 0.",
+     "solution": "WITH RECURSIVE days(d) AS (\n  SELECT '2026-12-01'\n  UNION ALL\n  SELECT date(d, '+1 day') FROM days WHERE d < '2026-12-10'\n),\nok AS (\n  SELECT load_date, COUNT(*) AS n\n  FROM load_runs\n  WHERE status = 'succeeded'\n  GROUP BY load_date\n)\nSELECT days.d AS load_date,\n       CASE WHEN COALESCE(ok.n, 0) = 0 THEN 'missing' ELSE 'duplicate' END AS problem,\n       COALESCE(ok.n, 0) AS succeeded_runs\nFROM days\nLEFT JOIN ok ON ok.load_date = days.d\nWHERE COALESCE(ok.n, 0) <> 1\nORDER BY load_date;",
+     "expected": "load_date | problem | succeeded_runs\n2026-12-04 | duplicate | 2\n2026-12-05 | missing | 0\n2026-12-06 | missing | 0\n2026-12-09 | missing | 0\n2026-12-10 | duplicate | 2",
+     "explanation": "You can't find a missing date by looking only at the runs table, because a missing date has no row at all. So the recursive CTE builds the full calendar: start at 2026-12-01 and keep adding a day until 2026-12-10. The ok CTE counts succeeded runs per date, which ignores the failed attempts on 12-03, 12-06 and 12-09. The LEFT JOIN keeps every calendar date; 12-05 has no runs at all and 12-06 and 12-09 only failed ones, so their count is NULL and COALESCE makes it 0, which means missing. 12-04 and 12-10 succeeded twice, which means duplicate data unless the load replaces the day. 12-10 is a nice warning sign: the second run loaded 640 rows, so a dashboard would show an odd total. 12-03 is fine: one failure followed by one success. 12-11 is outside the range and never joins."
+    },
+    {
+     "id": "2026-12-25-sql-5",
+     "lang": "sql",
+     "level": "Medium",
+     "title": "Days between a customer's orders",
+     "prompt": "For each customer, look at the gap in days between each order and that customer's previous order. Two orders on the same day have a gap of 0.\n\nReturn `customer_id`, `orders` (number of orders), `avg_gap_days` (average gap, rounded to 1 decimal) and `max_gap_days`. A customer with only one order has no gaps, so both gap columns are NULL. Sort by `customer_id`.",
+     "tables": "orders(order_id, customer_id, order_date, amount)",
+     "setup": "CREATE TABLE orders (order_id INTEGER, customer_id TEXT, order_date TEXT, amount REAL);\nINSERT INTO orders VALUES\n(1,'C1','2026-11-01',40),\n(2,'C1','2026-11-11',25),\n(3,'C2','2026-11-03',60),\n(4,'C1','2026-11-15',30),\n(5,'C3','2026-11-05',15),\n(6,'C2','2026-11-03',20),\n(7,'C2','2026-11-30',45),\n(8,'C4','2026-11-20',80),\n(9,'C3','2026-12-05',35),\n(10,'C1','2026-12-01',50),\n(11,'C2','2026-12-02',10),\n(12,'C3','2026-12-06',22);",
+     "starter": "-- write your query here\nWITH g AS (\n  SELECT customer_id,\n         order_date,\n         LAG(order_date) OVER (...) AS prev_date\n  FROM orders\n)\nSELECT ...",
+     "hint": "LAG(order_date) OVER (PARTITION BY customer_id ORDER BY order_date, order_id) gives the previous order's date. julianday(a) - julianday(b) gives the gap in days. AVG and MAX skip the NULL gap of each first order.",
+     "solution": "WITH g AS (\n  SELECT customer_id,\n         julianday(order_date)\n           - julianday(LAG(order_date) OVER (PARTITION BY customer_id ORDER BY order_date, order_id)) AS gap\n  FROM orders\n)\nSELECT customer_id,\n       COUNT(*) AS orders,\n       ROUND(AVG(gap), 1) AS avg_gap_days,\n       CAST(MAX(gap) AS INTEGER) AS max_gap_days\nFROM g\nGROUP BY customer_id\nORDER BY customer_id;",
+     "expected": "customer_id | orders | avg_gap_days | max_gap_days\nC1 | 4 | 10 | 16\nC2 | 4 | 9.7 | 27\nC3 | 3 | 15.5 | 30\nC4 | 1 | NULL | NULL",
+     "explanation": "LAG looks one row back inside each customer's orders, sorted by date. Adding order_id to the ORDER BY makes the order of C2's two same-day orders fixed, so the result never changes between runs. julianday turns a date into a day number, so the difference is the gap in days, and C2's two orders on 11-03 give a gap of 0, which correctly pulls C2's average down. Each customer's first order has no previous order, so its gap is NULL. COUNT(*) still counts that order, but AVG and MAX skip it, so C1's average is over 3 gaps (10, 4, 16), not 4. C4 has one order, so all its gaps are NULL and both gap columns come out NULL, which is what the prompt asks for. The CAST just shows max_gap_days as a whole number."
+    },
+    {
+     "id": "2026-12-25-py-1",
+     "lang": "python",
+     "level": "Easy",
+     "title": "Orders per Chicago day from UTC timestamps",
+     "prompt": "`orders.csv` has `created_at` in **UTC** (the `Z` at the end means UTC). The business reports by **Chicago** date. One order was exported twice (same `order_id`); count it once.\n\nFor each Chicago date, compute `orders` and `revenue` (sum of `amount`, rounded to 2 decimals). Print with `print(out.to_string(index=False))` using columns `order_date`, `orders`, `revenue`, sorted by `order_date`.",
+     "files": {
+      "orders.csv": "order_id,created_at,amount\n1,2026-12-01T15:20:00Z,25.00\n2,2026-12-02T01:45:00Z,40.00\n3,2026-12-02T05:59:00Z,12.50\n4,2026-12-02T06:00:00Z,30.00\n5,2026-12-02T18:30:00Z,55.25\n6,2026-12-03T03:10:00Z,20.00\n6,2026-12-03T03:10:00Z,20.00\n7,2026-12-03T14:00:00Z,18.75\n8,2026-12-04T00:30:00Z,60.00\n9,2026-12-04T05:15:00Z,9.99\n10,2026-12-04T16:45:00Z,33.00\n11,2026-12-05T02:00:00Z,47.50\n"
+     },
+     "setup": "import pandas as pd",
+     "starter": "import pandas as pd\n\ndf = pd.read_csv('orders.csv')\n# your code here\n",
+     "hint": "pd.to_datetime(..., utc=True) makes the times UTC aware, .dt.tz_convert('America/Chicago') moves them to Chicago time, and .dt.date gives the local date. Drop duplicate order_id rows first.",
+     "solution": "import pandas as pd\n\ndf = pd.read_csv('orders.csv')\ndf = df.drop_duplicates(subset='order_id')\nlocal = pd.to_datetime(df['created_at'], utc=True).dt.tz_convert('America/Chicago')\ndf['order_date'] = local.dt.strftime('%Y-%m-%d')\n\nout = (df.groupby('order_date')\n         .agg(orders=('order_id', 'count'), revenue=('amount', 'sum'))\n         .reset_index()\n         .sort_values('order_date'))\nout['revenue'] = out['revenue'].round(2)\nprint(out[['order_date', 'orders', 'revenue']].to_string(index=False))",
+     "expected": "order_date  orders  revenue\n2026-12-01       3    77.50\n2026-12-02       3   105.25\n2026-12-03       3    88.74\n2026-12-04       2    80.50",
+     "explanation": "In December, Chicago is UTC minus 6 hours, so anything before 06:00 UTC belongs to the previous Chicago day. Order 3 at 05:59 UTC is 23:59 on Dec 1 in Chicago, while order 4 at 06:00 UTC is exactly midnight Dec 2: the boundary is the classic place to get it wrong. Grouping on the raw UTC date would have put orders 2, 3, 6, 8, 9 and 11 on the wrong day, so every daily number would be off even though the total is the same. tz_convert, rather than subtracting 6 hours by hand, also stays correct in summer when the offset is 5 hours. drop_duplicates on order_id removes the second copy of order 6 before counting. strftime gives a plain text date, so the output looks the same everywhere."
+    },
+    {
+     "id": "2026-12-25-py-2",
+     "lang": "python",
+     "level": "Easy",
+     "title": "Apply today's updates to the customer table (safe to rerun)",
+     "prompt": "`customers.csv` is the current table. `updates.csv` is today's batch: some customers changed, some are new, one customer changed twice today, one row is an exact repeat, and one update is **older** than what the table already has (it arrived late and must not overwrite the newer row).\n\nBuild the new table: one row per `customer_id`, keeping the row with the latest `updated_at`. Print with `print(out.to_string(index=False))` using columns `customer_id`, `email`, `plan`, `updated_at`, sorted by `customer_id`. Running your code twice on the result must give the same table.",
+     "files": {
+      "customers.csv": "customer_id,email,plan,updated_at\nC1,ana@mail.com,basic,2026-12-01 09:00\nC2,ben@mail.com,pro,2026-12-03 12:00\nC3,cy@mail.com,basic,2026-12-02 08:30\nC4,dee@mail.com,pro,2026-12-05 10:00\n",
+      "updates.csv": "customer_id,email,plan,updated_at\nC2,ben@mail.com,basic,2026-12-10 14:00\nC5,eli@mail.com,basic,2026-12-10 15:00\nC2,ben.new@mail.com,basic,2026-12-10 16:30\nC4,dee@mail.com,basic,2026-12-04 09:00\nC3,cy@mail.com,pro,2026-12-10 11:00\nC5,eli@mail.com,basic,2026-12-10 15:00\n"
+     },
+     "setup": "import pandas as pd",
+     "starter": "import pandas as pd\n\ncur = pd.read_csv('customers.csv')\nupd = pd.read_csv('updates.csv')\n# your code here\n",
+     "hint": "Stack both files with pd.concat, sort by customer_id and updated_at, then drop_duplicates(subset='customer_id', keep='last'). Parse updated_at as a datetime so the sort is by time, not by text.",
+     "solution": "import pandas as pd\n\ncur = pd.read_csv('customers.csv', parse_dates=['updated_at'])\nupd = pd.read_csv('updates.csv', parse_dates=['updated_at'])\n\nallrows = pd.concat([cur, upd], ignore_index=True)\nout = (allrows.sort_values(['customer_id', 'updated_at'], kind='stable')\n              .drop_duplicates(subset='customer_id', keep='last')\n              .sort_values('customer_id'))\nout['updated_at'] = out['updated_at'].dt.strftime('%Y-%m-%d %H:%M')\nprint(out[['customer_id', 'email', 'plan', 'updated_at']].to_string(index=False))",
+     "expected": "customer_id            email  plan       updated_at\n         C1     ana@mail.com basic 2026-12-01 09:00\n         C2 ben.new@mail.com basic 2026-12-10 16:30\n         C3      cy@mail.com   pro 2026-12-10 11:00\n         C4     dee@mail.com   pro 2026-12-05 10:00\n         C5     eli@mail.com basic 2026-12-10 15:00",
+     "explanation": "This is an upsert (update if it exists, insert if it doesn't) written in pandas, and it decides by time, not by which file a row came from. After stacking and sorting, the last row of each customer_id is the newest one, and keep='last' keeps it. C2 changed twice today, so its 16:30 row wins over 14:00 and over the old table row. C5 is new and its exact duplicate collapses to one row. C4's update is dated Dec 4, older than the table's Dec 5 row, so the table row stays: a naive 'updates always win' approach would have downgraded C4 to basic by mistake. Because the rule is 'latest timestamp wins', applying the same batch again changes nothing, which is what makes it safe to rerun. kind='stable' keeps the original order for exact ties, so the result is always the same."
+    },
+    {
+     "id": "2026-12-25-py-3",
+     "lang": "python",
+     "level": "Easy",
+     "title": "Revenue by category without a join explosion",
+     "prompt": "`products.csv` keeps history: a product can have several rows, and only the row with `is_current = 1` is the real category today. Some orders have a `product_id` that isn't in `products.csv`; label those `unknown`.\n\nCompute `orders` and `revenue` (rounded to 2 decimals) per category. Print the table with `print(out.to_string(index=False))` using columns `category`, `orders`, `revenue`, sorted by `revenue` descending, then `category`. Then on a new line print `check: ` followed by `True` if the total revenue in your table equals the total of `orders.csv`, else `False`.",
+     "files": {
+      "orders.csv": "order_id,product_id,amount\n1,P1,20.0\n2,P2,35.0\n3,P1,20.0\n4,P3,12.5\n5,P4,50.0\n6,P2,35.0\n7,P5,8.0\n8,P1,22.0\n9,P3,12.5\n10,P2,40.0\n",
+      "products.csv": "product_id,category,is_current\nP1,Paint,1\nP2,Primer,0\nP2,Stain,1\nP3,Tools,1\nP4,Paint,1\nP1,Paint,0\n"
+     },
+     "setup": "import pandas as pd",
+     "starter": "import pandas as pd\n\norders = pd.read_csv('orders.csv')\nproducts = pd.read_csv('products.csv')\n# your code here\n",
+     "hint": "Keep only current product rows before merging, so each product_id appears once. merge(..., how='left', validate='many_to_one') will raise an error if it doesn't. Then fillna('unknown').",
+     "solution": "import pandas as pd\n\norders = pd.read_csv('orders.csv')\nproducts = pd.read_csv('products.csv')\n\ncurrent = products[products['is_current'] == 1][['product_id', 'category']]\ndf = orders.merge(current, on='product_id', how='left', validate='many_to_one')\ndf['category'] = df['category'].fillna('unknown')\n\nout = (df.groupby('category')\n         .agg(orders=('order_id', 'count'), revenue=('amount', 'sum'))\n         .reset_index()\n         .sort_values(['revenue', 'category'], ascending=[False, True]))\nout['revenue'] = out['revenue'].round(2)\nprint(out[['category', 'orders', 'revenue']].to_string(index=False))\nprint('check:', round(out['revenue'].sum(), 2) == round(orders['amount'].sum(), 2))",
+     "expected": "category  orders  revenue\n   Paint       4    112.0\n   Stain       3    110.0\n   Tools       2     25.0\n unknown       1      8.0\ncheck: True",
+     "explanation": "If you merge orders with the full products table, P1 and P2 each match two rows, so their orders are copied: the 10 orders become 15 rows, P1's revenue is counted twice under Paint, and P2's orders show up under both Primer and Stain. Filtering to is_current = 1 first leaves one row per product, and validate='many_to_one' turns any future duplicate into an error instead of a silent double count. how='left' keeps orders whose product is missing: P5 would vanish with the default inner join, and the revenue check would fail. The last line is the habit to keep: after a join, compare the totals with the source. If they don't match, the join added or dropped rows."
+    },
+    {
+     "id": "2026-12-25-py-4",
+     "lang": "python",
+     "level": "Easy",
+     "title": "Stream a JSON lines log and skip broken lines",
+     "prompt": "`events.jsonl` has one JSON event per line. Some lines are broken (cut off or not JSON at all), and blank lines should simply be ignored (they are not counted as broken). Events with `\"is_bot\": true` don't count; a missing `is_bot` means it's not a bot. Read the file **line by line** (don't load it all at once) using only the standard library.\n\nFirst print `bad_lines: N` (the number of non-blank lines that failed to parse). Then print one line per app version, as `<version>: <distinct users>`, sorted by version **as numbers** (so 1.9.0 comes before 1.10.0).",
+     "files": {
+      "events.jsonl": "{\"user_id\": \"u1\", \"app_version\": \"1.9.0\", \"is_bot\": false}\n{\"user_id\": \"u2\", \"app_version\": \"1.10.0\", \"is_bot\": false}\n{\"user_id\": \"u1\", \"app_version\": \"1.9.0\", \"is_bot\": false}\n{\"user_id\": \"b7\", \"app_version\": \"1.10.0\", \"is_bot\": true}\n{\"user_id\": \"u3\", \"app_version\": \"1.10.0\"\n{\"user_id\": \"u4\", \"app_version\": \"1.2.3\", \"is_bot\": false}\n{\"user_id\": \"u5\", \"app_version\": \"1.10.0\", \"is_bot\": false}\nnot json at all\n{\"user_id\": \"u6\", \"app_version\": \"1.9.0\"}\n{\"user_id\": \"u2\", \"app_version\": \"1.10.0\", \"is_bot\": false}\n\n{\"user_id\": \"u7\", \"app_version\": \"2.0.0\", \"is_bot\": false}\n"
+     },
+     "setup": "import json",
+     "starter": "import json\nfrom collections import defaultdict\n\nusers = defaultdict(set)\nbad = 0\nwith open('events.jsonl') as f:\n    for line in f:\n        # your code here\n        pass\n",
+     "hint": "Wrap json.loads in try/except json.JSONDecodeError and count failures. Keep a set of user IDs per version. To sort versions as numbers, use key=lambda v: tuple(int(x) for x in v.split('.')).",
+     "solution": "import json\nfrom collections import defaultdict\n\nusers = defaultdict(set)\nbad = 0\nwith open('events.jsonl') as f:\n    for line in f:\n        line = line.strip()\n        if not line:\n            continue\n        try:\n            e = json.loads(line)\n        except json.JSONDecodeError:\n            bad += 1\n            continue\n        if e.get('is_bot', False):\n            continue\n        users[e['app_version']].add(e['user_id'])\n\nprint(f'bad_lines: {bad}')\nfor v in sorted(users, key=lambda v: tuple(int(x) for x in v.split('.'))):\n    print(f'{v}: {len(users[v])}')",
+     "expected": "bad_lines: 2\n1.2.3: 1\n1.9.0: 2\n1.10.0: 2\n2.0.0: 1",
+     "explanation": "Looping over the open file reads one line at a time, so memory stays flat no matter how big the file gets; that's the streaming idea for big logs. Blank lines are skipped before parsing, so they don't count as bad. The cut-off line for u3 and the 'not json at all' line each raise JSONDecodeError, get counted, and the loop carries on instead of crashing. e.get('is_bot', False) treats a missing flag as not a bot, so u6 counts, while b7 is dropped. A set per version means u1's and u2's repeat events count once. Sorting the version strings as text would put '1.10.0' before '1.2.3' and '1.9.0', because '1' sorts before '2' and '9'; turning each part into an int sorts them the way people read versions."
+    },
+    {
+     "id": "2026-12-25-py-5",
+     "lang": "python",
+     "level": "Medium",
+     "title": "Precision at the top 20% and lift for a lead score",
+     "prompt": "Sales can only call the top 20% of leads. `leads.csv` has a model `score` and whether the lead `converted` (1 or 0). Rank leads by `score` from high to low; break ties by `lead_id` ascending; a lead with a missing score goes last.\n\nLet k = 20% of the number of leads (round down). Compute `precision_at_k` (share of the top k that converted), `base_rate` (share of all leads that converted) and `lift` (precision_at_k divided by base_rate). Print three lines: `k: <k>`, then `precision_at_k: <value>` and `base_rate: <value>` and `lift: <value>` with each value rounded to 2 decimals. Then print `top_ids:` followed by the top k lead IDs separated by commas.",
+     "files": {
+      "leads.csv": "lead_id,score,converted\nL01,0.91,1\nL02,0.15,0\nL03,0.78,1\nL04,0.66,0\nL05,0.91,0\nL06,0.42,0\nL07,0.88,1\nL08,,1\nL09,0.30,0\nL10,0.72,0\nL11,0.55,1\nL12,0.12,0\nL13,0.83,0\nL14,0.47,0\nL15,0.95,1\nL16,0.21,0\nL17,0.60,0\nL18,0.38,0\nL19,0.70,1\nL20,0.05,0\n"
+     },
+     "setup": "import pandas as pd",
+     "starter": "import pandas as pd\n\ndf = pd.read_csv('leads.csv')\n# your code here\n",
+     "hint": "sort_values(['score', 'lead_id'], ascending=[False, True], na_position='last') handles the order, the ties and the missing score. Then head(k).",
+     "solution": "import pandas as pd\n\ndf = pd.read_csv('leads.csv')\nk = int(len(df) * 0.2)\nranked = df.sort_values(['score', 'lead_id'], ascending=[False, True], na_position='last')\ntop = ranked.head(k)\n\nprecision_at_k = top['converted'].mean()\nbase_rate = df['converted'].mean()\nlift = precision_at_k / base_rate\n\nprint(f'k: {k}')\nprint(f'precision_at_k: {precision_at_k:.2f}')\nprint(f'base_rate: {base_rate:.2f}')\nprint(f'lift: {lift:.2f}')\nprint('top_ids:', ','.join(top['lead_id']))",
+     "expected": "k: 4\nprecision_at_k: 0.75\nbase_rate: 0.35\nlift: 2.14\ntop_ids: L15,L01,L05,L07",
+     "explanation": "When the team can only act on a fixed number of cases, accuracy over all leads doesn't matter much: what matters is how good the top k are. That's precision at k. With 20 leads, k is 4. The sort puts L15 (0.95) first, then L01 and L05 tied at 0.91, where the lead_id tie break puts L01 before L05, then L07 (0.88). Without a tie break, the order of L01 and L05 could change between runs and so could the metric, which makes it impossible to compare models fairly. Three of the top 4 converted, so precision_at_k is 0.75. Overall 7 of 20 converted, a base rate of 0.35, so the lift is about 2.14: calling the model's top 20% finds converters about twice as often as calling at random. L08 converted but has no score, so na_position='last' keeps it out of the top. In real life that missing score is worth investigating, because a model can't rank what it never scored."
+    }
+   ]
+  },
+  {
    "date": "warmup",
    "title": "Warm-up set (try the editor)",
    "problems": [
