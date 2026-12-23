@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-23T18:00:35+00:00",
+ "last_run": "2026-12-23T19:00:30+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -1260,6 +1260,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "lever|octoenergy": {
+   "company": "Internal server error \u2013\u00a0500",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-23T19:00:58+00:00"
   },
   "lever|oowlish": {
    "company": "Oowlish Technology",
