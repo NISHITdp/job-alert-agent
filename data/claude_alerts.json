@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-23T20:55:45+00:00",
- "last_run": "2026-12-23T21:23:04+00:00",
+ "last_run": "2026-12-23T21:37:57+00:00",
  "last_tavily": "2026-12-23T18:53:03+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -87,6 +87,7 @@
   "job:baptistjax|sr ai engineer enterprise data analytics remote eligible baptist": "2026-12-18",
   "job:baylor scott white health|analytics developer 1": "2026-12-12",
   "job:bcbsa|senior data scientist": "2026-12-17",
+  "job:bending spoons|graduate software engineer us": "2026-12-23",
   "job:betmgminc|senior machine learning ops engineer": "2026-12-18",
   "job:bigcommerce|senior data engineer": "2026-12-16",
   "job:bny|associate full stack engineer": "2026-12-18",
@@ -115,6 +116,7 @@
   "job:capgemini|junior ai native software engineer": "2026-12-15",
   "job:career sprint|associate business analyst": "2026-12-17",
   "job:cast crew|junior software engineer": "2026-12-22",
+  "job:cavu consulting inc|data scientist i san diego ca": "2026-12-23",
   "job:cencora|engineer 1 full stack engineering": "2026-12-23",
   "job:censeo consulting group|business analyst": "2026-12-16",
   "job:centene corporation|business analyst i": "2026-12-17",
@@ -438,6 +440,7 @@
   "job:qualcomm|backend software engineer": "2026-12-18",
   "job:qualcomm|software development engineer": "2026-12-12",
   "job:qualcomm|software engineer": "2026-12-20",
+  "job:quicken loans|software engineer i": "2026-12-23",
   "job:radius recycling|business analyst": "2026-12-16",
   "job:raytheon|data management analyst i": "2026-12-18",
   "job:raytheon|receiver exciter processing architecture software engineer i onsite": "2026-12-16",
