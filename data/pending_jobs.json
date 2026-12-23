@@ -16,5 +16,22 @@
   "found_at": "2026-12-23T05:20:36+00:00",
   "role_group": "Data Engineering",
   "level": "Senior"
+ },
+ {
+  "key": "ab:nowadays:05f3b81e-a218-4904-b18d-73d2267a84b6",
+  "company": "Nowadays",
+  "title": "Software Engineer",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/nowadays/05f3b81e-a218-4904-b18d-73d2267a84b6",
+  "posted_at": "2026-12-23T05:38:43+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Startup / small",
+  "company_jobs": 8,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-23T05:40:23+00:00",
+  "role_group": "Software Engineering",
+  "level": "Not stated"
  }
 ]
