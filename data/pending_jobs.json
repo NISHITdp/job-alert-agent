@@ -104,5 +104,23 @@
   "found_at": "2026-12-23T10:10:35+00:00",
   "role_group": "Analyst / BI",
   "level": "Not stated"
+ },
+ {
+  "key": "goog:73147318831850182",
+  "company": "Google",
+  "title": "Software Engineer, BigQuery Workload Management",
+  "location": "Kirkland, WA, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/73147318831850182",
+  "posted_at": "2026-12-23T10:38:12+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 128,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-23T10:40:25+00:00",
+  "role_group": "Software Engineering",
+  "level": "Not stated"
  }
 ]

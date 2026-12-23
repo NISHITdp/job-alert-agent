@@ -1,7 +1,7 @@
 {
- "last_alert_email": "2026-12-23T09:22:46+00:00",
- "last_run": "2026-12-23T10:28:11+00:00",
- "last_tavily": "2026-12-23T06:43:01+00:00",
+ "last_alert_email": "2026-12-23T10:36:05+00:00",
+ "last_run": "2026-12-23T10:43:04+00:00",
+ "last_tavily": "2026-12-23T10:43:06+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -12,6 +12,7 @@
   "job:activate consulting|2027 business analyst": "2026-12-17",
   "job:actively ai|applied research engineer new grad": "2026-12-20",
   "job:adobe|2027 university graduate research scientist engineer": "2026-12-15",
+  "job:adobe|2027 university graduate software engineer": "2026-12-23",
   "job:adobe|research scientist new grad": "2026-12-17",
   "job:adobe|senior engineer backend ai systems": "2026-12-21",
   "job:adobe|software development engineer 2027 university graduate": "2026-12-14",
@@ -113,6 +114,7 @@
   "job:centene corporation|business analyst i": "2026-12-17",
   "job:centene corporation|data analyst i healthcare analytics": "2026-12-23",
   "job:centene corporation|data scientist i": "2026-12-15",
+  "job:centene|data analyst i healthcare analytics": "2026-12-23",
   "job:centurylink|software engineer ii san jose california": "2026-12-21",
   "job:cgi|business analyst": "2026-12-18",
   "job:cgi|business analyst entry level": "2026-12-12",
@@ -129,6 +131,7 @@
   "job:city of new york|it application development research assistant bureau of it application and platform engineering": "2026-12-20",
   "job:city of new york|software engineer": "2026-12-20",
   "job:city of new york|sustainability data analyst": "2026-12-18",
+  "job:cnx|applied ai engineer": "2026-12-23",
   "job:cnx|snowflake data engineer": "2026-12-20",
   "job:cnx|software engineer ai engineering": "2026-12-17",
   "job:coalition for responsible community development|data and reporting analyst": "2026-12-12",
@@ -255,6 +258,7 @@
   "job:intel|ai solutions engineer": "2026-12-21",
   "job:intermountain health|software engineer": "2026-12-21",
   "job:invesco|business analyst etfs index investments": "2026-12-23",
+  "job:irc|nutrition data analyst": "2026-12-23",
   "job:iso new england inc|business analyst": "2026-12-12",
   "job:ita international|junior power platform developer": "2026-12-14",
   "job:ixopay|jr software engineer": "2026-12-21",
@@ -492,6 +496,7 @@
   "job:symbotic|new grad software engineer integrated testing": "2026-12-17",
   "job:symbotic|software engineer core systems platform services": "2026-12-21",
   "job:synerga partners|associate business analyst": "2026-12-16",
+  "job:synergy ecp|software engineer": "2026-12-23",
   "job:synergy|technical business analyst": "2026-12-12",
   "job:takeda|data engineer": "2026-12-13",
   "job:tampa general hospital|analytics forward deployed software engineer 1": "2026-12-18",
@@ -582,6 +587,7 @@
   "job:workday|senior software engineer context and semantics": "2026-12-20",
   "job:world view|software engineer i": "2026-12-12",
   "job:worldgate llc|business analyst": "2026-12-17",
+  "job:wustl|data analyst annual giving university advancement": "2026-12-23",
   "job:wyetech llc|software engineer skill level 0 or 1": "2026-12-12",
   "job:wyetech llc|swe 0 software engineer": "2026-12-14",
   "job:wyetech llc|swe0 software engineer": "2026-12-16",
@@ -656,5 +662,5 @@
   "post:7541190030829146112": "2026-12-22",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 3
+ "tavily_next": 6
 }
