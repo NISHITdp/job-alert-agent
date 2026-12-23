@@ -1,6 +1,6 @@
 {
- "last_alert_email": "2026-12-23T00:07:58+00:00",
- "last_run": "2026-12-23T00:28:03+00:00",
+ "last_alert_email": "2026-12-23T00:40:27+00:00",
+ "last_run": "2026-12-23T00:43:15+00:00",
  "last_tavily": "2026-12-22T22:42:57+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -106,6 +106,7 @@
   "job:cast crew|junior software engineer": "2026-12-22",
   "job:censeo consulting group|business analyst": "2026-12-16",
   "job:centene corporation|business analyst i": "2026-12-17",
+  "job:centene corporation|data analyst i healthcare analytics": "2026-12-23",
   "job:centene corporation|data scientist i": "2026-12-15",
   "job:centurylink|software engineer ii san jose california": "2026-12-21",
   "job:cgi|business analyst": "2026-12-18",
@@ -192,6 +193,7 @@
   "job:fractal|data scientist": "2026-12-18",
   "job:freedom technology solutions group llc|junior software engineer 744": "2026-12-12",
   "job:fti consulting|research analyst digital insights": "2026-12-17",
+  "job:fundview|software developer": "2026-12-23",
   "job:g iii apparel group|retail business analyst": "2026-12-21",
   "job:gartner|associate data analyst": "2026-12-20",
   "job:gdit|ai engineer associate": "2026-12-20",
