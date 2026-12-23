@@ -51,5 +51,23 @@
   "found_at": "2026-12-23T07:40:22+00:00",
   "role_group": "Software Engineering",
   "level": "Senior"
+ },
+ {
+  "key": "goog:88012166283567814",
+  "company": "Google",
+  "title": "Senior Software Engineer, Infrastructure",
+  "location": "Kirkland, WA, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/88012166283567814",
+  "posted_at": "2026-12-23T09:09:52+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 121,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-23T09:10:41+00:00",
+  "role_group": "Software Engineering",
+  "level": "Senior"
  }
 ]
