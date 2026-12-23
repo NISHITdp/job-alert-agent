@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-23T20:00:32+00:00",
+ "last_run": "2026-12-23T21:00:32+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -2419,6 +2419,12 @@
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:17+00:00"
   },
+  "workday|boeing.wd1.myworkdayjobs.com|boeing|external_careers": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-23T21:00:47+00:00"
+  },
   "workday|bracco.wd103.myworkdayjobs.com|bracco|braccocareers": {
    "company": "Bracco",
    "source": "SimplifyJobs list",
@@ -2430,6 +2436,12 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T01:20:17+00:00"
+  },
+  "workday|bydeluxe.wd5.myworkdayjobs.com|bydeluxe|deluxe_external": {
+   "company": "Deluxe Media",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-23T21:00:47+00:00"
   },
   "workday|caa.wd1.myworkdayjobs.com|caa|careers": {
    "company": "",
@@ -2731,6 +2743,12 @@
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:16+00:00"
   },
+  "workday|greatamerica.wd12.myworkdayjobs.com|greatamerica|greatamericacareers": {
+   "company": "GreatAmerica Financial Services",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-23T21:00:47+00:00"
+  },
   "workday|group1001wd.wd5.myworkdayjobs.com|group1001wd|careers": {
    "company": "",
    "source": "Google Alerts",
@@ -2971,6 +2989,12 @@
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:17+00:00"
   },
+  "workday|myhrabc.wd5.myworkdayjobs.com|myhrabc|global": {
+   "company": "Cencora",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-23T21:00:47+00:00"
+  },
   "workday|nasdaq.wd1.myworkdayjobs.com|nasdaq|global_external_site": {
    "company": "",
    "source": "Google Alerts",
@@ -3036,6 +3060,12 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:17+00:00"
+  },
+  "workday|parexel.wd1.myworkdayjobs.com|parexel|parexel_external_careers": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-23T21:00:47+00:00"
   },
   "workday|parsons.wd5.myworkdayjobs.com|parsons|search": {
    "company": "",
