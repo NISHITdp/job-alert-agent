@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-23T18:16:01+00:00",
- "last_run": "2026-12-23T18:23:02+00:00",
+ "last_run": "2026-12-23T18:38:26+00:00",
  "last_tavily": "2026-12-23T14:48:30+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -92,6 +92,7 @@
   "job:boeing|associate software engineer": "2026-12-14",
   "job:boeing|entry level software engineer developers": "2026-12-13",
   "job:boeing|entry level software engineer test verification": "2026-12-16",
+  "job:boeing|real time software engineer": "2026-12-23",
   "job:boeing|software engineer": "2026-12-12",
   "job:boeing|software engineer machine learning": "2026-12-14",
   "job:booz allen hamilton|data scientist": "2026-12-19",
