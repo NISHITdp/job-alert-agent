@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2026-12-24T20:14:14+00:00",
- "last_run": "2026-12-24T23:03:34+00:00",
- "last_tavily": "2026-12-24T19:18:11+00:00",
+ "last_run": "2026-12-24T23:17:58+00:00",
+ "last_tavily": "2026-12-24T23:18:00+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -257,6 +257,7 @@
   "job:graybar|business analyst": "2026-12-15",
   "job:greatamerica financial services|software engineer 1": "2026-12-23",
   "job:guardian recovery|business analyst": "2026-12-22",
+  "job:guidehouse|ai software engineer": "2026-12-24",
   "job:guidehouse|data scientist": "2026-12-12",
   "job:guidehouse|data scientist federal law enforcement": "2026-12-23",
   "job:guidehouse|dhs business analyst": "2026-12-21",
@@ -741,5 +742,5 @@
   "post:7541753638571114498": "2026-12-24",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 6
+ "tavily_next": 9
 }
