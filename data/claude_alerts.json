@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-24T05:42:58+00:00",
- "last_run": "2026-12-24T06:23:11+00:00",
+ "last_run": "2026-12-24T06:37:55+00:00",
  "last_tavily": "2026-12-24T03:08:52+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -235,6 +235,7 @@
   "job:general atomics|software developer": "2026-12-17",
   "job:general atomics|software developer i": "2026-12-13",
   "job:general dynamics information technology|data scientist": "2026-12-18",
+  "job:general dynamics information technology|software engineer jr": "2026-12-24",
   "job:generalmotors|people analytics data engineer": "2026-12-17",
   "job:generalmotors|senior ai ml engineer": "2026-12-15",
   "job:generalmotors|senior data scientist": "2026-12-14",
