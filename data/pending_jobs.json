@@ -32,5 +32,22 @@
   "found_at": "2026-12-24T05:40:22+00:00",
   "role_group": "Software Engineering",
   "level": "Not stated"
+ },
+ {
+  "key": "ab:langchain:d8a8c75c-0456-440c-982e-3061133ad7f3",
+  "company": "LangChain",
+  "title": "Senior Software Engineer, Database Reliability ",
+  "location": "Remote - Europe / New York, NY (Remote)",
+  "url": "https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3",
+  "posted_at": "2026-12-24T06:16:59+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Mid-size",
+  "company_jobs": 99,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-24T06:20:43+00:00",
+  "role_group": "Software Engineering",
+  "level": "Senior"
  }
 ]
