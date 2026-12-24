@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-24T19:20:24+00:00",
+ "last_run": "2026-12-24T20:15:24+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -150,6 +150,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-19T02:25:44+00:00"
+  },
+  "ashby|dropprwa": {
+   "company": "dropprwa",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-24T20:15:31+00:00"
   },
   "ashby|empathy": {
    "company": "Empathy",
@@ -1650,6 +1656,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-12T23:26:11+00:00"
+  },
+  "smartrecruiters|ttp1": {
+   "company": "TTP",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-24T20:15:31+00:00"
   },
   "smartrecruiters|wix2": {
    "company": "Wix",
