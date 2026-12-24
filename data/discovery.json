@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-24T09:40:23+00:00",
+ "last_run": "2026-12-24T10:41:12+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -1153,6 +1153,12 @@
    "status": "added",
    "tried_on": "2026-12-13T13:00:25+00:00"
   },
+  "greenhouse|wpp": {
+   "company": "WPP",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-24T10:41:20+00:00"
+  },
   "greenhouse|xdesign": {
    "company": "CreateFuture",
    "source": "Google Alerts",
@@ -2088,6 +2094,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-19T20:00:47+00:00"
+  },
+  "workable|openlane-europe": {
+   "company": "OPENLANE Europe",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-24T10:41:20+00:00"
   },
   "workable|optasia": {
    "company": "Optasia",
