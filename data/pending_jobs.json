@@ -49,5 +49,23 @@
   "found_at": "2026-12-24T06:20:43+00:00",
   "role_group": "Software Engineering",
   "level": "Senior"
+ },
+ {
+  "key": "goog:92087368692966086",
+  "company": "Google",
+  "title": "Research Engineer III, Representation Learning, DeepMind",
+  "location": "Mountain View, CA, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/92087368692966086",
+  "posted_at": "2026-12-24T10:10:31+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 129,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-24T10:10:21+00:00",
+  "role_group": "Software Engineering",
+  "level": "Senior"
  }
 ]
