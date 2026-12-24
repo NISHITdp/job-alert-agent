@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-24T18:20:24+00:00",
+ "last_run": "2026-12-24T19:20:24+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -2431,6 +2431,12 @@
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:16+00:00"
   },
+  "workday|axos.wd5.myworkdayjobs.com|axos|axos": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-24T19:20:32+00:00"
+  },
   "workday|bah.wd1.myworkdayjobs.com|bah|bah_jobs": {
    "company": "Booz Allen",
    "source": "SimplifyJobs list",
@@ -2868,6 +2874,12 @@
    "source": "Google Alerts",
    "status": "blocked",
    "tried_on": "2026-12-17T09:35:26+00:00"
+  },
+  "workday|healthfirst.wd1.myworkdayjobs.com|healthfirst|healthfirst": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-24T19:20:32+00:00"
   },
   "workday|highmarkhealth.wd1.myworkdayjobs.com|highmarkhealth|highmark": {
    "company": "",
