@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-24T20:14:14+00:00",
- "last_run": "2026-12-24T20:33:15+00:00",
+ "last_run": "2026-12-24T20:48:11+00:00",
  "last_tavily": "2026-12-24T19:18:11+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -269,6 +269,7 @@
   "job:haystackid|data analyst": "2026-12-17",
   "job:hbk hottinger br el kj r|redhawk software engineer": "2026-12-12",
   "job:hewlett packard enterprise|software engineer 1": "2026-12-24",
+  "job:hewlett packard enterprise|software engineer i": "2026-12-24",
   "job:hewlett packard enterprise|storage systems software engineer": "2026-12-16",
   "job:hexcel|operations data analyst": "2026-12-22",
   "job:highmark health|associate software engineer": "2026-12-21",
