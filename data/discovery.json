@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-23T23:00:31+00:00",
+ "last_run": "2026-12-24T00:00:30+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -798,6 +798,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-12T21:35:16+00:00"
+  },
+  "greenhouse|hugeinc": {
+   "company": "HugeInc",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-24T00:00:35+00:00"
   },
   "greenhouse|humaninterestswe1": {
    "company": "Human Interest SWE 1",
@@ -2443,6 +2449,12 @@
    "status": "blocked",
    "tried_on": "2026-12-13T01:20:17+00:00"
   },
+  "workday|broadridge.wd5.myworkdayjobs.com|broadridge|careers": {
+   "company": "Broadridge",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-24T00:00:35+00:00"
+  },
   "workday|bydeluxe.wd5.myworkdayjobs.com|bydeluxe|deluxe_external": {
    "company": "Deluxe Media",
    "source": "SimplifyJobs list",
@@ -2701,6 +2713,12 @@
    "status": "blocked",
    "tried_on": "2026-12-17T15:20:24+00:00"
   },
+  "workday|frostbank.wd5.myworkdayjobs.com|frostbank|external": {
+   "company": "Frost",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-24T00:00:35+00:00"
+  },
   "workday|gdit.wd5.myworkdayjobs.com|gdit|external_career_site": {
    "company": "",
    "source": "Google Alerts",
@@ -2730,6 +2748,12 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:16+00:00"
+  },
+  "workday|genpt.wd1.myworkdayjobs.com|genpt|careers": {
+   "company": "Genuine Parts Company",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-24T00:00:35+00:00"
   },
   "workday|georgia.wd5.myworkdayjobs.com|georgia|tgc": {
    "company": "State of Georgia",
