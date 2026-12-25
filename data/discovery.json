@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-25T19:30:28+00:00",
+ "last_run": "2026-12-25T20:30:28+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -1416,6 +1416,12 @@
    "source": "Google Alerts",
    "status": "recruiter",
    "tried_on": "2026-12-12T23:26:12+00:00"
+  },
+  "oracle|ebfr.fa.us2.oraclecloud.com|jobs": {
+   "company": "Oceaneering",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-25T20:30:30+00:00"
   },
   "oracle|edel.fa.us2.oraclecloud.com|cx_2001": {
    "company": "Fortinet",
