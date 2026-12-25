@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2026-12-25T18:51:36+00:00",
- "last_run": "2026-12-25T23:23:05+00:00",
- "last_tavily": "2026-12-25T19:37:52+00:00",
+ "last_run": "2026-12-25T23:38:12+00:00",
+ "last_tavily": "2026-12-25T23:38:18+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -72,6 +72,7 @@
   "job:bae systems|2027 entry level software engineer": "2026-12-12",
   "job:bae systems|application developers": "2026-12-16",
   "job:bae systems|business analyst i": "2026-12-14",
+  "job:bae systems|data scientist splunk": "2026-12-25",
   "job:bae systems|entry level software engineer": "2026-12-17",
   "job:bae systems|full stack software engineer i": "2026-12-19",
   "job:bae systems|junior software engineer": "2026-12-25",
@@ -432,6 +433,7 @@
   "job:nordson|software engineer 1": "2026-12-15",
   "job:north carolina state university|junior research software engineer las": "2026-12-14",
   "job:northeastern|associate ai engineer": "2026-12-15",
+  "job:northeastern|associate data scientist dibi": "2026-12-25",
   "job:northeastern|business analyst strategic investments": "2026-12-24",
   "job:northeastern|senior business analyst academic financial planning": "2026-12-24",
   "job:northmere solutions|associate business analyst": "2026-12-18",
@@ -769,7 +771,8 @@
   "post:7541908826975854592": "2026-12-25",
   "post:7541924931790475264": "2026-12-25",
   "post:7541970990642135040": "2026-12-25",
+  "post:7542178151280594944": "2026-12-25",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 0
+ "tavily_next": 3
 }
