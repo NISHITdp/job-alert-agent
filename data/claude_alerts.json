@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2026-12-25T14:23:24+00:00",
- "last_run": "2026-12-25T15:18:11+00:00",
- "last_tavily": "2026-12-25T11:33:19+00:00",
+ "last_run": "2026-12-25T15:34:44+00:00",
+ "last_tavily": "2026-12-25T15:34:45+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -26,6 +26,7 @@
   "job:aldenaire|associate business analyst": "2026-12-17",
   "job:alignmenthealthcare|data scientist cahps analytic": "2026-12-19",
   "job:allete|load forecasting and data analyst i": "2026-12-22",
+  "job:allstate|ai software engineer": "2026-12-25",
   "job:allstate|senior data engineer": "2026-12-19",
   "job:alpimmo immobilier sa|data analyst": "2026-12-13",
   "job:alpimmo immobilier sa|junior data analyst": "2026-12-13",
@@ -338,6 +339,7 @@
   "job:leidos|junior python developer": "2026-12-16",
   "job:leidos|junior software developer": "2026-12-19",
   "job:leidos|junior software engineer": "2026-12-16",
+  "job:leidos|senior ai platform engineer": "2026-12-25",
   "job:leidos|software engineer": "2026-12-15",
   "job:leonardo drs|software engineer i ii radar software": "2026-12-12",
   "job:levi strauss co|analyst marketplace insights": "2026-12-18",
@@ -755,5 +757,5 @@
   "post:7541970990642135040": "2026-12-25",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 6
+ "tavily_next": 9
 }
