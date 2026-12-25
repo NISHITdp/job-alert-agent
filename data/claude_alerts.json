@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2026-12-25T18:51:36+00:00",
- "last_run": "2026-12-25T19:23:06+00:00",
- "last_tavily": "2026-12-25T15:34:45+00:00",
+ "last_run": "2026-12-25T19:37:47+00:00",
+ "last_tavily": "2026-12-25T19:37:52+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -74,6 +74,7 @@
   "job:bae systems|business analyst i": "2026-12-14",
   "job:bae systems|entry level software engineer": "2026-12-17",
   "job:bae systems|full stack software engineer i": "2026-12-19",
+  "job:bae systems|junior software engineer": "2026-12-25",
   "job:bae systems|software engineer i": "2026-12-17",
   "job:bah|ai ml engineer": "2026-12-12",
   "job:bah|applied ai engineer": "2026-12-20",
@@ -90,6 +91,7 @@
   "job:bah|platform and data engineer senior": "2026-12-24",
   "job:bah|real time software engineer": "2026-12-16",
   "job:bah|safety sme and business analyst": "2026-12-23",
+  "job:bah|software data engineer": "2026-12-25",
   "job:bah|special missions data scientist": "2026-12-23",
   "job:baptistjax|sr ai engineer enterprise data analytics remote eligible baptist": "2026-12-18",
   "job:baylor scott white health|analytics developer 1": "2026-12-12",
@@ -234,6 +236,7 @@
   "job:gainwell technologies|early career business analyst": "2026-12-24",
   "job:gartner|associate data analyst": "2026-12-20",
   "job:gatesfoundation|senior ai engineer": "2026-12-23",
+  "job:gcu|hris business analyst": "2026-12-25",
   "job:gdit|ai engineer associate": "2026-12-20",
   "job:gdit|quality data analyst": "2026-12-16",
   "job:geico|data analytics engineer ii": "2026-12-22",
@@ -482,6 +485,7 @@
   "job:providence|associate business data analyst population health": "2026-12-15",
   "job:pueblo of sandia|data analyst": "2026-12-24",
   "job:puris|business intelligence developer": "2026-12-21",
+  "job:pwc|acceleration center healthcare business analyst senior associate": "2026-12-25",
   "job:pwc|servicenow solution consultant ai engineer": "2026-12-17",
   "job:qualcomm|associate data scientist": "2026-12-12",
   "job:qualcomm|backend software engineer": "2026-12-18",
@@ -761,5 +765,5 @@
   "post:7541970990642135040": "2026-12-25",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 9
+ "tavily_next": 0
 }
