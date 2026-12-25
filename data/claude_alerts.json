@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2026-12-25T08:50:30+00:00",
- "last_run": "2026-12-25T11:18:05+00:00",
- "last_tavily": "2026-12-25T07:28:17+00:00",
+ "last_run": "2026-12-25T11:33:15+00:00",
+ "last_tavily": "2026-12-25T11:33:19+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -221,6 +221,7 @@
   "job:fidelity investments|april 2027 leap software engineer": "2026-12-22",
   "job:firstenergy|associate advanced senior business analyst vegetation management akron firstenergy headquarters": "2026-12-16",
   "job:fluor corporation|project business analyst i": "2026-12-18",
+  "job:flybreeze|ancillary revenue optimization data analyst": "2026-12-25",
   "job:fmr|senior data analyst data strategy governance": "2026-12-24",
   "job:foreflight|software engineer i platform experience": "2026-12-21",
   "job:fractal|data scientist": "2026-12-18",
@@ -750,5 +751,5 @@
   "post:7541970990642135040": "2026-12-25",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 3
+ "tavily_next": 6
 }
