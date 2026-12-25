@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-25T18:51:36+00:00",
- "last_run": "2026-12-25T20:23:16+00:00",
+ "last_run": "2026-12-25T20:37:56+00:00",
  "last_tavily": "2026-12-25T19:37:52+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -357,6 +357,7 @@
   "job:lockheed martin|data analyst early career": "2026-12-25",
   "job:lockheed martin|data analyst early career grs core lmls aero segment": "2026-12-25",
   "job:lockheed martin|data scientist asc early career": "2026-12-17",
+  "job:lockheed martin|early career software engineer f35 displays applications": "2026-12-25",
   "job:lockheed martin|machine learning engineer associate early career space": "2026-12-25",
   "job:lockheed martin|software engineer": "2026-12-17",
   "job:lockheed martin|software engineer asc e1": "2026-12-14",
