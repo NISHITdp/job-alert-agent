@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-24T23:15:23+00:00",
+ "last_run": "2026-12-25T00:10:23+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -919,6 +919,12 @@
    "status": "added",
    "tried_on": "2026-12-20T04:40:41+00:00"
   },
+  "greenhouse|novabiomedical": {
+   "company": "Nova Biomedical",
+   "source": "SimplifyJobs list",
+   "status": "added",
+   "tried_on": "2026-12-25T00:10:28+00:00"
+  },
   "greenhouse|omiocorp": {
    "company": "Omio",
    "source": "Google Alerts",
@@ -1632,6 +1638,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-15T07:02:16+00:00"
+  },
+  "smartrecruiters|sutherland": {
+   "company": "Sutherland",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-25T00:10:28+00:00"
   },
   "smartrecruiters|t-systemsiberia": {
    "company": "T-Systems Iberia",
@@ -3486,6 +3498,12 @@
    "source": "Google Alerts",
    "status": "blocked",
    "tried_on": "2026-12-13T01:20:20+00:00"
+  },
+  "workday|walmart.wd504.myworkdayjobs.com|walmart|non-workdayinternal": {
+   "company": "Walmart",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-25T00:10:28+00:00"
   },
   "workday|wf.wd1.myworkdayjobs.com|wf|wellsfargojobs": {
    "company": "",
