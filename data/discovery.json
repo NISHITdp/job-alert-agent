@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-26T20:55:20+00:00",
+ "last_run": "2026-12-26T21:50:24+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -743,7 +743,7 @@
    "company": "Deliveroo ",
    "source": "SimplifyJobs list",
    "status": "no US jobs",
-   "tried_on": "2026-12-12T21:35:16+00:00"
+   "tried_on": "2026-12-26T21:50:26+00:00"
   },
   "greenhouse|dmcengineering_campus": {
    "company": "DMC Engineering - Campus Recruiting ",
@@ -1769,7 +1769,7 @@
    "company": "Arondite",
    "source": "SimplifyJobs list",
    "status": "no US jobs",
-   "tried_on": "2026-12-12T21:35:16+00:00"
+   "tried_on": "2026-12-26T21:50:26+00:00"
   },
   "workable|ati-inc": {
    "company": "ATI",
