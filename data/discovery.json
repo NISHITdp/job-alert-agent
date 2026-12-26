@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-26T10:00:27+00:00",
+ "last_run": "2026-12-26T11:00:30+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -3084,6 +3084,12 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-13T00:25:16+00:00"
+  },
+  "workday|lbg.wd3.myworkdayjobs.com|lbg|graduate_careers": {
+   "company": "Lloyds Bank",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-26T11:00:44+00:00"
   },
   "workday|leidos.wd5.myworkdayjobs.com|leidos|external": {
    "company": "Leidos",
