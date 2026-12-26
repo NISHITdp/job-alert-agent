@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-26T21:50:24+00:00",
+ "last_run": "2026-12-26T22:45:49+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -869,7 +869,7 @@
    "company": "iSAM ",
    "source": "SimplifyJobs list",
    "status": "no US jobs",
-   "tried_on": "2026-12-12T22:30:22+00:00"
+   "tried_on": "2026-12-26T22:45:56+00:00"
   },
   "greenhouse|isaraerospace": {
    "company": "Isar Aerospace SE",
@@ -1235,7 +1235,7 @@
    "company": "BIS Safety Software",
    "source": "SimplifyJobs list",
    "status": "no US jobs",
-   "tried_on": "2026-12-12T22:30:22+00:00"
+   "tried_on": "2026-12-26T22:45:56+00:00"
   },
   "lever|ciandt": {
    "company": "CI&T",
@@ -2225,7 +2225,7 @@
    "company": "Prolucid Technologies ",
    "source": "SimplifyJobs list",
    "status": "no US jobs",
-   "tried_on": "2026-12-12T22:30:22+00:00"
+   "tried_on": "2026-12-26T22:45:56+00:00"
   },
   "workable|propeller": {
    "company": "Propeller",
