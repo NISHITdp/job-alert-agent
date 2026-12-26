@@ -1,6 +1,17 @@
 [
  {
   "kind": "job",
+  "source": "Jobright Data Analysis",
+  "title": "SAP BI Analytics Developer (Analyst)",
+  "company": "Deloitte",
+  "location": "Mechanicsburg, PA, United States",
+  "url": "https://jobright.ai/jobs/info/6b11e8f316fb26a9adf2d8ac?utm_campaign=Data%20Analysis&utm_source=1103",
+  "posted_at": "2026-12-26T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
   "source": "Tavily search",
   "title": "Agentic AI Engineer",
   "company": "Bah",
