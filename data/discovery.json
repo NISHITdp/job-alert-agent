@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-26T00:30:24+00:00",
+ "last_run": "2026-12-26T01:30:26+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -1489,6 +1489,12 @@
    "status": "no US jobs",
    "tried_on": "2026-12-17T10:35:23+00:00"
   },
+  "smartrecruiters|bertelsmann-jobs": {
+   "company": "Bertelsmann-Jobs",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-26T01:30:31+00:00"
+  },
   "smartrecruiters|boschgroup": {
    "company": "Bosch Group",
    "source": "Google Alerts",
@@ -1794,6 +1800,12 @@
    "source": "Google Alerts",
    "status": "no US jobs",
    "tried_on": "2026-12-23T00:30:29+00:00"
+  },
+  "workable|blackstone-eit-2": {
+   "company": "BlackStone eIT",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-26T01:30:31+00:00"
   },
   "workable|burendo": {
    "company": "Burendo",
