@@ -32,5 +32,41 @@
   "found_at": "2026-12-26T08:50:21+00:00",
   "role_group": "Forward Deployed",
   "level": "Not stated"
+ },
+ {
+  "key": "tt:7695052983529179445",
+  "company": "TikTok / ByteDance",
+  "title": "Backend Software Engineer - Data Retention - TikTok Privacy and Security",
+  "location": "San Jose",
+  "url": "https://lifeattiktok.com/search/7695052983529179445",
+  "posted_at": "",
+  "us": null,
+  "day_only": false,
+  "uiuc_hires": 44,
+  "size": "Big",
+  "company_jobs": 603,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-26T10:10:23+00:00",
+  "role_group": "Software Engineering",
+  "level": "Not stated"
+ },
+ {
+  "key": "tt:7669913085331409205",
+  "company": "TikTok / ByteDance",
+  "title": "Machine Learning Engineer Graduate (E-Commerce Recommendation/Search Alliance) - 2027 Start",
+  "location": "San Jose",
+  "url": "https://lifeattiktok.com/search/7669913085331409205",
+  "posted_at": "",
+  "us": null,
+  "day_only": false,
+  "uiuc_hires": 44,
+  "size": "Big",
+  "company_jobs": 603,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-26T10:10:23+00:00",
+  "role_group": "AI / ML",
+  "level": "Entry"
  }
 ]
