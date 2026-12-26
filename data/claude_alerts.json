@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2026-12-26T05:10:36+00:00",
- "last_run": "2026-12-26T11:27:56+00:00",
- "last_tavily": "2026-12-26T07:43:12+00:00",
+ "last_run": "2026-12-26T11:42:58+00:00",
+ "last_tavily": "2026-12-26T11:43:00+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -54,6 +54,7 @@
   "job:apex|data engineer customer data platform": "2026-12-15",
   "job:applied materials|marketing analyst new college grad master s": "2026-12-16",
   "job:applied materials|software engineer new college grad bs ms degree": "2026-12-12",
+  "job:argonne|assistant software engineer data systems": "2026-12-26",
   "job:argonne|scientific data services engineer ai hpc": "2026-12-20",
   "job:aritzia|digital senior data engineer data engineer": "2026-12-16",
   "job:aritzia|senior data engineer data engineer performance marketing": "2026-12-14",
@@ -224,6 +225,7 @@
   "job:excellus bcbs|software engineer": "2026-12-22",
   "job:expedition technology|software engineer cloud development r116": "2026-12-17",
   "job:exponent|software engineer": "2026-12-18",
+  "job:faithtechnologies|business analyst summer 2027": "2026-12-26",
   "job:fedex|e58i0 marketing analyst senior": "2026-12-16",
   "job:fidelity investments|april 2027 leap software engineer": "2026-12-22",
   "job:firstenergy|associate advanced senior business analyst vegetation management akron firstenergy headquarters": "2026-12-16",
@@ -292,6 +294,7 @@
   "job:hpe|software engineer i": "2026-12-25",
   "job:hrone|associate business analyst": "2026-12-21",
   "job:hub international|business intelligence associate": "2026-12-17",
+  "job:huntington ingalls industries|early career software engineer": "2026-12-26",
   "job:huntington|senior data scientist ai ml": "2026-12-21",
   "job:ibm|entry level back end developer": "2026-12-25",
   "job:ibm|entry level back end developer 2026": "2026-12-20",
@@ -408,6 +411,7 @@
   "job:mission technologies a division of hii|software engineer associate 31585": "2026-12-21",
   "job:mobility global|associate data analyst": "2026-12-18",
   "job:modernatx|software engineer ai digital finance": "2026-12-24",
+  "job:morningstar|business intelligence and analytics senior analyst new york": "2026-12-26",
   "job:motorola solutions|software engineer java python": "2026-12-16",
   "job:motorola solutions|web interface software engineer": "2026-12-12",
   "job:msci inc|software engineer analyst": "2026-12-21",
@@ -419,6 +423,7 @@
   "job:national basketball association nba|business analyst team ticketing premium game experience": "2026-12-19",
   "job:national hockey league nhl|business analyst": "2026-12-24",
   "job:nationsbenefits|data engineer 1": "2026-12-17",
+  "job:nclh|business analyst newbuild and drydocks": "2026-12-26",
   "job:nelnet|data analyst i consumer loan analytics": "2026-12-15",
   "job:netrolynx ai|software engineer": "2026-12-24",
   "job:new york state department of taxation and finance|business systems analyst 1": "2026-12-17",
@@ -452,6 +457,7 @@
   "job:nshe|peoplesoft business systems analyst": "2026-12-21",
   "job:nvidia|software engineer full stack new college grad 2027": "2026-12-23",
   "job:nvidia|system software engineer new college grad 2027": "2026-12-23",
+  "job:nxp|senior technical business analyst ai search digital experience": "2026-12-26",
   "job:nyc department of finance|data analyst": "2026-12-22",
   "job:nyc department of health and mental hygiene|data analyst": "2026-12-12",
   "job:nyc department of health and mental hygiene|it application development research assistant bureau of it application and platform engineering": "2026-12-17",
@@ -647,6 +653,7 @@
   "job:university of chicago|software engineer": "2026-12-12",
   "job:university of utah|business intelligence analysts": "2026-12-22",
   "job:university of wisconsin madison school of pharmacy|software engineer developer ii": "2026-12-22",
+  "job:unum|senior data engineer": "2026-12-26",
   "job:upenn|practice based research network data analyst": "2026-12-19",
   "job:upenn|senior data analyst": "2026-12-16",
   "job:ust|junior full stack developer": "2026-12-12",
@@ -663,6 +670,7 @@
   "job:venmo|data scientist capital risk stress testing": "2026-12-12",
   "job:venmo|data scientist payments risk management data analytics": "2026-12-12",
   "job:venmo|software engineer": "2026-12-14",
+  "job:venmo|software engineer backend python": "2026-12-26",
   "job:veolia|gis data management analyst": "2026-12-21",
   "job:verisk|data analyst commercial property insurance programs": "2026-12-21",
   "job:versar global solutions|software developer": "2026-12-14",
@@ -690,6 +698,7 @@
   "job:workday|senior software engineer context and semantics": "2026-12-20",
   "job:world view|software engineer i": "2026-12-12",
   "job:worldgate llc|business analyst": "2026-12-17",
+  "job:wustl|business analyst iii washu it": "2026-12-26",
   "job:wustl|data analyst annual giving university advancement": "2026-12-23",
   "job:wyetech llc|software engineer skill level 0 or 1": "2026-12-12",
   "job:wyetech llc|swe 0 software engineer": "2026-12-14",
@@ -783,5 +792,5 @@
   "post:7542428714479808512": "2026-12-26",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 9
+ "tavily_next": 0
 }
