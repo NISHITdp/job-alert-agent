@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-28T21:10:39+00:00",
+ "last_run": "2026-12-28T22:10:24+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -2011,6 +2011,12 @@
    "status": "no US jobs",
    "tried_on": "2026-12-19T04:20:25+00:00"
   },
+  "workable|globaldevgroup": {
+   "company": "Globaldev Group",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-28T22:10:31+00:00"
+  },
   "workable|gotymex": {
    "company": "GoTymeX",
    "source": "Google Alerts",
@@ -2262,6 +2268,12 @@
    "source": "Google Alerts",
    "status": "recruiter",
    "tried_on": "2026-12-16T22:00:28+00:00"
+  },
+  "workable|qureight": {
+   "company": "Qureight Ltd",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-28T22:10:31+00:00"
   },
   "workable|raydar": {
    "company": "",
