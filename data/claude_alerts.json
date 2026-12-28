@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2026-12-28T11:33:47+00:00",
- "last_run": "2026-12-28T11:43:29+00:00",
- "last_tavily": "2026-12-28T07:52:57+00:00",
+ "last_run": "2026-12-28T11:58:01+00:00",
+ "last_tavily": "2026-12-28T11:58:03+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -19,6 +19,7 @@
   "job:advanced sterilization products|associate software engineer": "2026-12-12",
   "job:aeris|associate software engineer": "2026-12-16",
   "job:aflac|it data engineer 1 ai llm": "2026-12-23",
+  "job:ag|senior business analyst procurement it systems sap": "2026-12-28",
   "job:airliquidehr|vie operations control business analyst": "2026-12-23",
   "job:ais applied information sciences|associate data analyst": "2026-12-15",
   "job:akamai technologies|software engineer": "2026-12-15",
@@ -316,6 +317,7 @@
   "job:ibm|entry level software engineer": "2026-12-25",
   "job:ibm|entry level supply chain software developer": "2026-12-14",
   "job:ibm|global mobility data reporting analyst": "2026-12-24",
+  "job:icf|data engineer remote icf jobs": "2026-12-28",
   "job:icf|salesforce business analyst": "2026-12-27",
   "job:identity digital inc|software engineer i": "2026-12-23",
   "job:identity digital|software engineer 1": "2026-12-26",
@@ -697,6 +699,7 @@
   "job:ust|junior software developer": "2026-12-16",
   "job:utaustin|research engineering scientist associate i": "2026-12-22",
   "job:utilisave llc|forensic regulatory data analyst": "2026-12-19",
+  "job:uw|database administrator data engineer 2": "2026-12-28",
   "job:uw|nw score research scientist engineer 2 university of washington": "2026-12-25",
   "job:vagaro|software engineer": "2026-12-16",
   "job:vanguard|ai engineer": "2026-12-19",
@@ -838,5 +841,5 @@
   "post:7542961693178544128": "2026-12-27",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 9
+ "tavily_next": 0
 }
