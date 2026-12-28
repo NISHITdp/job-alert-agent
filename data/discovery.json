@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-28T16:05:23+00:00",
+ "last_run": "2026-12-28T17:00:32+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -3636,6 +3636,12 @@
    "source": "Google Alerts",
    "status": "blocked",
    "tried_on": "2026-12-23T12:00:37+00:00"
+  },
+  "workday|xylem.wd5.myworkdayjobs.com|xylem|xylem-careers": {
+   "company": "Xylem",
+   "source": "SimplifyJobs list",
+   "status": "blocked",
+   "tried_on": "2026-12-28T17:00:33+00:00"
   }
  }
 }
