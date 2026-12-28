@@ -1,1 +1,46 @@
-[]
+[
+ {
+  "kind": "job",
+  "source": "Jobright Data Analysis",
+  "title": "Data Scientist Asc - E1",
+  "company": "Lockheed Martin",
+  "location": "Aurora, CO, United States",
+  "url": "https://jobright.ai/jobs/info/6aacdbde2e757fcb5c8b6782?utm_campaign=Data%20Analysis&utm_source=1103",
+  "posted_at": "2026-12-27T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
+  "source": "Jobright Software Engineer",
+  "title": "Associate Software Engineer",
+  "company": "Lockheed Martin",
+  "location": "Huntsville, AL, United States",
+  "url": "https://jobright.ai/jobs/info/6aa1e2e5dbc0e60e37e14275?utm_campaign=Software%20Engineering&utm_source=1103",
+  "posted_at": "2026-12-27T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
+  "source": "Jobright Software Engineer",
+  "title": "Software Engineer / Configuration Management",
+  "company": "Lockheed Martin",
+  "location": "Liverpool, New York, United States",
+  "url": "https://jobright.ai/jobs/info/6ad77b0567bec1d0d9c7587f?utm_campaign=Software%20Engineering&utm_source=1103",
+  "posted_at": "2026-12-27T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
+  "source": "Jobright Software Engineer",
+  "title": "Full Stack Engineer",
+  "company": "Lockheed Martin",
+  "location": "Orlando, FL, United States",
+  "url": "https://jobright.ai/jobs/info/6b1a23edb93830dd549359d8?utm_campaign=Software%20Engineering&utm_source=1103",
+  "posted_at": "2026-12-27T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ }
+]
