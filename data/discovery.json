@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-29T20:20:21+00:00",
+ "last_run": "2026-12-29T21:15:24+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -1567,6 +1567,12 @@
    "status": "added",
    "tried_on": "2026-12-22T16:00:37+00:00"
   },
+  "smartrecruiters|deliveryhero": {
+   "company": "Delivery Hero",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-29T21:15:29+00:00"
+  },
   "smartrecruiters|devoteam": {
    "company": "Devoteam",
    "source": "Google Alerts",
@@ -1698,6 +1704,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-12T23:26:13+00:00"
+  },
+  "smartrecruiters|scalablegmbh": {
+   "company": "Scalable GmbH",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-29T21:15:29+00:00"
   },
   "smartrecruiters|smarteragent": {
    "company": "Smarter Agent",
