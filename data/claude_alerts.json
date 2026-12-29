@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-29T13:31:28+00:00",
- "last_run": "2026-12-29T13:38:07+00:00",
+ "last_run": "2026-12-29T13:53:15+00:00",
  "last_tavily": "2026-12-29T12:03:44+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -271,6 +271,7 @@
   "job:general atomics aeronautical systems|associate software developer": "2026-12-20",
   "job:general atomics aeronautical systems|software developer": "2026-12-17",
   "job:general atomics aeronautical systems|software developer i": "2026-12-15",
+  "job:general atomics|associate software developer": "2026-12-29",
   "job:general atomics|machine learning engineer 1": "2026-12-29",
   "job:general atomics|software developer": "2026-12-17",
   "job:general atomics|software developer i": "2026-12-13",
