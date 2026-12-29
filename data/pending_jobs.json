@@ -102,5 +102,40 @@
   "found_at": "2026-12-29T08:41:35+00:00",
   "role_group": "Data Engineering",
   "level": "Not stated"
+ },
+ {
+  "key": "gh:prolific:5088033101",
+  "company": "Prolific ",
+  "title": "Senior Platform Engineer",
+  "location": "New York, Hybrid",
+  "url": "https://job-boards.eu.greenhouse.io/prolific/jobs/5088033101",
+  "posted_at": "2026-12-29T09:10:41+00:00",
+  "us": null,
+  "uiuc_hires": 0,
+  "size": "Startup / small",
+  "company_jobs": 38,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-29T09:10:23+00:00",
+  "role_group": "Software Engineering",
+  "level": "Senior"
+ },
+ {
+  "key": "goog:140587874566185670",
+  "company": "Google",
+  "title": "Data Engineer, Users and Products Engineering",
+  "location": "Boulder, CO, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/140587874566185670",
+  "posted_at": "2026-12-29T09:06:33+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 121,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-29T09:10:23+00:00",
+  "role_group": "Data Engineering",
+  "level": "Not stated"
  }
 ]
