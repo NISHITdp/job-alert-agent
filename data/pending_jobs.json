@@ -66,5 +66,23 @@
   "found_at": "2026-12-29T06:45:39+00:00",
   "role_group": "Software Engineering",
   "level": "Senior"
+ },
+ {
+  "key": "goog:125251886381966022",
+  "company": "Google",
+  "title": "Senior Software Engineer, Infrastructure, Cloud Bigtable",
+  "location": "New York, NY, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/125251886381966022",
+  "posted_at": "2026-12-29T07:06:11+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 122,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-29T07:15:25+00:00",
+  "role_group": "Software Engineering",
+  "level": "Senior"
  }
 ]
