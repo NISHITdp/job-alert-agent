@@ -84,5 +84,23 @@
   "found_at": "2026-12-29T07:48:49+00:00",
   "role_group": "Software Engineering",
   "level": "Senior"
+ },
+ {
+  "key": "goog:74757914387980998",
+  "company": "Google",
+  "title": "Data Engineer, Users and Products Engineering",
+  "location": "Boulder, CO, USA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/74757914387980998",
+  "posted_at": "2026-12-29T08:36:08+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 49,
+  "size": "Big",
+  "company_jobs": 121,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-29T08:38:32+00:00",
+  "role_group": "Data Engineering",
+  "level": "Not stated"
  }
 ]
