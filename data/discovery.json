@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-29T15:25:37+00:00",
+ "last_run": "2026-12-29T16:25:22+00:00",
  "tried": {
   "ashby|aboon": {
    "company": "Aboon",
@@ -342,6 +342,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-16T13:25:23+00:00"
+  },
+  "ashby|latamcent": {
+   "company": "LatamCent",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-29T16:25:24+00:00"
   },
   "ashby|luminovo": {
    "company": "Luminovo",
