@@ -1,1 +1,36 @@
-[]
+[
+ {
+  "key": "ab:incform:32938808-5ed9-4d47-9cce-d8058843ec5a",
+  "company": "IncForm",
+  "title": "Junior Applied AI Engineer",
+  "location": "Santa Monica (Remote)",
+  "url": "https://jobs.ashbyhq.com/IncForm/32938808-5ed9-4d47-9cce-d8058843ec5a",
+  "posted_at": "2026-12-29T03:28:03+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Startup / small",
+  "company_jobs": 7,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-29T05:45:46+00:00",
+  "role_group": "AI / ML",
+  "level": "Entry"
+ },
+ {
+  "key": "ab:knoetic:ce576788-2e91-4593-af66-cdf39ae25ca9",
+  "company": "CPOHQ",
+  "title": "Senior Applied AI Engineer, New AI Products (IC)",
+  "location": "New York City",
+  "url": "https://jobs.ashbyhq.com/knoetic/ce576788-2e91-4593-af66-cdf39ae25ca9",
+  "posted_at": "2026-12-28T23:20:21+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Startup / small",
+  "company_jobs": 6,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-29T05:45:46+00:00",
+  "role_group": "AI / ML",
+  "level": "Senior"
+ }
+]
