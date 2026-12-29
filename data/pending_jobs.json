@@ -32,5 +32,39 @@
   "found_at": "2026-12-29T05:45:46+00:00",
   "role_group": "AI / ML",
   "level": "Senior"
+ },
+ {
+  "key": "ab:airwallex:bb4b0d82-a68f-4949-9357-dc79a3636ab9",
+  "company": "Airwallex",
+  "title": "Senior Software Engineer, Growth",
+  "location": "US - Seattle (Remote)",
+  "url": "https://jobs.ashbyhq.com/airwallex/bb4b0d82-a68f-4949-9357-dc79a3636ab9",
+  "posted_at": "2026-12-29T06:44:35+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Big",
+  "company_jobs": 519,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-29T06:45:39+00:00",
+  "role_group": "Software Engineering",
+  "level": "Senior"
+ },
+ {
+  "key": "ab:airwallex:6e884138-9e2b-441d-864f-a57945fdea4e",
+  "company": "Airwallex",
+  "title": "Senior Software Engineer, Growth",
+  "location": "US - San Francisco (Remote)",
+  "url": "https://jobs.ashbyhq.com/airwallex/6e884138-9e2b-441d-864f-a57945fdea4e",
+  "posted_at": "2026-12-29T06:44:31+00:00",
+  "us": true,
+  "uiuc_hires": 0,
+  "size": "Big",
+  "company_jobs": 519,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-29T06:45:39+00:00",
+  "role_group": "Software Engineering",
+  "level": "Senior"
  }
 ]
