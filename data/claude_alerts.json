@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2026-12-29T19:34:14+00:00",
- "last_run": "2026-12-29T19:58:05+00:00",
- "last_tavily": "2026-12-29T16:08:33+00:00",
+ "last_run": "2026-12-29T20:13:09+00:00",
+ "last_tavily": "2026-12-29T20:13:13+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -33,6 +33,7 @@
   "job:alpimmo immobilier sa|data analyst": "2026-12-13",
   "job:alpimmo immobilier sa|junior data analyst": "2026-12-13",
   "job:alpimmo immobilier sa|virtual data analyst entry level": "2026-12-13",
+  "job:alsacstjude|data engineer ii": "2026-12-29",
   "job:alter domus|business analyst": "2026-12-16",
   "job:alter domus|business analyst new york united states dec 16 2026": "2026-12-17",
   "job:altera digital health|associate business analyst h": "2026-12-16",
@@ -96,6 +97,7 @@
   "job:bah|computer vision ai engineer": "2026-12-22",
   "job:bah|data analyst senior": "2026-12-22",
   "job:bah|data engineer": "2026-12-18",
+  "job:bah|data science software engineer": "2026-12-29",
   "job:bah|data scientist": "2026-12-14",
   "job:bah|data scientist senior": "2026-12-23",
   "job:bah|foundry data engineer": "2026-12-23",
@@ -892,5 +894,5 @@
   "post:7543687513807409152": "2026-12-29",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 9
+ "tavily_next": 0
 }
