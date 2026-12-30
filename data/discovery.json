@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-30T17:40:23+00:00",
+ "last_run": "2026-12-30T18:37:29+00:00",
  "tried": {
   "ashby|abnormal.ai": {
    "company": "Abnormal.ai",
@@ -2905,6 +2905,12 @@
    "status": "blocked",
    "tried_on": "2026-12-13T02:15:21+00:00"
   },
+  "workday|crowdstrike.wd5.myworkdayjobs.com|crowdstrike|crowdstrikecareers": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-30T18:37:38+00:00"
+  },
   "workday|csiweb.wd1.myworkdayjobs.com|csiweb|csi_careers": {
    "company": "CSI",
    "source": "SimplifyJobs list",
@@ -3024,6 +3030,12 @@
    "source": "Google Alerts",
    "status": "blocked",
    "tried_on": "2026-12-17T09:35:26+00:00"
+  },
+  "workday|fnbcorp.wd501.myworkdayjobs.com|fnbcorp|fnbcorp": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-30T18:37:38+00:00"
   },
   "workday|fractal.wd1.myworkdayjobs.com|fractal|careers": {
    "company": "",
@@ -3798,6 +3810,12 @@
    "source": "SimplifyJobs list",
    "status": "added",
    "tried_on": "2026-12-29T00:06:41+00:00"
+  },
+  "workday|uw.wd5.myworkdayjobs.com|uw|uwhires": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-30T18:37:38+00:00"
   },
   "workday|vanguard.wd5.myworkdayjobs.com|vanguard|vanguard_external": {
    "company": "",
