@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-30T22:30:28+00:00",
+ "last_run": "2026-12-30T23:30:39+00:00",
  "tried": {
   "ashby|abnormal.ai": {
    "company": "Abnormal.ai",
@@ -1651,6 +1651,12 @@
    "status": "added",
    "tried_on": "2026-12-12T23:26:13+00:00"
   },
+  "smartrecruiters|inetum2": {
+   "company": "Inetum",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2026-12-30T23:30:42+00:00"
+  },
   "smartrecruiters|inpost": {
    "company": "InPost",
    "source": "Google Alerts",
@@ -2934,6 +2940,12 @@
    "source": "Google Alerts",
    "status": "blocked",
    "tried_on": "2026-12-13T02:15:21+00:00"
+  },
+  "workday|costar.wd1.myworkdayjobs.com|costar|costarcareers": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-30T23:30:42+00:00"
   },
   "workday|crowdstrike.wd5.myworkdayjobs.com|crowdstrike|crowdstrikecareers": {
    "company": "",
