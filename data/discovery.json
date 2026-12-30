@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-30T21:30:25+00:00",
+ "last_run": "2026-12-30T22:30:28+00:00",
  "tried": {
   "ashby|abnormal.ai": {
    "company": "Abnormal.ai",
@@ -66,6 +66,12 @@
    "source": "Google Alerts",
    "status": "no US jobs",
    "tried_on": "2026-12-16T13:25:23+00:00"
+  },
+  "ashby|beyondsoft": {
+   "company": "Beyondsoft",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-30T22:30:36+00:00"
   },
   "ashby|blp-digital": {
    "company": "BLP",
@@ -1932,6 +1938,12 @@
    "source": "Google Alerts",
    "status": "no US jobs",
    "tried_on": "2026-12-26T01:30:31+00:00"
+  },
+  "workable|blue-machines-ai": {
+   "company": "Blue Machines AI",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-30T22:30:36+00:00"
   },
   "workable|burendo": {
    "company": "Burendo",
