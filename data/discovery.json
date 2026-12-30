@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-30T07:00:42+00:00",
+ "last_run": "2026-12-30T08:00:29+00:00",
  "tried": {
   "ashby|abnormal.ai": {
    "company": "Abnormal.ai",
@@ -3367,6 +3367,12 @@
    "status": "added",
    "tried_on": "2026-12-15T16:45:21+00:00"
   },
+  "workday|meredith.wd5.myworkdayjobs.com|meredith|ext": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-30T08:00:35+00:00"
+  },
   "workday|micron.wd1.myworkdayjobs.com|micron|external": {
    "company": "Micron Technology",
    "source": "SimplifyJobs list",
@@ -3750,6 +3756,12 @@
    "source": "SimplifyJobs list",
    "status": "blocked",
    "tried_on": "2026-12-15T01:00:28+00:00"
+  },
+  "workday|uhaul.wd1.myworkdayjobs.com|uhaul|uhauljobs": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-30T08:00:35+00:00"
   },
   "workday|uline.wd1.myworkdayjobs.com|uline|uline_careers": {
    "company": "",
