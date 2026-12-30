@@ -1,12 +1,12 @@
 {
- "topic_index": 6,
- "topic_questions_done": 8,
+ "topic_index": 7,
+ "topic_questions_done": 0,
  "round": 1,
- "resume_depth_done": 33,
- "behavioral_done": 32,
+ "resume_depth_done": 35,
+ "behavioral_done": 34,
  "case_studies_done": 3,
  "system_designs_done": 2,
- "coding_sets_done": 6,
+ "coding_sets_done": 7,
  "days_written": [
   "2026-12-14",
   "2026-12-15",
@@ -23,7 +23,8 @@
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ],
  "coding_written": [
   "2026-12-18",
@@ -31,6 +32,7 @@
   "2026-12-20",
   "2026-12-25",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2027-01-01"
  ]
 }
