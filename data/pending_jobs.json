@@ -33,5 +33,23 @@
   "found_at": "2026-12-30T06:05:21+00:00",
   "role_group": "Software Engineering",
   "level": "Not stated"
+ },
+ {
+  "key": "aapl:200703294-0836",
+  "company": "Apple",
+  "title": "Sr. Data Engineer - Services Special Projects",
+  "location": "Cupertino",
+  "url": "https://jobs.apple.com/en-us/details/200703294/sr-data-engineer-services-special-projects",
+  "posted_at": "2026-12-30T06:44:56+00:00",
+  "us": true,
+  "day_only": false,
+  "uiuc_hires": 33,
+  "size": "Big",
+  "company_jobs": 60,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-30T06:45:25+00:00",
+  "role_group": "Data Engineering",
+  "level": "Senior"
  }
 ]
