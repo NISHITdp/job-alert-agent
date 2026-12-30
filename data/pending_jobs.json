@@ -51,5 +51,22 @@
   "found_at": "2026-12-30T06:45:25+00:00",
   "role_group": "Data Engineering",
   "level": "Senior"
+ },
+ {
+  "key": "ab:harperinsure:ee057d2e-a2b8-4de0-84b9-ce991ada8455",
+  "company": "Harper",
+  "title": "Forward Deployed Operations",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/harperinsure/ee057d2e-a2b8-4de0-84b9-ce991ada8455",
+  "posted_at": "2026-12-30T07:12:07+00:00",
+  "us": true,
+  "uiuc_hires": 1,
+  "size": "Startup / small",
+  "company_jobs": 41,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-30T07:15:26+00:00",
+  "role_group": "Forward Deployed",
+  "level": "Not stated"
  }
 ]
