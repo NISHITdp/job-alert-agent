@@ -16,5 +16,22 @@
   "found_at": "2026-12-30T05:05:02+00:00",
   "role_group": "Data Engineering",
   "level": "Not stated"
+ },
+ {
+  "key": "gh:robinhood:8486080",
+  "company": "Robinhood",
+  "title": "Backend Software Engineer, Credit Cards & Banking",
+  "location": "Bellevue, WA; Menlo Park, CA; New York, NY",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080",
+  "posted_at": "2026-12-30T06:02:39+00:00",
+  "us": null,
+  "uiuc_hires": 0,
+  "size": "Mid-size",
+  "company_jobs": 219,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-30T06:05:21+00:00",
+  "role_group": "Software Engineering",
+  "level": "Not stated"
  }
 ]
