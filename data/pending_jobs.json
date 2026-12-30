@@ -85,5 +85,22 @@
   "found_at": "2026-12-30T07:20:25+00:00",
   "role_group": "Forward Deployed",
   "level": "Not stated"
+ },
+ {
+  "key": "ab:harperinsure:c37d14bd-d7ae-4002-b814-ff31ce125f0b",
+  "company": "Harper",
+  "title": "Platform Engineer",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/harperinsure/c37d14bd-d7ae-4002-b814-ff31ce125f0b",
+  "posted_at": "2026-12-30T07:36:21+00:00",
+  "us": true,
+  "uiuc_hires": 1,
+  "size": "Startup / small",
+  "company_jobs": 41,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-30T07:40:22+00:00",
+  "role_group": "Software Engineering",
+  "level": "Not stated"
  }
 ]
