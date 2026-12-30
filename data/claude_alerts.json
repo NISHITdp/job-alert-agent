@@ -1,7 +1,7 @@
 {
- "last_alert_email": "2026-12-30T07:29:27+00:00",
- "last_run": "2026-12-30T08:08:18+00:00",
- "last_tavily": "2026-12-30T04:18:19+00:00",
+ "last_alert_email": "2026-12-30T08:18:48+00:00",
+ "last_run": "2026-12-30T08:23:07+00:00",
+ "last_tavily": "2026-12-30T08:23:15+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -301,7 +301,9 @@
   "job:graf research|desktop eda software engineer": "2026-12-19",
   "job:graybar|business analyst": "2026-12-15",
   "job:greatamerica financial services|software engineer 1": "2026-12-23",
+  "job:gsk|senior ai ml engineer human physiology modeling": "2026-12-30",
   "job:guardian recovery|business analyst": "2026-12-22",
+  "job:guidehouse|ai ml software engineer": "2026-12-30",
   "job:guidehouse|ai software engineer": "2026-12-24",
   "job:guidehouse|data development analyst": "2026-12-26",
   "job:guidehouse|data scientist": "2026-12-12",
@@ -486,6 +488,7 @@
   "job:mufg|business data analyst": "2026-12-15",
   "job:mufg|gmda business analyst itd planning team": "2026-12-15",
   "job:mutual of omaha|business systems analyst retail solutions": "2026-12-23",
+  "job:myhrabc|ai engineer genai application development create account": "2026-12-30",
   "job:n2ia technologies|software developer puerto rico": "2026-12-15",
   "job:national basketball association nba|business analyst team ticketing premium game experience": "2026-12-19",
   "job:national hockey league nhl|business analyst": "2026-12-24",
@@ -752,6 +755,7 @@
   "job:utaustin|research engineering scientist associate i": "2026-12-22",
   "job:utilisave llc|forensic regulatory data analyst": "2026-12-19",
   "job:uw|database administrator data engineer 2": "2026-12-28",
+  "job:uw|forward deployed ai engineer": "2026-12-30",
   "job:uw|nw score research scientist engineer 2 university of washington": "2026-12-25",
   "job:vagaro|software engineer": "2026-12-16",
   "job:vanguard|ai engineer": "2026-12-19",
@@ -807,6 +811,7 @@
   "job:xtalks|data analyst customer experience": "2026-12-17",
   "job:york space systems|flight software platform engineer": "2026-12-12",
   "job:z5 inventory|healthcare inventory data analyst": "2026-12-21",
+  "job:zendesk|junior forward deployed engineer": "2026-12-30",
   "job:zillow|senior data scientist": "2026-12-14",
   "job:zip|software engineer backend": "2026-12-16",
   "job:zotec partners|software engineer 1": "2026-12-12",
@@ -902,10 +907,13 @@
   "post:7543326172219314176": "2026-12-28",
   "post:7543506062973530112": "2026-12-29",
   "post:7543600365288501249": "2026-12-29",
+  "post:7543601866031517696": "2026-12-30",
   "post:7543624787785547777": "2026-12-29",
   "post:7543684764935860224": "2026-12-30",
   "post:7543687513807409152": "2026-12-29",
+  "post:7543810792689811456": "2026-12-30",
+  "post:7543873653122334720": "2026-12-30",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 6
+ "tavily_next": 9
 }

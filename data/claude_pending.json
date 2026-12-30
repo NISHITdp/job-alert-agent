@@ -1,1 +1,90 @@
-[]
+[
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "AI Engineer – GenAI Application Development - Create Account",
+  "company": "Myhrabc",
+  "location": "Remote Texas",
+  "url": "https://myhrabc.wd5.myworkdayjobs.com/en-US/Global/job/Remote-Texas/AI-Engineer---GenAI-Application-Development_R2614939/apply/applyManually?q=remote&src=JB-10260",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "... AI Engineer to build and ship Generative AI applications — from LLM-powered features and RAG pipelines to production-grade AI agents. This is an engineering"
+ },
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Forward Deployed AI Engineer",
+  "company": "Uw",
+  "location": "Seattle WA",
+  "url": "https://uw.wd5.myworkdayjobs.com/en-US/UWHires/job/Seattle-WA/Forward-Deployed-AI-Engineer_REQ-0000140187/apply/applyManually",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "Job Description The Office of Research Information Services (ORIS) has an outstanding opportunity for Forward Deployed AI Engineer to join their team."
+ },
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "AI/ML Software Engineer (FWA - Anomaly)",
+  "company": "Guidehouse",
+  "location": "US Remote Any location",
+  "url": "https://guidehouse.wd1.myworkdayjobs.com/en-US/external/job/US---Remote-Any-location/AI-ML-Software-Engineer--FWA---Anomaly-_47577/apply/useMyLastApplication",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "Job Family: Software Development & Support Travel Required: None Clearance Required: Ability to Obtain Public Trust What You Will Do: Design, develop,"
+ },
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Senior AI/ML Engineer, Human Physiology Modeling",
+  "company": "Gsk",
+  "location": "USA California San Francisco",
+  "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/USA---California---San-Francisco/Senior-AI-ML-Engineer--Human-Physiology-Modeling_450830/apply/autofillWithResume?ref=levels.fyi",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "... AI/ML Engineer, Human Physiology Modeling GSK is building a computational capability that models human physiology as an interconnected, multiscale system"
+ },
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Junior Forward Deployed Engineer",
+  "company": "Zendesk",
+  "location": "Remote Texas United States of America",
+  "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-Texas-United-States-of-America/Junior-Forward-Deployed-Engineer_R36261",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "Engineering Rigor: 1-2 years of experience writing production-grade code. Proficiency in Python (for AI/Data) and JavaScript/TypeScript (for frontend/"
+ },
+ {
+  "kind": "post",
+  "source": "Tavily search",
+  "title": "Survi Kumari's Post - LinkedIn",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/survi-kumari-tech-ai-marketing_accenture-hiring-dataengineer-activity-7543873653122334720-LcCz",
+  "author": "Survi Kumari Tech Ai Marketing",
+  "posted_at": "2026-12-30T03:00:37+00:00",
+  "snippet": "Accenture is hiring: Data Engineer Looking to build your career in Data Engineering and AI-driven data platforms? Accenture has an opening",
+  "location": ""
+ },
+ {
+  "kind": "post",
+  "source": "Tavily search",
+  "title": "Yendri Casado's Post - Applied AI Architect - LinkedIn",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/yendricasado_ai-engineers-and-solutions-architects-openai-activity-7543810792689811456-BIze",
+  "author": "Yendricasado",
+  "posted_at": "2026-12-29T22:50:50+00:00",
+  "snippet": "AI ENGINEERS AND SOLUTIONS ARCHITECTS: OpenAI is hiring an Applied AI Architect. Remote | United States | Full-time Advertised salary: $156600–$276000",
+  "location": ""
+ },
+ {
+  "kind": "post",
+  "source": "Tavily search",
+  "title": "Monika Saleta, DrBA's Post - LinkedIn",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/monikasaleta_hiring-senior-data-engineer-germany-activity-7543601866031517696-JEK-",
+  "author": "Monikasaleta",
+  "posted_at": "2026-12-29T09:00:38+00:00",
+  "snippet": "HIRING ○ Senior Data Engineer. Solid Python backend development experience, Experience building data pipelines. Email job@monikasaleta.com with",
+  "location": ""
+ }
+]
