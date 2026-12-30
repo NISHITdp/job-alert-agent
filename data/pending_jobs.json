@@ -68,5 +68,22 @@
   "found_at": "2026-12-30T07:15:26+00:00",
   "role_group": "Forward Deployed",
   "level": "Not stated"
+ },
+ {
+  "key": "ab:harperinsure:b6b66e14-ff6d-4105-a6ba-57c2270e04c3",
+  "company": "Harper",
+  "title": "Forward Deployed Operator, Customer Operations",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/harperinsure/b6b66e14-ff6d-4105-a6ba-57c2270e04c3",
+  "posted_at": "2026-12-30T07:16:42+00:00",
+  "us": true,
+  "uiuc_hires": 1,
+  "size": "Startup / small",
+  "company_jobs": 41,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-30T07:20:25+00:00",
+  "role_group": "Forward Deployed",
+  "level": "Not stated"
  }
 ]
