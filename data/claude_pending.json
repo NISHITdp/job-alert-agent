@@ -1,6 +1,28 @@
 [
  {
   "kind": "job",
+  "source": "Jobright Data Analysis",
+  "title": "GTM Data Scientist",
+  "company": "Intercom",
+  "location": "San Francisco, CA, United States",
+  "url": "https://jobright.ai/jobs/info/6afdc4acf3e7976cc6108720?utm_campaign=Data%20Analysis&utm_source=1103",
+  "posted_at": "2026-12-31T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
+  "source": "Jobright Software Engineer",
+  "title": "Software Engineer",
+  "company": "Eaton",
+  "location": "Davenport, IA, United States",
+  "url": "https://jobright.ai/jobs/info/6b1ad6cc4bab701e690c8e01?utm_campaign=Software%20Engineering&utm_source=1103",
+  "posted_at": "2026-12-31T18:00:00+00:00",
+  "day_only": true,
+  "snippet": ""
+ },
+ {
+  "kind": "job",
   "source": "Google Alerts",
   "title": "Data Engineer, Senior",
   "company": "Bah",
