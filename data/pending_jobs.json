@@ -33,5 +33,22 @@
   "found_at": "2026-12-31T07:50:25+00:00",
   "role_group": "Analyst / BI",
   "level": "Not stated"
+ },
+ {
+  "key": "gh:newlimit:6309965004",
+  "company": "NewLimit",
+  "title": "Scientific Data Engineer",
+  "location": "South San Francisco",
+  "url": "https://job-boards.greenhouse.io/newlimit/jobs/6309965004",
+  "posted_at": "2026-12-30T19:50:24+00:00",
+  "us": null,
+  "uiuc_hires": 0,
+  "size": "Startup / small",
+  "company_jobs": 16,
+  "sponsorship": "",
+  "sponsorship_quote": "",
+  "found_at": "2026-12-31T08:30:28+00:00",
+  "role_group": "Data Engineering",
+  "level": "Not stated"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-31T07:31:45+00:00",
+ "last_run": "2026-12-31T08:30:22+00:00",
  "tried": {
   "ashby|abnormal.ai": {
    "company": "Abnormal.ai",
@@ -960,6 +960,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-20T21:40:31+00:00"
+  },
+  "greenhouse|newlimit": {
+   "company": "NewLimit",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2026-12-31T08:30:27+00:00"
   },
   "greenhouse|newsbreak": {
    "company": "NewsBreak",
