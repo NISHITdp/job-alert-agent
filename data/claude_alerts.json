@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2026-12-31T17:15:05+00:00",
- "last_run": "2026-12-31T17:28:04+00:00",
+ "last_run": "2026-12-31T17:43:15+00:00",
  "last_tavily": "2026-12-31T16:43:35+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -266,6 +266,8 @@
   "job:excellus bcbs|software engineer": "2026-12-22",
   "job:expedition technology|software engineer cloud development r116": "2026-12-17",
   "job:exponent|software engineer": "2026-12-18",
+  "job:ey|sdc business systems analyst banking platforms dallas or alpharetta": "2026-12-31",
+  "job:ey|sdc wamt back end engineer analyst dallas raleigh san antonio": "2026-12-31",
   "job:faithtechnologies|business analyst summer 2027": "2026-12-26",
   "job:fedex|e58i0 marketing analyst senior": "2026-12-16",
   "job:fidelity investments|april 2027 leap software engineer": "2026-12-22",
@@ -362,7 +364,10 @@
   "job:huntington ingalls industries|early career software engineer": "2026-12-26",
   "job:huntington|senior data scientist ai ml": "2026-12-21",
   "job:ibm|application developer cloud fullstack": "2026-12-29",
+  "job:ibm|application developer hybrid cloud manage": "2026-12-31",
   "job:ibm|application developer java web technologies": "2026-12-30",
+  "job:ibm|application developer open source": "2026-12-31",
+  "job:ibm|application developer rdbms": "2026-12-31",
   "job:ibm|associate application developer ibm tech red hat 2027": "2026-12-26",
   "job:ibm|entry level back end developer": "2026-12-25",
   "job:ibm|entry level back end developer 2026": "2026-12-20",
