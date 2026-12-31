@@ -12,6 +12,28 @@
  },
  {
   "kind": "job",
+  "source": "Tavily search",
+  "title": "Data Scientist, Mid",
+  "company": "Bah",
+  "location": "washington dc",
+  "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/washington-dc/data-scientist--mid_r0255525/apply/useMyLastApplication",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "Data Scientist, Mid The Opportunity: Are you excited at the prospect of unlocking the secrets held by a data set?"
+ },
+ {
+  "kind": "job",
+  "source": "Tavily search",
+  "title": "Research Scientist - Albers Lab",
+  "company": "Massgeneralbrigham",
+  "location": "Charlestown MA",
+  "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/en-US/MGBExternal/job/Charlestown-MA/Research-Scientist---Albers-Lab_RQ4087356/apply/autofillWithResume?ref=jobzmall",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "... Scientist to be part of our team. While the position is primarily laboratory ... data (mouse models of neuroinflammation and TDP43+ ALS and Alzheimer's"
+ },
+ {
+  "kind": "job",
   "source": "Jobright Software Engineer",
   "title": "Software Engineer",
   "company": "Sun West Mortgage Company, Inc.",
@@ -20,6 +42,28 @@
   "posted_at": "2026-12-30T18:00:00+00:00",
   "day_only": true,
   "snippet": ""
+ },
+ {
+  "kind": "post",
+  "source": "Tavily search",
+  "title": "Pradeep Vashishtha's Post - LinkedIn",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/pradeepvashishtha_hiring-hiring-datascientist-activity-7544084901822849024-WvuM",
+  "author": "Pradeepvashishtha",
+  "posted_at": "2026-12-30T17:00:02+00:00",
+  "snippet": "Hiring | Data Scientist Location: Bay Area, CA or West Coast (remote) - W2 only Are you passionate about using data, experimentation,",
+  "location": ""
+ },
+ {
+  "kind": "post",
+  "source": "Tavily search",
+  "title": "McKinsey is actively hiring a data science analyst | Angad Yadav",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/anngadyaadav_mckinsey-is-actively-hiring-a-data-science-activity-7544062739061854209-TpG7",
+  "author": "Anngadyaadav",
+  "posted_at": "2026-12-30T15:31:58+00:00",
+  "snippet": "McKINSEY IS HIRING | DATA SCIENCE ANALYST Want to kickstart your career in Data Science with a globally recognized consulting firm?",
+  "location": ""
  },
  {
   "kind": "job",

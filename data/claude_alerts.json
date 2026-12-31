@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2026-12-31T08:16:44+00:00",
- "last_run": "2026-12-31T08:23:04+00:00",
- "last_tavily": "2026-12-31T04:38:02+00:00",
+ "last_run": "2026-12-31T08:38:04+00:00",
+ "last_tavily": "2026-12-31T08:38:08+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -104,6 +104,7 @@
   "job:bah|data engineer senior": "2026-12-31",
   "job:bah|data science software engineer": "2026-12-29",
   "job:bah|data scientist": "2026-12-14",
+  "job:bah|data scientist mid": "2026-12-31",
   "job:bah|data scientist senior": "2026-12-23",
   "job:bah|foundry data engineer": "2026-12-23",
   "job:bah|platform and ai engineer": "2026-12-23",
@@ -470,6 +471,7 @@
   "job:massgeneralbrigham|business planning analyst sustain analytics": "2026-12-19",
   "job:massgeneralbrigham|data scientist": "2026-12-19",
   "job:massgeneralbrigham|data scientist obgyn research": "2026-12-17",
+  "job:massgeneralbrigham|research scientist albers lab": "2026-12-31",
   "job:mastercard|software engineer 1": "2026-12-18",
   "job:mastercard|software engineer i": "2026-12-18",
   "job:maximus|data scientist": "2026-12-16",
@@ -954,8 +956,10 @@
   "post:7543997153388695552": "2026-12-30",
   "post:7544015115902230528": "2026-12-30",
   "post:7544042140805484544": "2026-12-30",
+  "post:7544062739061854209": "2026-12-31",
+  "post:7544084901822849024": "2026-12-31",
   "post:7544111511967936512": "2026-12-30",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 0
+ "tavily_next": 3
 }
