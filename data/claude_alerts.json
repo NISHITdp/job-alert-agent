@@ -1,6 +1,6 @@
 {
- "last_alert_email": "2026-12-31T17:56:37+00:00",
- "last_run": "2026-12-31T18:28:10+00:00",
+ "last_alert_email": "2026-12-31T18:33:21+00:00",
+ "last_run": "2026-12-31T18:42:43+00:00",
  "last_tavily": "2026-12-31T16:43:35+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -667,6 +667,7 @@
   "job:rtx|software engineer i": "2026-12-12",
   "job:rtx|software engineer new grad": "2026-12-21",
   "job:rubrik|software engineer data protection": "2026-12-16",
+  "job:rubrik|software engineer product platform security": "2026-12-31",
   "job:rubrik|software engineer virtual platform": "2026-12-25",
   "job:s p global|data acquisition analyst": "2026-12-18",
   "job:saab inc|associate software engineer": "2026-12-12",
@@ -864,6 +865,7 @@
   "job:wustl|c brain data engineer neurology": "2026-12-29",
   "job:wustl|data analyst annual giving university advancement": "2026-12-23",
   "job:wustl|data analyst nephrology": "2026-12-29",
+  "job:wyetech llc|cswe1 cloud software engineer": "2026-12-31",
   "job:wyetech llc|software engineer skill level 0 or 1": "2026-12-12",
   "job:wyetech llc|swe 0 software engineer": "2026-12-14",
   "job:wyetech llc|swe0 software engineer": "2026-12-16",
