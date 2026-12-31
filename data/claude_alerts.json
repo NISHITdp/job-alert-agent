@@ -1,7 +1,7 @@
 {
- "last_alert_email": "2026-12-31T15:38:42+00:00",
- "last_run": "2026-12-31T16:28:02+00:00",
- "last_tavily": "2026-12-31T12:38:08+00:00",
+ "last_alert_email": "2026-12-31T16:39:28+00:00",
+ "last_run": "2026-12-31T16:43:22+00:00",
+ "last_tavily": "2026-12-31T16:43:35+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -46,6 +46,7 @@
   "job:amentum|entry level software engineer": "2026-12-15",
   "job:amentum|software developer junior": "2026-12-13",
   "job:amentum|software engineer 1": "2026-12-13",
+  "job:american cancer society|associate scientist data analysis": "2026-12-31",
   "job:american honda motor company inc|business systems analyst": "2026-12-17",
   "job:american student assistance|junior software engineer": "2026-12-18",
   "job:ameriprise financial services llc|business systems analyst i": "2026-12-12",
@@ -134,6 +135,7 @@
   "job:boeing|software engineer bixby": "2026-12-23",
   "job:boeing|software engineer entry level": "2026-12-30",
   "job:boeing|software engineer machine learning": "2026-12-14",
+  "job:boeing|software engineer vehicle management systems": "2026-12-31",
   "job:booz allen hamilton|data scientist": "2026-12-19",
   "job:booz allen hamilton|data scientist junior": "2026-12-17",
   "job:booz allen hamilton|software engineer": "2026-12-22",
@@ -351,6 +353,7 @@
   "job:highmarkhealth|senior internal business systems analyst": "2026-12-29",
   "job:hii|software engineer associate": "2026-12-21",
   "job:horace mann|software engineer i": "2026-12-16",
+  "job:hpe|hpc ai software engineering resolution engineer": "2026-12-31",
   "job:hpe|hpc and ai performance engineer": "2026-12-28",
   "job:hpe|project data material engineer i": "2026-12-31",
   "job:hpe|software engineer i": "2026-12-25",
@@ -494,6 +497,7 @@
   "job:meridien labs|associate business analyst": "2026-12-14",
   "job:metropolitan transportation authority|application developer analyst levels 1 2": "2026-12-16",
   "job:metropolitan transportation authority|application developer level 1 5 peoplesoft": "2026-12-27",
+  "job:miamioh|senior ai solutions engineer": "2026-12-31",
   "job:micron|data scientist": "2026-12-22",
   "job:micron|senior business analyst": "2026-12-15",
   "job:microsoft|software engineer": "2026-12-24",
@@ -589,6 +593,7 @@
   "job:pam transport|associate business analyst": "2026-12-15",
   "job:parsons corporation|software developer": "2026-12-14",
   "job:parsons corporation|software engineer ts": "2026-12-29",
+  "job:parsons|ai engineer": "2026-12-31",
   "job:parsons|cloud data engineer": "2026-12-22",
   "job:parsons|data scientist": "2026-12-17",
   "job:parsons|senior data engineer": "2026-12-18",
@@ -978,5 +983,5 @@
   "post:7544111511967936512": "2026-12-30",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 6
+ "tavily_next": 9
 }
