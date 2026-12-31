@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-31T08:30:22+00:00",
+ "last_run": "2026-12-31T09:30:23+00:00",
  "tried": {
   "ashby|abnormal.ai": {
    "company": "Abnormal.ai",
@@ -3912,6 +3912,12 @@
    "source": "SimplifyJobs list",
    "status": "recruiter",
    "tried_on": "2026-12-13T01:20:19+00:00"
+  },
+  "workday|viatris.wd5.myworkdayjobs.com|viatris|external": {
+   "company": "",
+   "source": "Google Alerts",
+   "status": "blocked",
+   "tried_on": "2026-12-31T09:30:25+00:00"
   },
   "workday|visa.wd5.myworkdayjobs.com|visa|visa": {
    "company": "",
