@@ -1,6 +1,6 @@
 {
- "last_alert_email": "2027-01-01T16:32:56+00:00",
- "last_run": "2027-01-01T18:18:14+00:00",
+ "last_alert_email": "2027-01-01T18:32:45+00:00",
+ "last_run": "2027-01-01T18:33:31+00:00",
  "last_tavily": "2027-01-01T16:48:22+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -706,6 +706,7 @@
   "job:scci|business analyst i": "2026-12-21",
   "job:schweitzer engineering laboratories sel|associate data analyst": "2026-12-19",
   "job:scowtt|fullstack software engineer": "2026-12-19",
+  "job:scp health|business data analyst i": "2027-01-01",
   "job:sdi presence|junior data engineer": "2026-12-17",
   "job:seagate technology|test infrastructure software engineer": "2026-12-18",
   "job:seattle institute for biomedical and clinical research|data analyst i or ii ioannou": "2026-12-29",
