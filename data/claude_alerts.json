@@ -1,6 +1,6 @@
 {
- "last_alert_email": "2027-01-01T15:29:24+00:00",
- "last_run": "2027-01-01T16:18:37+00:00",
+ "last_alert_email": "2027-01-01T16:32:56+00:00",
+ "last_run": "2027-01-01T16:33:19+00:00",
  "last_tavily": "2027-01-01T12:48:13+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -120,6 +120,7 @@
   "job:bah|signals data analyst mid": "2026-12-28",
   "job:bah|software data engineer": "2026-12-25",
   "job:bah|special missions data scientist": "2026-12-23",
+  "job:bakertilly|associate data engineer": "2027-01-01",
   "job:baptistjax|sr ai engineer enterprise data analytics remote eligible baptist": "2026-12-18",
   "job:baylor scott white health|analytics developer 1": "2026-12-12",
   "job:bcbsa|senior data scientist": "2026-12-17",
