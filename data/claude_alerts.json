@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2027-01-01T03:37:18+00:00",
- "last_run": "2027-01-01T11:33:17+00:00",
+ "last_run": "2027-01-01T11:48:08+00:00",
  "last_tavily": "2027-01-01T08:43:23+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -554,6 +554,7 @@
   "job:nelnet|data analyst i consumer loan analytics": "2026-12-15",
   "job:netrolynx ai|software engineer": "2026-12-24",
   "job:new york state department of taxation and finance|business systems analyst 1": "2026-12-17",
+  "job:new york university|eoi spring 2027 junior research scientist center for data science courant institute school": "2027-01-01",
   "job:newrez|trail rising leaders program software engineering": "2026-12-24",
   "job:ngc|ai software engineer": "2026-12-17",
   "job:nielseniq|insights analyst": "2026-12-12",
