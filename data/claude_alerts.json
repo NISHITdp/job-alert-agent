@@ -1,6 +1,6 @@
 {
- "last_alert_email": "2027-01-01T13:38:25+00:00",
- "last_run": "2027-01-01T15:18:24+00:00",
+ "last_alert_email": "2027-01-01T15:29:24+00:00",
+ "last_run": "2027-01-01T15:33:36+00:00",
  "last_tavily": "2027-01-01T12:48:13+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -1019,6 +1019,7 @@
   "post:7544084901822849024": "2026-12-31",
   "post:7544111511967936512": "2026-12-30",
   "post:7544425268648697856": "2027-01-01",
+  "post:7544658789975691264": "2027-01-01",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
  "tavily_next": 0
