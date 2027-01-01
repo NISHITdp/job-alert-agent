@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-31T23:00:26+00:00",
+ "last_run": "2027-01-01T00:00:27+00:00",
  "tried": {
   "ashby|abnormal.ai": {
    "company": "Abnormal.ai",
@@ -3342,6 +3342,12 @@
    "source": "Google Alerts",
    "status": "added",
    "tried_on": "2026-12-30T20:35:32+00:00"
+  },
+  "workday|inmar.wd1.myworkdayjobs.com|inmar|inmarcareers": {
+   "company": "Inmar",
+   "source": "Google Alerts",
+   "status": "added",
+   "tried_on": "2027-01-01T00:00:31+00:00"
   },
   "workday|intel.wd1.myworkdayjobs.com|intel|external": {
    "company": "",
