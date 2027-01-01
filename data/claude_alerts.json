@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2027-01-01T18:32:45+00:00",
- "last_run": "2027-01-01T20:33:11+00:00",
- "last_tavily": "2027-01-01T16:48:22+00:00",
+ "last_run": "2027-01-01T20:48:15+00:00",
+ "last_tavily": "2027-01-01T20:48:16+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -231,6 +231,7 @@
   "job:davita kidney care|business analyst revenue operations": "2026-12-16",
   "job:davita|analyst data management": "2026-12-24",
   "job:davita|business analyst revenue operations": "2026-12-17",
+  "job:db|python ai engineer applied data science assistant vice": "2027-01-01",
   "job:decision technologies|junior software engineer": "2026-12-25",
   "job:deephealth|clinical research scientist i": "2026-12-16",
   "job:del rey systems technology inc|sustainment data scientist i": "2027-01-01",
@@ -774,6 +775,7 @@
   "job:tantalus systems|analytics engineer": "2026-12-15",
   "job:target|sr applied data scientist ent forecasting engine time series": "2026-12-27",
   "job:tata consultancy services|forward deployed engineer": "2026-12-17",
+  "job:taylormadegolf|consumer data analyst": "2027-01-01",
   "job:td|data scientist ii fcrm": "2026-12-24",
   "job:tech x|software developer": "2026-12-12",
   "job:tempus|business intelligence engineer": "2026-12-30",
@@ -1028,7 +1030,8 @@
   "post:7544111511967936512": "2026-12-30",
   "post:7544425268648697856": "2027-01-01",
   "post:7544658789975691264": "2027-01-01",
+  "post:7544766758713380864": "2027-01-01",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 3
+ "tavily_next": 6
 }
