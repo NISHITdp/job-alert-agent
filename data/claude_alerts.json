@@ -1,6 +1,6 @@
 {
  "last_alert_email": "2027-01-01T23:12:55+00:00",
- "last_run": "2027-01-01T23:18:13+00:00",
+ "last_run": "2027-01-01T23:33:05+00:00",
  "last_tavily": "2027-01-01T20:48:16+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
@@ -413,6 +413,7 @@
   "job:jacobs|entry level software engineer": "2027-01-01",
   "job:jacobs|forward deployed engineer": "2026-12-16",
   "job:jacobs|junior software developer": "2026-12-14",
+  "job:janson|junior data analyst developer": "2027-01-01",
   "job:jb harris group|junior business data analyst": "2026-12-30",
   "job:jci|data engineer": "2026-12-19",
   "job:jci|senior applied ai engineer create account": "2026-12-27",
