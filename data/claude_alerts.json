@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2027-01-01T03:37:18+00:00",
- "last_run": "2027-01-01T08:27:58+00:00",
- "last_tavily": "2027-01-01T04:43:20+00:00",
+ "last_run": "2027-01-01T08:43:13+00:00",
+ "last_tavily": "2027-01-01T08:43:23+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -393,6 +393,7 @@
   "job:intel|ai solutions engineer": "2026-12-21",
   "job:intercom|gtm data scientist": "2026-12-31",
   "job:intermountain health|software engineer": "2026-12-21",
+  "job:invesco|ai product engineer": "2027-01-01",
   "job:invesco|business analyst etfs index investments": "2026-12-23",
   "job:invesco|senior data engineer": "2026-12-27",
   "job:irc|nutrition data analyst": "2026-12-23",
@@ -1010,7 +1011,8 @@
   "post:7544062739061854209": "2026-12-31",
   "post:7544084901822849024": "2026-12-31",
   "post:7544111511967936512": "2026-12-30",
+  "post:7544425268648697856": "2027-01-01",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 6
+ "tavily_next": 9
 }

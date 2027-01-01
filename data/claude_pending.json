@@ -1,6 +1,17 @@
 [
  {
   "kind": "job",
+  "source": "Tavily search",
+  "title": "AI Product Engineer",
+  "company": "Invesco",
+  "location": "Atlanta Georgia",
+  "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/AI-Product-Engineer_R-15658/apply/useMyLastApplication?source=mygwork",
+  "posted_at": "",
+  "day_only": false,
+  "snippet": "... AI Product Engineer on the Investment AI Foundations team, you will play a key role in delivering Invesco's Investment AI strategy by designing, building"
+ },
+ {
+  "kind": "job",
   "source": "Jobright Software Engineer",
   "title": "Entry Level Software Engineer",
   "company": "Jacobs",
@@ -9,5 +20,16 @@
   "posted_at": "2026-12-31T18:00:00+00:00",
   "day_only": true,
   "snippet": ""
+ },
+ {
+  "kind": "post",
+  "source": "Tavily search",
+  "title": "Guillermo Flor's Post - LinkedIn",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/guillermoflor_breaking-hacker-news-hiring-posts-mentioning-activity-7544425268648697856-mR0o",
+  "author": "Guillermoflor",
+  "posted_at": "2026-12-31T15:32:32+00:00",
+  "snippet": "BREAKING: Hacker News hiring posts mentioning AI engineers rose 15x, from 12 in the year before ChatGPT to 180 in the latest full 12 months,",
+  "location": ""
  }
 ]
