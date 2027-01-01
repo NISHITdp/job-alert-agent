@@ -1,5 +1,5 @@
 {
- "last_run": "2027-01-01T15:25:39+00:00",
+ "last_run": "2027-01-01T16:25:19+00:00",
  "tried": {
   "ashby|abnormal.ai": {
    "company": "Abnormal.ai",
@@ -120,6 +120,12 @@
    "source": "Google Alerts",
    "status": "recruiter",
    "tried_on": "2026-12-12T23:26:11+00:00"
+  },
+  "ashby|cogna": {
+   "company": "Cogna",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2027-01-01T16:25:28+00:00"
   },
   "ashby|color-health": {
    "company": "Color Health",
@@ -1020,6 +1026,12 @@
    "source": "Google Alerts",
    "status": "no US jobs",
    "tried_on": "2026-12-20T21:40:31+00:00"
+  },
+  "greenhouse|openteamsprivate": {
+   "company": "OpenTeams Private Job Board",
+   "source": "Google Alerts",
+   "status": "recruiter",
+   "tried_on": "2027-01-01T16:25:28+00:00"
   },
   "greenhouse|pathward": {
    "company": "Pathward, N.A. ",
