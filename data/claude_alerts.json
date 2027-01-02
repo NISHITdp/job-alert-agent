@@ -1,7 +1,7 @@
 {
  "last_alert_email": "2027-01-01T23:12:55+00:00",
- "last_run": "2027-01-02T00:33:18+00:00",
- "last_tavily": "2027-01-01T20:48:16+00:00",
+ "last_run": "2027-01-02T00:47:56+00:00",
+ "last_tavily": "2027-01-02T00:48:06+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
   "job:626|full stack developer": "2026-12-15",
@@ -129,6 +129,7 @@
   "job:bering straits native corporation bsnc|junior software engineer": "2026-12-31",
   "job:betmgminc|senior machine learning ops engineer": "2026-12-18",
   "job:bigcommerce|senior data engineer": "2026-12-16",
+  "job:blueorigin|manufacturing ai ml engineer iii solar operations create account": "2027-01-02",
   "job:bny|associate full stack engineer": "2026-12-18",
   "job:boeing|associate software engineer": "2026-12-14",
   "job:boeing|entry level software engineer developers": "2026-12-13",
@@ -1034,7 +1035,10 @@
   "post:7544425268648697856": "2027-01-01",
   "post:7544658789975691264": "2027-01-01",
   "post:7544766758713380864": "2027-01-01",
+  "post:7544776348624572417": "2027-01-02",
+  "post:7544857052108730368": "2027-01-02",
+  "post:7544873209188442113": "2027-01-02",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 6
+ "tavily_next": 9
 }
