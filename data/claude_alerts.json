@@ -1,9 +1,10 @@
 {
  "last_alert_email": "2027-01-02T04:21:43+00:00",
- "last_run": "2027-01-02T04:37:55+00:00",
- "last_tavily": "2027-01-02T00:48:06+00:00",
+ "last_run": "2027-01-02T04:52:57+00:00",
+ "last_tavily": "2027-01-02T04:52:59+00:00",
  "sent": {
   "job:3 reasons consulting llc|data analyst military health": "2026-12-19",
+  "job:3m|revenue growth management analyst strategy analytics": "2027-01-02",
   "job:626|full stack developer": "2026-12-15",
   "job:abbott|senior data analyst": "2026-12-19",
   "job:abglobal|senior business analyst": "2026-12-23",
@@ -120,6 +121,7 @@
   "job:bah|signals data analyst mid": "2026-12-28",
   "job:bah|software data engineer": "2026-12-25",
   "job:bah|special missions data scientist": "2026-12-23",
+  "job:baincapital|senior business systems analyst": "2027-01-02",
   "job:bakertilly|associate data engineer": "2027-01-01",
   "job:baptistjax|sr ai engineer enterprise data analytics remote eligible baptist": "2026-12-18",
   "job:baylor scott white health|analytics developer 1": "2026-12-12",
@@ -286,6 +288,7 @@
   "job:fmr|senior data analyst data strategy governance": "2026-12-24",
   "job:ford motor company|full stack software engineer": "2026-12-31",
   "job:foreflight|software engineer i platform experience": "2026-12-21",
+  "job:fox|sports data metadata engineer": "2027-01-02",
   "job:fractal|data scientist": "2026-12-18",
   "job:freedom technology solutions group llc|junior software engineer 744": "2026-12-12",
   "job:frost|software engineer 1 financial crimes": "2026-12-23",
@@ -553,6 +556,7 @@
   "job:mpc|senior business systems analyst refining digital operations": "2026-12-27",
   "job:msci inc|software engineer analyst": "2026-12-21",
   "job:msd|data scientist regulatory affairs cmc operations": "2026-12-23",
+  "job:mtb|senior business analytics reporting analyst 4": "2027-01-02",
   "job:mufg|business data analyst": "2026-12-15",
   "job:mufg|gmda business analyst itd planning team": "2026-12-15",
   "job:mutual capital solutions inc|business analyst": "2026-12-31",
@@ -681,6 +685,7 @@
   "job:rehlko|sr business analyst": "2026-12-15",
   "job:relx|data analyst iii": "2026-12-31",
   "job:relx|data analyst iii relx jobs": "2026-12-30",
+  "job:relx|financial business analyst global procurement": "2027-01-02",
   "job:relx|relx jobs senior data scientist": "2027-01-01",
   "job:relx|senior data scientist": "2026-12-29",
   "job:relx|senior data scientist relx jobs": "2026-12-17",
@@ -1042,5 +1047,5 @@
   "post:7544873209188442113": "2027-01-02",
   "url:https://www.linkedin.com/posts/aakankshabaghel1999_": "2026-12-16"
  },
- "tavily_next": 9
+ "tavily_next": 0
 }
