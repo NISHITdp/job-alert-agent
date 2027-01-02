@@ -1,5 +1,5 @@
 {
- "last_run": "2027-01-02T02:10:18+00:00",
+ "last_run": "2027-01-02T03:05:51+00:00",
  "tried": {
   "ashby|abnormal.ai": {
    "company": "Abnormal.ai",
@@ -2520,6 +2520,12 @@
    "source": "Google Alerts",
    "status": "no US jobs",
    "tried_on": "2026-12-19T20:00:47+00:00"
+  },
+  "workable|spaceinch": {
+   "company": "Space Inch",
+   "source": "Google Alerts",
+   "status": "no US jobs",
+   "tried_on": "2027-01-02T03:05:58+00:00"
   },
   "workable|squadio23": {
    "company": "",
