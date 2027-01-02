@@ -1,6 +1,28 @@
 [
  {
   "kind": "post",
+  "source": "Tavily search",
+  "title": "Vijay K.'s Post - LinkedIn",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/cseprofessor_labcorp-hiring-internship2027-activity-7544962529878413312-hQ0h",
+  "author": "Cseprofessor",
+  "posted_at": "2027-01-02T03:07:25+00:00",
+  "snippet": "An exciting opportunity for Computer Science students to gain hands-on experience in Data Analytics, Data Pipelines, and technology innovation",
+  "location": ""
+ },
+ {
+  "kind": "post",
+  "source": "Tavily search",
+  "title": "Steven Stark's Post - datascience #hiring #salary - LinkedIn",
+  "company": "",
+  "url": "https://www.linkedin.com/posts/steven-stark_datascience-hiring-salary-activity-7544820614386270208-0nPA",
+  "author": "Steven Stark",
+  "posted_at": "2027-01-01T17:43:30+00:00",
+  "snippet": "Open is hiring for a data scientist role with a MINIMUM salary of 347K! OpenAI-ML DS, Consumer Forecasting ($347K–$445K):",
+  "location": ""
+ },
+ {
+  "kind": "post",
   "source": "Google Alerts",
   "title": "Andres Vourakis' Post - LinkedIn",
   "company": "",
